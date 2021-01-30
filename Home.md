@@ -5,12 +5,6 @@ MAE 224 is the Integrated Engineering Science Laboratory. This Wiki and associat
 
 This lab is designed for those with little to no programming experience. The primary language we will use is Matlab and by the end of this course you should have gained the basic skills of acquiring, processing, and plotting/saving data using Matlab functions.
 
-You will receive electronic equipment that can be damaged if used incorrectly. **Please watch each of these two videos** before using your kits:
-
-[How  to use a breadboard](https://youtu.be/6WReFkfrUIk)
-
-[How to use a multimeter](https://youtu.be/ts0EVc9vXcs)
-
 ***
 # Tutorials and Documentation
 ## [Setting up a Photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon)
