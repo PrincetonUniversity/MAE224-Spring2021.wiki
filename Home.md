@@ -39,7 +39,7 @@ Guidelines for writing a lab report (similar to video). You will be writing 2 -3
 
 This lab covers fluid statics. You will use the principles of buoyancy to find the mass of different shapes and test the stability of floating objects  like icebergs!
 
-[Lab 1 Floating Iceberg](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-1-Floating-Iceberg)
+[Floating Iceberg](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-1-Floating-Iceberg)
 <p align="left">
   <img width="30%" height="30%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/iceberg.png" alt="iceberg">
 </p>
@@ -58,7 +58,7 @@ In this lab, you will  make a Pitot tube and manometer that you'll use to measur
 
 ## Lab 3 Boundary Layer
 
-[Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+[Boundary Layer](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
 </p>
@@ -67,7 +67,7 @@ In this lab, you will traverse a Pitot tube in a wind tunnel to measure the velo
 
 ## Lab 4 Lift and Drag
 
-[Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+[Lift and Drag](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
 </p>
@@ -76,7 +76,7 @@ In this lab, you will measure the effect of angle of attack on lift and drag for
 
 ## Lab Project: Wind turbine 
 
-[Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+[Wind turbine](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
 </p>
