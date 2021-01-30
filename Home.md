@@ -47,38 +47,41 @@ This lab covers fluid statics. You will use the principles of buoyancy to find t
 
 ## Lab 2 Make your own Pitot tube 
 
+In this lab, you will  make a Pitot tube and manometer that you'll use to measure air speed. You'll compare that measurement with a digital anemometer.  
+
 [Pitot Tube](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-2---Make-your-own-Pitot-Tube)
 <p align="left">
   <img width="30%" height="30%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/PitotTube.png" alt="Pitot Tube">
 </p>
 
-In this lab, you will  make a Pitot tube and manometer that you'll use to measure air speed. You'll compare that measurement with a digital anemometer.  
 
 # Wind tunnel experiments (Equad J209)
 
 ## Lab 3 Boundary Layer
+
+In this lab, you will traverse a Pitot tube in a wind tunnel to measure the velocity profile and boundary layer thickness as a function of wind speed and position. 
 
 [Boundary Layer](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
 </p>
 
-In this lab, you will traverse a Pitot tube in a wind tunnel to measure the velocity profile and boundary layer thickness as a function of wind speed and position. 
-
 ## Lab 4 Lift and Drag
+
+In this lab, you will measure the effect of angle of attack on lift and drag force on an airfoil in a wind tunnel and compare measurements with predictions using software called Qblade. 
 
 [Lift and Drag](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
 </p>
 
-In this lab, you will measure the effect of angle of attack on lift and drag force on an airfoil in a wind tunnel and compare measurements with predictions using software called Qblade. 
 
 ## Lab Project: Wind turbine 
+
+You will design a 3D wind turbine using Qblade that will be 3D printed and tested in the wind tunnel. The goal is for your team to produce the most powerful turbine within given size constraints. 
 
 [Wind turbine](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
   <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
 </p>
 
-You will use Qblade to design a 3D wind turbine that will be 3D printed and tested in the wind tunnel. The goal is for your team to produce the most powerful turbine within given size constraints. 
