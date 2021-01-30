@@ -1,4 +1,4 @@
-# [MAE 224 Home](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki)
+# [MAE 224 (Spring 2021) Home](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki)
 
 ## Tutorials
 * [Photon Pin Diagram](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon-Pin-Diagram)
