@@ -1,4 +1,5 @@
-# [MAE 224 Home](https://github.com/MAE221/Thermodynamics-Lab/wiki)
+# [MAE 224 Home](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki)
+
 ## Tutorials
 * [Photon Pin Diagram](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon-Pin-Diagram)
 * [Setting Up Your Photon](https://github.com/MAE221/Thermodynamics-Lab/wiki/Setting-Up-Your-Photon)
