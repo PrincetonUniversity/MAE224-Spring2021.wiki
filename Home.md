@@ -41,8 +41,9 @@ This lab covers fluid statics. You will use the principles of buoyancy to find t
 
 [Lab 1 Part 1 Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
 <p align="left">
-  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab1Part1/Lab1.png" alt="Breadboard">
+  <img width="30%" height="30%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/images/iceberg.png" alt="Breadboard">
 </p>
+
 
 
 ## Lab 2 Make your own Pitot tube 
