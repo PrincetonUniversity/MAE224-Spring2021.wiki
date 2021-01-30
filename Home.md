@@ -45,12 +45,11 @@ This lab covers fluid statics. You will use the principles of buoyancy to find t
 </p>
 
 
-
 ## Lab 2 Make your own Pitot tube 
 
 [Hydrocar](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
 <p align="left">
-  <img width="30%" height="30%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab2/hydrocar.png" alt="Hydrocar">
+  <img width="30%" height="30%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/PitotTube.png" alt="Pitot Tube">
 </p>
 
 In this lab, you will  make a Pitot tube and manometer that you'll use to measure air speed. You'll compare that measurement with a digital anemometer.  
