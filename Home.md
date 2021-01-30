@@ -74,7 +74,7 @@ In this lab, you will traverse a Pitot tube in a wind tunnel to measure the velo
 
 In this lab, you will measure the effect of angle of attack on lift and drag force on an airfoil in a wind tunnel and compare measurements with predictions using software called Qblade. 
 
-## Lab Project: Wind tunnel 
+## Lab Project: Wind turbine 
 
 [Project](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
