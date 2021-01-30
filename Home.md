@@ -39,7 +39,7 @@ Guidelines for writing a lab report (similar to video). You will be writing 2 -3
 
 This lab covers fluid statics. You will use the principles of buoyancy to find the mass of different shapes and test the stability of floating objects  like icebergs!
 
-[Lab 1 Part 1 Electronics](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
+[Lab 1 Floating Iceberg](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-1-Floating-Iceberg)
 <p align="left">
   <img width="30%" height="30%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/iceberg.png" alt="iceberg">
 </p>
@@ -47,7 +47,7 @@ This lab covers fluid statics. You will use the principles of buoyancy to find t
 
 ## Lab 2 Make your own Pitot tube 
 
-[Hydrocar](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
+[Pitot Tube](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-2---Make-your-own-Pitot-Tube)
 <p align="left">
   <img width="30%" height="30%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/PitotTube.png" alt="Pitot Tube">
 </p>
