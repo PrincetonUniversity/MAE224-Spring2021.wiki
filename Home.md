@@ -61,7 +61,7 @@ In this lab, you will  make a Pitot tube and manometer that you'll use to measur
 
 In this lab, you will traverse a Pitot tube in a wind tunnel to measure the velocity profile and boundary layer thickness as a function of wind speed and position. 
 
-[Boundary Layer](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+[Boundary Layers](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-3---Boundary-Layers)
 <p align="left">
   <img width="50%" height="50%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/boundarylayers.png" alt="Boundary Layer">
 </p>
@@ -70,7 +70,7 @@ In this lab, you will traverse a Pitot tube in a wind tunnel to measure the velo
 
 In this lab, you will measure the effect of angle of attack on lift and drag force on an airfoil in a wind tunnel and compare measurements with predictions using software called Qblade. 
 
-[Lift and Drag](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+[Lift and Drag](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-4---Lift-and-Drag)
 <p align="left">
   <img width="50%" height="50%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/LiftDrag.png" alt="Lift and Drag">
 </p>
@@ -80,7 +80,7 @@ In this lab, you will measure the effect of angle of attack on lift and drag for
 
 You will design a 3D wind turbine using Qblade that will be 3D printed and tested in the wind tunnel. The goal is for your team to produce the most powerful turbine within given size constraints. 
 
-[Wind turbine](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
+Wind turbine https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge
 <p align="left">
   <img width="50%" height="50%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/ProjectWindTurbines.png" alt="Project">
 </p>
