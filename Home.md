@@ -63,7 +63,7 @@ In this lab, you will traverse a Pitot tube in a wind tunnel to measure the velo
 
 [Boundary Layer](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
-  <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
+  <img width="50%" height="50%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/boundarylayers.png" alt="Boundary Layer">
 </p>
 
 ## Lab 4 Lift and Drag
@@ -72,7 +72,7 @@ In this lab, you will measure the effect of angle of attack on lift and drag for
 
 [Lift and Drag](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
-  <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
+  <img width="50%" height="50%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/LiftDrag.png" alt="Lift and Drag">
 </p>
 
 
@@ -82,6 +82,6 @@ You will design a 3D wind turbine using Qblade that will be 3D printed and teste
 
 [Wind turbine](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 <p align="left">
-  <img width="50%" height="50%" src="https://raw.githubusercontent.com/MAE221/Thermodynamics-Lab/master/Lab3/project.png" alt="Project">
+  <img width="50%" height="50%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/ProjectWindTurbines.png" alt="Project">
 </p>
 
