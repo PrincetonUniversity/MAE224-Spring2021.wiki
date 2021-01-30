@@ -11,7 +11,7 @@
 <!---https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines)--->
 
 ## Labs
-* [Lab 1 - Floating Iceberg](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-1-Floating-Iceberg---Floating Iceberg)
+* [Lab 1 - Floating Iceberg](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-1-Floating-Iceberg)
 * [Lab 2 - Make your own Pitot Tube](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
 * [Lab 3 - Boundary Layers](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Project)
 * [Lab 4 - Lift and Drag](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Project)
