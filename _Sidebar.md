@@ -13,9 +13,9 @@
 ## Labs
 * [Lab 1 - Floating Iceberg](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-1-Floating-Iceberg)
 * [Lab 2 - Make your own Pitot Tube](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-2---Make-your-own-Pitot-Tube)
-* [Lab 3 - Boundary Layers](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Project)
-* [Lab 4 - Lift and Drag](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Project)
-* [Project - Wind Turbine](https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-Project)
+* [Lab 3 - Boundary Layers](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-3---Boundary-Layers)
+* [Lab 4 - Lift and Drag](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-4---Lift-and-Drag)
+* Project - Wind Turbine
 
 ## Programs
 * [setup_photon.cpp](https://github.com/MAE221/Thermodynamics-Lab/wiki/setup_photon.cpp)
