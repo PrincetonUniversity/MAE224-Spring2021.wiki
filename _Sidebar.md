@@ -22,3 +22,8 @@
 * [Photon.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon.m)
 * [IP_Photon.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/IP_Photon.m)
 * [tinker.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/tinker.m)
+
+## QBlade resources
+* [Introduction to Airfoils and QBlade](https://github.com/d008/MAE224/wiki/Introduction-to-Airfoils-and-Qblade)
+* [Simulating In QBlade](https://github.com/mkfu/MAE224/wiki/Simulating-Wind-Turbine-Rotors-using-Qblade)   
+* [Exporting Blades to Creo](https://github.com/mkfu/MAE224/wiki/Wind-Turbine-Creo-Export-Tutorial)    
