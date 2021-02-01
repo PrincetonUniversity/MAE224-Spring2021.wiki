@@ -80,7 +80,7 @@ In this lab, you will measure the effect of angle of attack on lift and drag for
 
 You will design a 3D wind turbine using Qblade that will be 3D printed and tested in the wind tunnel. The goal is for your team to produce the most powerful turbine within given size constraints. 
 
-Wind turbine https://github.com/MAE221/Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge
+[Wind turbine project] (https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Project---Wind-Turbine)
 <p align="left">
   <img width="50%" height="50%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/ProjectWindTurbines.png" alt="Project">
 </p>
