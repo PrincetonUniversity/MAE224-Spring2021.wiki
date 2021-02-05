@@ -11,7 +11,7 @@
 <!---https://github.com/MAE221/Thermodynamics-Lab/wiki/Technical-Report-Guidelines)--->
 
 ## Labs
-* [Lab 0 - MATLAB Integration](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-0-Riemann-Sum)
+* [Lab 0 - MATLAB Integration](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-0-MATLAB-Integration)
 * [Lab 1 - Floating Iceberg](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-1-Floating-Iceberg)
 * [Lab 2 - Make your own Pitot Tube](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-2---Make-your-own-Pitot-Tube)
 * [Lab 3 - Boundary Layers](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-3---Boundary-Layers)
