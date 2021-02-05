@@ -34,6 +34,16 @@ Video presentation on how to write a lab report including critique of sample stu
 Guidelines for writing a lab report (similar to video). You will be writing 2 -3 such reports this semester. Lab-specific instructions will be posted with each lab. In addition, there are short completion based assignments that ensure you're on the right track towards completing the lab report. 
 
 ***
+
+## Pre-Lab Integration with MATLAB
+
+This pre-lab covers numerical and symbolic integration with MATLAB. You need to have MATLAB installed. These techniques will be used in later labs.
+
+[Riemann Sum](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-0-Riemann-Sum)
+<p align="left">
+  <img width="30%" height="30%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/riemann.png" alt="Riemann">
+</p>
+
 # Lab Kits
 ## Lab 1 Floating Icebergs
 
