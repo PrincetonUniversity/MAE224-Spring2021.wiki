@@ -1,3 +1,9 @@
+
+# Objectives
+* Refresh MATLAB coding skills.
+* Learn to use MATLAB for symbolic integration.
+* Write a short MATLAB script for numerically integrating using middle Reimann sums.
+
 # Worksheet
 You can find the worksheet [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab0/MATLAB_Worksheet.docx).
 
