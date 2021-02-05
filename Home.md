@@ -41,8 +41,11 @@ This pre-lab covers numerical and symbolic integration with MATLAB. You need to 
 
 [Riemann Sum](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-0-Riemann-Sum)
 <p align="left">
-  <img width="50%" height="50%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/riemann.svg" alt="Riemann">
-  <figcaption>Image from activecalculus.org.</figcaption>
+  <img width="70%" height="70%" src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/riemann.svg" alt="Riemann">
+</p>
+
+<p align="left">
+<figcaption>Image from activecalculus.org.</figcaption>
 </p>
 
 # Lab Kits
