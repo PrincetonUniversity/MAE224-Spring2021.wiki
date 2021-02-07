@@ -18,7 +18,7 @@ Once you have MATLAB installed, you will need to install the Symbolic Math Toolb
 
 We recommend making a folder for your code and data inside your MAE 224 directory. Specific names will help a lot. It is also good to include date stamps in filenames.
 
-If you have never used MATLAB before, you should look through some of the programs below and look at a few tutorials. You should also look at the [MATLAB help page](https://www.mathworks.com/help/matlab/). AI's can field additional MATLAB questions during office hours and lab sessions.
+If you have never used MATLAB before, you should look through some of the programs below and look at a few tutorials. You should also look at the [MATLAB help page](https://www.mathworks.com/help/matlab/). AI's can field additional MATLAB questions during office hours and lab sessions. You may also wish to reference the MATLAB [examples](https://github.com/MAE221/Thermodynamics-Lab/wiki/MATLAB-Tutorial) from the fall. 
 
 ## Useful Reference Scripts
 
