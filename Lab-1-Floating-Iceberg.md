@@ -2,8 +2,8 @@
 * Understand static equilibrium, buoyancy
 * Apply stability criteria for floating objects and compare theoretical and experimental results
 
-# Introduction
-For the first week of the lab, complete [this](https://u.osu.edu/pets4life/pet-care-basics/bunnies/) worksheet. 
+# Week 1 - Worksheet
+For the first week of the lab, complete this [worksheet](https://u.osu.edu/pets4life/pet-care-basics/bunnies/). 
 
 ## Physics Today Iceberg Article
 Please download and read this [article](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/TipOfTheIcebergPhysicsToday.pdf) from Physics Today to answer question I.3.a-f in the lab worksheet.
