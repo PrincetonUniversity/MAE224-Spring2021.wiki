@@ -12,11 +12,19 @@ The buoyancy force for an object is the weight of the liquid displaced by it. Fo
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/BuoyancyEquation.png" width="300">  
 </p> 
 
+<p align="left">
+<figcaption>Image from Crowe and Elger, Fluid Mechanics.</figcaption>
+</p>
+
 The stability of fully submerged objects is governed by the relationship between the center of buoyancy (the centroid of the volume) and the center of gravity. (a) If the center of gravity is below the center of buoyancy, when the object is slightly rotated (suppose a fish bumps into it) a restoring moment results and returns the sphere to the position shown. (b) If the center of buoyancy and the center of gravity coincide, the sphere may continue to rotate after the fish bumps into it (neglecting viscous dissipation). (c) If the center of gravity is above the center of buoyancy, as soon as the fish bumps into the sphere, a destabilizing moment forms.  The sphere will not return to its original position. 
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/SubmergedSphereStability.png" width="300">  
 </p> 
+
+<p align="left">
+<figcaption>Image from Crowe and Elger, Fluid Mechanics.</figcaption>
+</p>
 
 The stability of a floating object is a little more complicated. This is because the center of buoyancy can change if the object starts to rotate. This can create a restoring (righting) moment. The condition that governs the stability of floating objects is below. 
 
