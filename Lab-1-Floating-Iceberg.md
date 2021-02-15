@@ -22,7 +22,7 @@ The stability of fully submerged objects is governed by the relationship between
 <figcaption>Image from Crowe and Elger, Fluid Mechanics.</figcaption>
 </p>
 
-The stability of a floating object is a little more complicated. This is because the center of buoyancy can change if the object starts to rotate. For example, when the ship below takes a small angle of heel, the volume marked out by triangle AOB exits the water, and the volume marked out by triangle EOD enters. The center of buoyancy shifts rightward as a result. This can create a restoring (righting) moment. 
+The stability of a floating object is a little more complicated. This is because the center of buoyancy can change if the object starts to rotate. For example, when the ship shown below takes a small angle of heel, the volume marked out by triangle AOB exits the water, and the volume marked out by triangle EOD enters. The center of buoyancy shifts rightward as a result. This can create a restoring (righting) moment. 
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/ShipTakesHeel.png" width="300">  
@@ -32,7 +32,7 @@ The stability of a floating object is a little more complicated. This is because
 <figcaption>Image from Crowe and Elger, Fluid Mechanics.</figcaption>
 </p>
 
-The original line of action of the buoyancy force and the new line of action intersect at what is called the metacenter -- point M in the image. The location of point M determines the stability of the object. If it is below the center of gravity, the object is unstable. (It helps to think about the moment formed by the buoyancy force and gravity.)
+The original line of action of the buoyancy force and the new line of action intersect at what is called the metacenter -- point M in the image. The location of point M determines the stability of the object. If it is below the center of gravity, the object is unstable. (It helps to think about the moment formed by the buoyancy force and gravity. Does it resist further rotation?)
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/MetaclinicHeight.png" width="300">  
