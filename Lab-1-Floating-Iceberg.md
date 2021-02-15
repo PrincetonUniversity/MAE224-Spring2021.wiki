@@ -4,10 +4,18 @@
 
 # Introduction
 
-Fact: GitHub is annoying. There is no way to render equations. Presumably any code worth writing has a technical component. Insert equations as pictures. 
+Perhaps you've been to a swimming pool. Maybe you played catch with your friends. Perhaps you tried to push the ball under the water, but encountered resistance. If so, you encountered buoyancy! 
+
+The Buoyancy Force for a submerged object is the weight of the liquid displaced by it.
 
 <p align="center">
-<img src="https://github.com/mkfu/MAE224/blob/master/images/ClCd1.png" width="300">  
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/BuoyancyEquation.png" width="300">  
+</p> 
+
+The stability of fully submerged objects is governed by the relationship between the center of buoyancy (the centroid of the volume) and the center of gravity. (a) If the center of gravity is below the center of buoyancy, when the object is slightly rotated (suppose a fish bumps into it) a restoring moment results and returns the sphere to the position shown. (b) If the center of buoyancy and the center of gravity coincide, the sphere may continue to rotate after the fish bumps into it (neglecting viscous dissipation). (c) If the center of gravity is above the center of buoyancy, as soon as the fish bumps into the sphere, a destabilizing moment forms.  The sphere will not return to its original position. 
+
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/SubmergedSphereStability.png" width="300">  
 </p> 
 
 # Lab Instructions
