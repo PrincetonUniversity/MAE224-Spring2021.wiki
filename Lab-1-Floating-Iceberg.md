@@ -43,7 +43,7 @@ The stability of a floating object is a little more complicated. This is because
 </p>
 
 <p align="center">
-<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/StabilityCriteria.png" width="300">  
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/CriteriaStability.png" width="300">  
 </p> 
 
 We will go over the derivation of this stability criterion during lab lecture. Note that the distance between points G and M is called the metacentric height. 
