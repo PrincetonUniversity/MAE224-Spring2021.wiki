@@ -6,11 +6,12 @@
 
 Perhaps you've been to a swimming pool. Maybe you played catch with your friends. Perhaps you tried to push the ball under the water, but encountered resistance. If so, you encountered buoyancy! 
 
-The buoyancy force for an object is the weight of the liquid displaced by it. For a fully submerged object, the displaced volume is the same as the volume of the object. Buoyancy is a direct consequence of hydrostatic pressure; the bottom of an object experiences greater pressure than the top. A pressure applied over an area is a force, and that force is buoyancy!
+The buoyancy force (![](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Fbuoy.png)) for an object is the weight of the liquid displaced by it. For a fully submerged object, the displaced volume (![](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Vdisp.png)) is the same as the volume of the object. Buoyancy is a direct consequence of hydrostatic pressure; the bottom of an object experiences greater pressure than the top. A pressure applied over an area is a force, and that force is buoyancy!
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/BuoyancyEquation.png" width="300">  
 </p> 
+Where (![](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/rhoL.png)) is the density of the surrounding liquid and (![](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/g.png)) is the gravitational acceleration (9.8 m/s^2).
 
 The stability of fully submerged objects is governed by the relationship between the center of buoyancy (the centroid of the volume) and the center of gravity. (a) If the center of gravity is below the center of buoyancy, when the object is slightly rotated (suppose a fish bumps into it) a restoring moment results and returns the sphere to the position shown. (b) If the center of buoyancy and the center of gravity coincide, the sphere may continue to rotate after the fish bumps into it (neglecting viscous dissipation). (c) If the center of gravity is above the center of buoyancy, as soon as the fish bumps into the sphere, a destabilizing moment forms.  The sphere will not return to its original position. 
 
