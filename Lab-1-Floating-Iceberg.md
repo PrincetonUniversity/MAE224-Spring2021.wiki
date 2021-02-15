@@ -46,13 +46,13 @@ We will go over the derivation of this stability criterion during lab lecture. N
 
 
 # Lab Instructions
-This [document](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Floating%20Iceberg%20Lab%20Instructions.docx) contains concept questions, useful formulae, and an example calculation.  Review the example calculation before starting the worksheets.
+This [document](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab1/Floating%20Iceberg%20Lab%20Instructions.docx) contains concept questions, useful formulae, and an example calculation.  Review the example calculation before starting the worksheets.
 
 ## Week 1 - Worksheet
-During the first week of the lab, complete this [worksheet](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab1_Week1_ShapeTable.docx). This worksheet requires you to predict the stability of several shape orientations.
+During the first week of the lab, complete this [worksheet](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab1/Lab1_Week1_ShapeTable.docx). This worksheet requires you to predict the stability of several shape orientations.
 
 ## Week 2 - Worksheet
-During the second week of the lab, complete this [worksheet](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab1_Week2_ShapeTable.docx). This worksheet helps you organize your observations and compare them with your predictions from Week 1.
+During the second week of the lab, complete this [worksheet](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab1/Lab1_Week2_ShapeTable.docx). This worksheet helps you organize your observations and compare them with your predictions from Week 1.
 
 ## Physics Today Iceberg Article
-Please download and read this [article](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Tip_of_the_iceberg_edited.pdf) from Physics Today to answer concept question 2.
+Please download and read this [article](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab1/Tip_of_the_iceberg_edited.pdf) from Physics Today to answer concept question 2.
