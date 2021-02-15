@@ -6,7 +6,7 @@
 
 Perhaps you've been to a swimming pool. Maybe you played catch with your friends. Perhaps you tried to push the ball under the water, but encountered resistance. If so, you encountered buoyancy! 
 
-The Buoyancy Force for a submerged object is the weight of the liquid displaced by it.
+The buoyancy force for an object is the weight of the liquid displaced by it. For a fully submerged object, the displaced volume is the same as the volume of the object. Buoyancy is a direct consequence of hydrostatic pressure; the bottom of an object experiences greater pressure than the top. A pressure applied over an area is a force, and that force is buoyancy!
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/BuoyancyEquation.png" width="300">  
@@ -17,6 +17,10 @@ The stability of fully submerged objects is governed by the relationship between
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/SubmergedSphereStability.png" width="300">  
 </p> 
+
+The stability of a floating object is a little more complicated. This is because the center of buoyancy can change if the object starts to rotate. This can create a restoring (righting) moment. The condition that governs the stability of floating objects is below. 
+
+
 
 # Lab Instructions
 This [document](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Floating%20Iceberg%20Lab%20Instructions.docx) contains concept questions, useful formulae, and an example calculation.  Review the example calculation before starting the worksheets.
