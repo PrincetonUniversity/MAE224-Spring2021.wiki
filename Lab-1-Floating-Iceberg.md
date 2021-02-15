@@ -6,7 +6,7 @@
 
 Perhaps you've been to a swimming pool. Maybe you played catch with your friends. Perhaps you tried to push the ball under the water, but encountered resistance. If so, you encountered buoyancy! 
 
-The buoyancy force (![](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Fbuoy.png) width="40") for an object is the weight of the liquid displaced by it. For a fully submerged object, the displaced volume (![](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Vdisp.png)) is the same as the volume of the object. Buoyancy is a direct consequence of hydrostatic pressure; the bottom of an object experiences greater pressure than the top. A pressure applied over an area is a force, and that force is buoyancy!
+The buoyancy force (![]<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/BuoyancyEquation.png" width="20">) for an object is the weight of the liquid displaced by it. For a fully submerged object, the displaced volume (![](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Vdisp.png)) is the same as the volume of the object. Buoyancy is a direct consequence of hydrostatic pressure; the bottom of an object experiences greater pressure than the top. A pressure applied over an area is a force, and that force is buoyancy!
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/BuoyancyEquation.png" width="300">  
