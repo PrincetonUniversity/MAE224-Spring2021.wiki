@@ -19,7 +19,7 @@ The stability of fully submerged objects is governed by the relationship between
 </p> 
 
 <p align="center">
-<figcaption>Image from Crowe and Elger, Fluid Mechanics.</figcaption>
+<figcaption>Figure 1: (a) For a submerged object to be stable, the center of gravity must be below the center of buoyancy. (b) If the center of gravity and the center of buoyancy coincide, the object is said to be neutrally stable. (c) If the center of gravity is above the center of buoyancy, the submerged object is unstable. After a small perturbation, a moment couple forms and causes the object to rotate further away from the original (unstable) position.  Image from Crowe and Elger, Fluid Mechanics.</figcaption>
 </p>
 
 The stability of a floating object is a little more complicated. This is because the center of buoyancy can change if the object starts to rotate. For example, when the ship shown below takes a small angle of heel, the volume marked out by triangle AOB exits the water, and the volume marked out by triangle EOD enters. The center of buoyancy shifts rightward as a result. This can create a restoring (righting) moment. 
@@ -29,7 +29,7 @@ The stability of a floating object is a little more complicated. This is because
 </p> 
 
 <p align="center">
-<figcaption>Image from Crowe and Elger, Fluid Mechanics.</figcaption>
+<figcaption>Figure 2: The stability of a floating object is a little more complicated. In the image on the right, the center of buoyancy is below the center of gravity. One might (mistakenly) conclude the ship is unstable. In the image on the right, the ship has taken a small angle of heel (it rotated). As a result, the center of buoyancy shifted! Image from Crowe and Elger, Fluid Mechanics.</figcaption>
 </p>
 
 The original line of action of the buoyancy force and the new line of action intersect at what is called the metacenter -- point M in the image. The location of point M determines the stability of the object. If it is below the center of gravity, the object is unstable. (It helps to think about the moment formed by the buoyancy force and gravity. Does it resist further rotation?)
@@ -39,7 +39,7 @@ The original line of action of the buoyancy force and the new line of action int
 </p> 
 
 <p align="center">
-<figcaption>Reference this image for the stability equation below. Image from Crowe and Elger, Fluid Mechanics.</figcaption>
+<figcaption>Figure 3: Reference this image for the stability equation below. Top: the waterline area element dA is in the plane of the surface of the water. Bottom: the location of point M (the metacenter) relative to point G (the center of gravity) determines the stability of a floating object.  Image from Crowe and Elger, Fluid Mechanics.</figcaption>
 </p>
 
 <p align="center">
