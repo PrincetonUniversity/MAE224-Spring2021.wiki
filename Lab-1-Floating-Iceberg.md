@@ -35,6 +35,14 @@ The stability of a floating object is a little more complicated. This is because
 The original line of action of the buoyancy force and the new line of action intersect at what is called the metacenter -- point M in the image. The location of point M determines the stability of the object. If it is below the center of gravity, the object is unstable. (It helps to think about the moment formed by the buoyancy force and gravity. Does it resist further rotation?)
 
 <p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/TrigDiagram.png" width="300">  
+</p> 
+
+<p align="center">
+<figcaption>Image from Crowe and Elger, Fluid Mechanics.</figcaption>
+</p>
+
+<p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/MetaclinicHeight.png" width="300">  
 </p> 
 
