@@ -39,7 +39,7 @@ The original line of action of the buoyancy force and the new line of action int
 </p> 
 
 <p align="center">
-<figcaption>Image from Crowe and Elger, Fluid Mechanics.</figcaption>
+<figcaption>Reference this image for the stability equation below. Image from Crowe and Elger, Fluid Mechanics.</figcaption>
 </p>
 
 <p align="center">
