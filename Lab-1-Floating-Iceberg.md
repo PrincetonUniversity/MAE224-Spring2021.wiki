@@ -64,3 +64,7 @@ During the second week of the lab, complete this [worksheet](https://github.com/
 
 ## Physics Today Iceberg Article
 Please download and read this [article](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab1/Tip_of_the_iceberg_edited.pdf) from Physics Today to answer concept question 2.
+
+## Other Helpful Links
+*[Triangle Moments of Inertia](https://byjus.com/jee/moment-of-inertia-of-a-triangle/)
+*[Lab Lecture](https://princeton.instructure.com/courses/2538/pages/lab-lecture-number-3-slides-floating-iceberg?module_item_id=108431)
