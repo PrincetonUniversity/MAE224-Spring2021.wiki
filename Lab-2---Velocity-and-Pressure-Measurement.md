@@ -10,20 +10,21 @@
 
 # Lab Equipment
 
-1. **Liquid Manometer**. A liquid manometer is an inexpensive and common differential pressure measurement device, which includes a U-shape tube filled with some liquid of known density. One end of the tube is connected to an area of unknown pressure and the other end left open to the atmosphere or connected an area where the pressure is known. Given the height difference between two liquid surfaces $\Delta h$, the pressure difference at two surfaces, $\Delta p$, can be obtained as
 
-$$
-\Delta p = \rho g \Delta h,
-$$
+1. **Liquid Manometer**. A liquid manometer is an inexpensive and common differential pressure measurement device, which includes a U-shape tube filled with some liquid of known density. One end of the tube is connected to an area of unknown pressure and the other end left open to the atmosphere or connected an area where the pressure is known. Given the height difference between two liquid surfaces Δh, the pressure difference at two surfaces, Δp, can be obtained as
 
-​	where $\rho$ is the density of liquid and $g$ is acceleration of gravity.
+
+Δp  = ρ g Δh,
+
+
+​	where ρ is the density of liquid and g is acceleration of gravity.
 
 2. **Pitot Tube**. (From Smits. P.84) "The Pitot tube (named after the French scientist and engineer
-   Henry Pitot, 1695-1771) is perhaps the simplest and most useful fluid flow instrument ever devised. By pointing the tube directly into the flow and measuring the difference between the pressure sensed by the tube and the pressure in the surrounding air flow, the Pitot probe can provide a very accurate measure of the velocity.
+   Henry Pitot, 1695-1771) is perhaps the simplest and most useful fluid flow instrument ever devised. By pointing the tube directly into the flow and measuring the difference between the pressure sensed by the tube and the pressure in the surrounding air flow, the Pitot probe can provide a very accurate measure of the velocity."
 3. **Anemometer**. An anemometer is a device used for measuring wind speed and direction. Depending on the availability of the equipment, you may (or may not) receive a hand-held anemometer for measuring the air velocity and comparing with results from pitot tube.
 
 # Lab Worksheet
 
-The worksheet document contains three parts. Part I and Part II contain conceptual questions and questions based on equipment and observation, and should be completed before conducting formal experiment; Part III contains instructions for the experiment and related questions.
+The worksheet document contains three parts. Part I and Part II contain conceptual questions and questions based on equipment and observation, and should be completed before conducting the formal experiment; Part III contains instructions for the experiment and related questions.
 
 
