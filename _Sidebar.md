@@ -13,7 +13,7 @@
 ## Labs
 * [Lab 0 - MATLAB Integration](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-0-MATLAB-Integration)
 * [Lab 1 - Floating Iceberg](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-1-Floating-Iceberg)
-* [Lab 2 - Make your own Pitot Tube](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-2---Make-your-own-Pitot-Tube)
+* [Lab 2 - Velocity and Pressure Measurement](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-2---Velocity-and-Pressure-Measurement)
 * [Lab 3 - Boundary Layers](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-3---Boundary-Layers)
 * [Lab 4 - Lift and Drag](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-4---Lift-and-Drag)
 * [Project - Wind Turbine](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Project---Wind-Turbine)
