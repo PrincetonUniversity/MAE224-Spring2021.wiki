@@ -25,6 +25,6 @@
 
 # Lab Worksheet
 
-The worksheet document contains three parts. Part I and Part II contain conceptual questions and questions based on equipment and observation, and should be completed before conducting the formal experiment; Part III contains instructions for the experiment and related questions.
+The [worksheet](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab2/Lab%202%20Worksheet.docx) document contains three parts. Part I and Part II contain conceptual questions and questions based on equipment and observation, and should be completed before conducting the formal experiment; Part III contains instructions for the experiment and related questions.
 
 
