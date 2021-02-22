@@ -70,4 +70,5 @@ In our lab, a U-shaped tube connected to the Pitot tube is employed as our manom
 
 The [worksheet](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab2/Lab%202%20Worksheet.docx) document contains three parts. Part I and Part II contain conceptual questions and questions based on equipment and observation, and should be completed before conducting the formal experiment; Part III contains instructions for the experiment and related questions.
 
-
+# Lab Lecture Slide
+Here are the [slides](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab2/Lab2PitotTube_WB.pptx) for the lab lecture on Monday.
