@@ -33,17 +33,17 @@ In future studies in fluid mechanics, another direct derivation from the famous 
 To use a Pitot tube to measure the flow velocity, the most important part to recognize the stagnation point at the tip of the Pitot tube. The stagnation point indicates zero local velocity, and therefore Pitot tube actually measures the total pressure (also called stagnation pressure), which is the sum of static pressure (P<sub>1</sub>) and dynamic pressure (1/2ρV<sub>2</sub><sup>2</sup>) at the same height. 
 
 <p align="center">
-<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/pitot_tube_pic.png" width="450">  
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/pitot_tube_pic.png" width="350">  
 </p> 
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/bernoulii12.png" width="300">  
 </p> 
 
-In our lab, a U-shaped tube connected to the Pitot tube is employed as our manometer to measure pressure. The stagnation point is at the tip of the tiny metal tube. By combining the hydrostatic equations and the Bernoull's equation, velocity of the air flow blown from the larger tube can be calculated using the following equation after some proper approximations.
+In our lab, a U-shaped tube connected to the Pitot tube is employed as our manometer to measure pressure. The stagnation point is at the tip of the tiny metal tube. By combining the hydrostatic equations and Bernoull's equation, velocity of the air flow blown from the larger tube can be calculated using the following equation after some proper approximations.
 
 <p align="center">
-<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/pitot_tube.png" width="500">  
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/pitot_tube.jpg" width="500">  
 </p> 
 
 <p align="center">
