@@ -40,7 +40,7 @@ To use a Pitot tube to measure the flow velocity, the most important part to rec
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/bernoulii12.png" width="300">  
 </p> 
 
-In our lab, a U-shaped tube connected to the Pitot tube is employed as our manometer to measure pressure. The stagnation point is at the tip of the tiny metal tube. By combining the hydrostatic equations and Bernoull's equation, velocity of the air flow blown from the larger tube can be calculated using the following equation after some proper approximations.
+In our lab, a U-shaped tube connected to the Pitot tube is employed as our manometer to measure pressure. The stagnation point is at the tip of the tiny metal tube. By combining the hydrostatic equations and Bernoull's equation, velocity of the air flow blown from the larger tube can be calculated using the following equation after some proper approximations, where Δh is the height difference in the liquid manometer.
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/pitot_tube.jpg" width="500">  
