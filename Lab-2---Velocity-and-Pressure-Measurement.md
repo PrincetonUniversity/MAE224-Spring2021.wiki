@@ -19,12 +19,17 @@ The principle of Pitot tube is based on Bernoulli's equation. As covered in the 
 
 
 <p align="center">
-<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/cylinder.png" width="400">  
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/cylinder.png" width="600">  
 </p> 
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/Bernoulli.png" width="150">  
 </p> 
+
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/irrotationalpic.png" width="300">  
+</p> 
+
 
 
 
