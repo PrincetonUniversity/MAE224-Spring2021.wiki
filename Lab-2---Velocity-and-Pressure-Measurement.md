@@ -17,9 +17,9 @@ Pitot tube as a common way to measure air flow velocity is widely employed from 
 
 The principle of Pitot tube is based on Bernoulli's equation. As covered in the lab lecture, one way to derive Bernoulli's equation starts from applying Newton's second law to a tiny cylindrical element in the flow field, which will yield Euler's equation. By choosing the orientation of the cylindrical element to be streamwise, Bernoulli's equation could be obtained, which states that the sum of static pressure, dynamic pressure and gravitational potential is a constant along a certain streamline. In future studies in fluid mechanics, another direct derivation from the famous [Navier-Stokes equation](https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations) will tell you Bernoulli's equation can also hold across streamlines for [irrotational flow](https://en.wikipedia.org/wiki/Vorticity). 
 
-<div align=center>[[https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/Bernoulli.png|alt=Tiny cylindrical element in flow field]]
+<div align=center>[[https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/cylinder.png "Tiny cylindrical element in flow field"]]
 
-<div align=center>[[https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/Bernoulli.png|alt=Bernoulli's Equation]]
+<div align=center>[[https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/Bernoulli.png "Bernoulli's Equation"]]
 
 
 
