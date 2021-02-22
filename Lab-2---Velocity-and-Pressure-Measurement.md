@@ -1,11 +1,19 @@
 # Objectives
-* Understand pressure measurement using manometer and how to measure velocity using a Pitot-static tube.
+* Understand pressure measurement using manometer and how to measure velocity using a Pitot tube.
 * Apply Bernoulli’s Equation in conjunction with the hydrostatic equation (manometer) to measure velocity of air discharging from your mouth (as if blowing out a candle)
 * Compare with measurement of air speed using a hand-held anemometer. 
 
-
 # Introduction
 
+Pitot tube as a common way to measure air flow velocity is widely employed from F1 racing car to aircrafts.(See [wiki](https://en.wikipedia.org/wiki/Pitot_tube) for details. 
+
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/F11.jpg" width="300">  
+</p> 
+
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/boeing777.jpg" width="300">  
+</p> 
 
 
 # Lab Equipment
