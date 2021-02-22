@@ -15,9 +15,7 @@ Pitot tube as a common way to measure air flow velocity is widely employed from 
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/boeing777.jpg" width="300">  
 </p> 
 
-The principle of Pitot tube is based on Bernoulli's equation. As covered in the lab lecture, one way to derive Bernoulli's equation starts from applying Newton's second law to a tiny cylindrical element in the flow field, which will yield Euler's equation. By choosing the orientation of the cylindrical element to be streamwise, Bernoulli's equation could be obtained, which states that the sum of static pressure, dynamic pressure and gravitational potential is a constant along a certain streamline. 
-
-
+The principle of Pitot tube is based on Bernoulli's equation. As covered in the lab lecture, one way to derive Bernoulli's equation starts from applying Newton's second law to a tiny cylindrical element in the flow field, which will yield Euler's equation. By choosing the orientation of the cylindrical element to be streamwise, Bernoulli's equation could be obtained, which states that the sum of static pressure, dynamic pressure and gravitational potential is a constant along a certain streamline. The key underlying assumptions for Bernoulli's equation require the flow to be inviscid, incompressible and steady. Though these restrictions sound severe, Bernoull's equation is very useful.
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/cylinder.png" width="600">  
 </p> 
@@ -26,23 +24,33 @@ The principle of Pitot tube is based on Bernoulli's equation. As covered in the 
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/Bernoulli.png" width="300">  
 </p> 
 
-In future studies in fluid mechanics, another direct derivation from the famous [Navier-Stokes equation](https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations) will tell you Bernoulli's equation can also hold across streamlines for [irrotational flow](https://en.wikipedia.org/wiki/Vorticity). 
+In future studies in fluid mechanics, another direct derivation from the famous [Navier-Stokes equation](https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations) will tell you Bernoulli's equation can also hold across streamlines for [irrotational flow](https://en.wikipedia.org/wiki/Vorticity). (See detailed derivation in [Smits](www.efluids.com/efluids/books/Smits_text_part1.pdf), Section A.14)
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/irrotationalpic.png" width="450">  
 </p> 
 
-To use a Pitot tube to measure the flow velocity, the most important part to recognize the stagnation point at the tip of the Pitot tube. The stagnation point indicates zero local velocity, and therefore Pitot tube actually measures the total pressure (also called stagnation pressure), which is the sum of static pressure (P<sub>1</sub>) and dynamic pressure (1/2ρV<sub>2</sub><sup>2</sub> ) at the same height. 
-
+To use a Pitot tube to measure the flow velocity, the most important part to recognize the stagnation point at the tip of the Pitot tube. The stagnation point indicates zero local velocity, and therefore Pitot tube actually measures the total pressure (also called stagnation pressure), which is the sum of static pressure (P<sub>1</sub>) and dynamic pressure (1/2ρV<sub>2</sub><sup>2</sup>) at the same height. 
 
 <p align="center">
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/pitot_tube_pic.png" width="450">  
 </p> 
 
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/bernoulii12.png" width="300">  
+</p> 
+
+In our lab, a U-shaped tube connected to the Pitot tube is employed as our manometer to measure pressure. The stagnation point is at the tip of the tiny metal tube. By combining the hydrostatic equations and the Bernoull's equation, velocity of the air flow blown from the larger tube can be calculated using the following equation after some proper approximations.
 
 <p align="center">
-<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/bernoulii12.png" width="450">  
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/pitot_tube.png" width="500">  
 </p> 
+
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/airspeedeqn.png" width="300">  
+</p> 
+
+
 # Lab Equipment
 
 
