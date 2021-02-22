@@ -15,7 +15,7 @@ Pitot tube as a common way to measure air flow velocity is widely employed from 
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/boeing777.jpg" width="300">  
 </p> 
 
-The principle of Pitot tube is based on Bernoulli's equation. As covered in the lab lecture, one way to derive Bernoulli's equation starts from applying Newton's second law to a tiny cylindrical element in the flow field, which will yield Euler's equation. By choosing the orientation of the cylindrical element to be streamwise, Bernoulli's equation could be obtained, which states that the sum of static pressure, dynamic pressure and gravitational potential is a constant along a certain streamline. In future studies in fluid mechanics, another direct derivation from the famous [Navier-Stokes equation](https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations) will tell you Bernoulli's equation can also hold across streamlines for [irrotational flow](https://en.wikipedia.org/wiki/Vorticity). 
+The principle of Pitot tube is based on Bernoulli's equation. As covered in the lab lecture, one way to derive Bernoulli's equation starts from applying Newton's second law to a tiny cylindrical element in the flow field, which will yield Euler's equation. By choosing the orientation of the cylindrical element to be streamwise, Bernoulli's equation could be obtained, which states that the sum of static pressure, dynamic pressure and gravitational potential is a constant along a certain streamline. 
 
 
 <p align="center">
@@ -23,11 +23,13 @@ The principle of Pitot tube is based on Bernoulli's equation. As covered in the 
 </p> 
 
 <p align="center">
-<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/Bernoulli.png" width="150">  
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/Bernoulli.png" width="300">  
 </p> 
 
+In future studies in fluid mechanics, another direct derivation from the famous [Navier-Stokes equation](https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations) will tell you Bernoulli's equation can also hold across streamlines for [irrotational flow](https://en.wikipedia.org/wiki/Vorticity). 
+
 <p align="center">
-<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/irrotationalpic.png" width="300">  
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/irrotationalpic.png" width="450">  
 </p> 
 
 
