@@ -32,10 +32,17 @@ In future studies in fluid mechanics, another direct derivation from the famous 
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/irrotationalpic.png" width="450">  
 </p> 
 
+To use a Pitot tube to measure the flow velocity, the most important part to recognize the stagnation point at the tip of the Pitot tube. The stagnation point indicates zero local velocity, and therefore Pitot tube actually measures the total pressure (also called stagnation pressure), which is the sum of static pressure (P<sub>1</sub>) and dynamic pressure (1/2ρV<sub>2</sub><sup>2</sub> ) at the same height. 
 
 
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/pitot_tube_pic.png" width="450">  
+</p> 
 
 
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/lab2 images/bernoulii12.png" width="450">  
+</p> 
 # Lab Equipment
 
 
