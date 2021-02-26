@@ -8,6 +8,6 @@
 
 * Download Matlab classes for interacting with the Photon to your computer [[Link--make sure not to use the one from last semester's MAE221]](https://github.com/d008/MAE224/blob/master/Source%20Files/Particle/PhotonCode.ino)
 
-* Connect the servo and write code to get it to move [[Link]](https://github.com/d008/MAE224/wiki/Example-1-:-Read-and-Write-Pins)
+* Connect the servo and write code to get it to move [[Link]](https://github.com/d008/MAE224/wiki/Example-3-:-Servos)
 
 * Connect the pressure transducer and read a voltage [[Link]](https://github.com/d008/MAE224/wiki/Example-1-:-Read-and-Write-Pins)
