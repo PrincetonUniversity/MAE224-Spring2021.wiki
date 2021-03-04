@@ -57,7 +57,7 @@ if g.getConnection()
 end
 ```
 
-This will move the servo to the position set by your variable `servo_position_ticks`, which is a number ranging from 0 to 100. Note that in the code above, the `.move()` method is used only if Matlab is able to connect to the Photon (that is, if `g.getConnection()` returns True).
+This will move the servo to the position set by your variable `servo_position_ticks`, which is a number ranging from approximately 50 to 120. Note that in the code above, the `.move()` method is used only if Matlab is able to connect to the Photon (that is, if `g.getConnection()` returns True).
 
 ## Calibrating the servo position
 
