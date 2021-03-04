@@ -13,7 +13,7 @@ Boundary layers will be covered in greater detail in the lab lecture next week. 
 
 # Step 1: Calibrating the servo, which moves the pitot probe
 
-Measuring the boundary layer profile involves finding the velocity of the flow over a range of positions above the surface. To do this, you will move a pitot tube using a servo (controlled with the Particle Photon) linearly.
+Measuring the boundary layer profile involves finding the velocity of the flow over a range of positions above the surface. To do this, you will move a pitot tube linearly using a servo (connected to a Particle Photon).
 
 ## Setting up Matlab to communicate with the Photon
 
