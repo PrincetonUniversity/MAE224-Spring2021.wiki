@@ -11,7 +11,7 @@ Boundary layers will be covered in greater detail in the lab lecture next week. 
 </p>  
 
 
-# Step 1: Calibrating the servo, which moves the pitot probe
+# Calibrating the servo, which moves the pitot probe
 
 Measuring the boundary layer profile involves finding the velocity of the flow over a range of positions above the surface. To do this, you will move a pitot tube linearly using a servo (connected to a Particle Photon).
 
@@ -59,7 +59,7 @@ end
 
 This will move the servo to the position set by your variable `servo_position_ticks`, which is a number ranging from approximately 50 to 120. Note that in the code above, the `.move()` method is used only if Matlab is able to connect to the Photon (that is, if `g.getConnection()` returns True).
 
-## Calibrating the servo position
+## Calibrating the servo movements
 
 Now, we can make the servo move to some position set by a "tick" value, but we do not yet know what *physical* position this corresponds to. For our lab, we want to report the velocity in the boundary layer as a function of the distance above the channel surface, not as a function of the number of ticks we've made the servo move (which has no physical relevance).
 
@@ -67,6 +67,40 @@ So, we must calibrate the servo position; in other words, we must find out **wha
 
 As a hint, think about how you can use the [`polyfit`](https://www.mathworks.com/help/matlab/ref/polyfit.html) function in Matlab for this step of the lab.
 
-# Step 2: Velocity measurements in the boundary layer
+## Finding the lowest position of the servo
 
-Coming soon...
+Now that you know how many millimeters the servo moves when you change the tick position by a given amount, the final step in calibrating it is to find the tick position that just barely brings the pitot tube to the bottom surface of the channel. Ask your AI to install the servo/pitot tube in the wind tunnel, and work with them to find the tick position at which the probe is just barely touching the surface.
+
+Once you've done this, work with your group members to write out a linear equation that tells you the (position of the pitot probe above the surface) as a function of the (tick position you set the servo to in Matlab). To be super accurate, we want to know the position of the *center* of the pitot probe, which has an outer diameter of 2 mm, above the surface.
+
+# Velocity measurements with the pressure transducer
+
+In this lab, you will have to draw on your knowledge of pitot tubes from Lab 2 to calculate the velocity, given a pressure difference you measure with a pitot tube. Your AI has wired a Honeywell x pressure transducer to your Particle Photon, and connected the two probes from the pitot sensor to the transducer's two ports. With your group, use the data sheet for pressure transducer provided below to relate the voltage difference that the transducer measures to the corresponding velocity.
+
+<p align="center">
+<img src="https://github.com/d008/MAE224/blob/master/Lab%20Equipment%20and%20Etc/HSCDRRN001NDAA3%20Lab%203%20Low%20Range%20Pitot%20Tube%20Sensor.png" width="600">  
+</p> 
+
+The output of the pressure transducer is wired to the analog pin `A0` on your Photon. Work with your group members to write a script that continuously prints (a) the voltage measured by the transducer, (b) the corresponding pressure, using the calibration equation above, and (c) the corresponding velocity, using the Bernoulli equation. When you have this working, ask your AI to blow into the end of the probe, and see if you're calculating a reasonable velocity (what were the typical velocities you measured by blowing into the pitot probe connected to a manometer in Lab 2?).
+
+# Running the experiment
+
+Now that you've gotten used to controlling the servo and making measurements with the pressure transducer, it's time to write the code you'll use to run the experiment. The lab will involve determining **six total velocity profiles**, each obtained by making velocity measurements at different heights above the channel surface. You will do this at **two positions along the channel**, and with **three wind tunnel air speeds**, for a total of six velocity profiles.
+
+Moreover, for every position at which you're making a velocity measurement, you'll want to make ~20 measurements, for two reasons. First, having many measurements to average will reduce the experimental error associated with each datapoint you report. Second, we do not know if the boundary layer will be laminar or turbulent--if it is turbulent, there will be *natural* fluctuations in the velocity (that may appear to be error at first glance!) that we need to average out in order to obtain the *average* velocity profile.
+
+This may sound incredibly tedious. Luckily, we can make use of loops in Matlab to drastically reduce the amount of manual input we need to provide to the software as we're collecting data. Work with your group to write a Matlab script that can be run once per velocity profile you're obtaining (so you'll run it six times). Here is a suggestion for the structure of your loops:
+
+```matlab
+for ... % each position you want to move to
+   
+   % move the servo to this position
+   % wait a few seconds for the velocity profile to stabilize
+   
+   for ... % the 20 measurements you want to make at each position
+
+      % record the pressure
+
+   end
+end
+```
