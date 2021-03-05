@@ -16,6 +16,8 @@ Before you go on, talk with your group and make sure you understand what the sol
 
 One canonical fluid dynamics problem is the **laminar boundary layer growing over a flat plate**. When a flat plate is introduced to a uniform, laminar flow parallel to the plate surface, as sketched above, the thickness of the boundary layer grows as ![](https://github.com/d008/MAE224/blob/master/equations/deltasimx.png), which means the thickness is proportional to the square root of the position along the plate.
 
+Boundary layers eventually become **turbulent** far enough down a plate, typically starting the transition around Re_x = 10^5 and becoming fully turbulent by Re_x = 3x10^6, where Re_x is the Reynolds number based on distance x.
+
 # Calibrating the servo, which moves the pitot probe
 
 Measuring the boundary layer profile involves finding the velocity of the flow over a range of positions above the surface. To do this, you will move a pitot tube linearly using a servo (connected to a Particle Photon).
@@ -115,3 +117,34 @@ If you're making *n* pressure measurements at *m* locations each, a good option 
 You're setting the position of the servo with a "tick", which you can convert to a height (with your calibration), and you're recording voltages from the pressure transducer, which you'll convert to velocities. A question comes up: **should you save your data in these "raw" units (ticks and voltages), or convert them right away to the quantities that are relevant for this lab (heights and velocities) and save those?** Consider what would happen if, next week when you're making figures for your lab report, you realized you might have forgotten the 2 in the Bernoulli equation when converting the pressure to the velocity, or you might have used the calibration equation for the wrong pressure transducer, but you no longer have the Matlab file that you used to take the data to refer to. If you saved the velocities, but not the voltages, you'd be out of luck. Since the conversion from the "raw" units to the "physically-relevant" ones is computationally very fast in this case (you're just evaluating some algebraic equations), to avoid scenarios like this, **it's recommended that you store data in the "raw" units (tick positions, voltages), and then convert to the physically-relevant ones in the scripts you use to analyze your data**.
 
 # Analyzing your results for the report: how do the boundary layers behave?
+
+## Lab Write-Up  
+
+Your report is expected to include:  
+### Abstract (10%)  
+- A short paragraph summarizing your work, including the task and the results.   
+
+### Introduction (15%)   
+- Clearly state lab objective.  
+- Physics of boundary layers.  
+o	Why do they exist?  
+o	What do you expect the boundary layer to look like in the channel?
+
+### Experimental procedure (10%) 
+- Calibration of the servo motor.
+- Explain why and how you made each of your measurements, and explain the data processing you employed to arrive at your final results.
+
+### Results (15%) 
+- Show one figure of the velocities in all six measured boundary layers (with vertical position on the vertical axis, and velocity on the horizontal axis. Include error bars corresponding to the standard deviation of the measured velocities.
+- As a separate plot, show the boundary layer thickness as a function of position for the three different free-stream velocities.
+
+### Discussion (35%) (**done individually**)
+- **Explain** if your results were what you expected- don't just state what trends you saw. Why did these observed trends occur? 
+- Compare the boundary layer growth to the growth of a laminar boundary layer over a flat plate. How similar are they? Discuss some reasons that they might differ. [??? Maybe they can rescale their results to dimensionless units, and compare them against the Blasius solution we give them. They can also compare the growth of the boundary layer (delta vs x) to the power-law relations for laminar and turbulent boundary layers?]
+- Calculate, for a flat plate boundary layer that is initially laminar, at what *x* position you'd expect it to become turbulent. Where is this in relation to the locations at which you made measurements?
+- Comment on the standard deviation of the velocities you measure. What sets how big these are?
+- What other techniques could someone have employed to measure the velocity in a similar flow? 
+- Follow the [Error Analysis Guidelines from Lab 2](https://github.com/d008/MAE224/wiki/Lab-2:-Pipe-Flow#error-analysis-guidelines) to perform a similar error analysis in which you propagate uncertainty in your measurements--the reported accuracy of the pressure transducer--to uncertainties in your velocities. Comment on the differences between this source of uncertainty and the variability in velocities you measure at a single location/flow rate. [???]
+
+### Conclusions (15%)  (**done individually**)
+- Summarize your **findings** (don’t just state what you did!).  
