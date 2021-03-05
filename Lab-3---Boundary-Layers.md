@@ -2,15 +2,19 @@ Today, we explore the **velocity profile** in a **channel flow** (ie, how the ve
 
 In measuring the velocity profile in the flow, you should see the presence of a **boundary layer**, which changes in thickness with the position in the tunnel (*x*) and the flow speed (*U*).
 
-## Quick intro to boundary layers
+## Recap of boundary layers
 
-Boundary layers were covered in the Monday lab lecture, and you'll study them in greater depth in the fluids lecture course. A quick recap: when a fluid is flowing over a solid surface (such as an airplane wing or, in this lab, the bottom surface of a wind tunnel), friction causes the air directly on top of the surface to "stick" to the surface, and its velocity is 0. The boundary layer is the region of the flow above this surface in which the velocity goes from 0 (directly above the surface) to the nearly-constant velocity well above the surface. As we'll learn next week, the boundary layer gets thicker and thicker along the direction of the flow, as is sketched in the image below.
+In order to satisfy the no-slip condition at solid boundaries in flows at high Reynolds numbers, a thin boundary layer forms in which the velocity changes from 0 at the wall to the free-stream value U at some distance away. The boundary layer thickness ![](https://github.com/d008/MAE224/blob/master/equations/delta.png) is typically defined as the distance from the wall at which the velocity reaches 99% of the free-stream value, U. For laminar flow over a flat plate, one can show that the boundary layer thickness ![](https://github.com/d008/MAE224/blob/master/equations/delta.png) grows as ![](https://github.com/d008/MAE224/blob/master/equations/sqrtx.png). Use dimensional analysis together with the fact that ![](https://github.com/d008/MAE224/blob/master/equations/deltasimx.png) to figure out the functional form for ![](https://github.com/d008/MAE224/blob/master/equations/delta.png). That is, consider the dimensions of the other important variables (U and ![](https://github.com/d008/MAE224/blob/master/equations/nu.png)) to see how they can fit together with ![](https://github.com/d008/MAE224/blob/master/equations/sqrtx.png) to form a length scale. This will be correct up to a numerical prefactor, which turns out to be about 4.91.
+
+Boundary layers were covered in the Monday lab lecture, and you'll study them in greater depth in the fluids lecture course. A quick recap: when a fluid is flowing over a solid surface (such as an airplane wing or, in this lab, the bottom surface of a wind tunnel), **friction** causes the air directly on top of the surface to "stick" to the surface, and its velocity is 0. **The boundary layer is the region of the flow above this surface in which the velocity goes from 0** (directly above the surface) **to the nearly-constant velocity well above the surface** (we'll define it to be the point at which the velocity is 99% of the free-stream velocity). The **thickness of the boundary layer ![](https://github.com/d008/MAE224/blob/master/equations/delta.png) grows** along the direction of the flow (it increase with *x*), as is sketched in the image below.
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/BL1.png" width="600">  
 </p>  
 
 Before you go on, talk with your group and make sure you understand what the solid thick line, arrows, and curved dashed line correspond to in the figure above!
+
+One canonical fluid dynamics problem is the **laminar boundary layer growing over a flat plate**. When a flat plate is introduced to a uniform, laminar flow parallel to the plate surface, as sketched above, the thickness of the boundary layer grows as ![](https://github.com/d008/MAE224/blob/master/equations/deltasimx.png), which means the thickness is proportional to the square root of the position along the plate.
 
 # Calibrating the servo, which moves the pitot probe
 
@@ -58,7 +62,7 @@ if g.getConnection()
 end
 ```
 
-This will move the servo to the position set by your variable `servo_position_ticks`, which is a number ranging from approximately 50 to 120. Note that in the code above, the `.move()` method is used only if Matlab is able to connect to the Photon (that is, if `g.getConnection()` returns True).
+This will move the servo to the position set by your variable `servo_position_ticks`, which is a number ranging from approximately 60 to 115. Note that in the code above, the `.move()` method is used only if Matlab is able to connect to the Photon (that is, if `g.getConnection()` returns True).
 
 ## Calibrating the servo movements
 
