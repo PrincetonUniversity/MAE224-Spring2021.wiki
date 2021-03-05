@@ -101,6 +101,8 @@ This may sound incredibly tedious. Luckily, we can make use of loops in Matlab t
 Here is a suggestion for the structure of your loops:
 
 ```matlab
+% pre-allocate the array that stores all your data
+
 for ... % each position you want to move to
    
    % move the servo to this position
@@ -109,8 +111,11 @@ for ... % each position you want to move to
    for ... % the 20 measurements you want to make at each position
 
       % record the pressure
+      % wait ~ half a second
 
    end
+
+   % save all your data to a file, in case the code crashes and you need to restart
 end
 ```
 
