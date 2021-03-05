@@ -1,15 +1,16 @@
-Today, we explore the velocity profile of a shear layer in a channel flow. You will do this by measuring the velocity along the cross section of the channel using a pitot tube. Pitot tubes can be used, with the help of Bernoulli’s equation, to measure the velocity at a point in the flow.  Actuators connected to the pitot tubes allow the pitot tubes to be moved up and down with commands from the Photon. You will again be using pressure transducers to measure pressure differences. 
+Today, we explore the **velocity profile** in a **channel flow** (ie, how the velocity changes as a function of the distance from the channel wall). You will do this by measuring the velocity along the cross section of the channel using a **pitot tube**. An actuator (**servo**) connected to the pitot tube allows it to be moved up and down with commands from the Photon. A **pressure transducer** connected to the pitot tube will record the difference in pressure between the total pressure and the static pressure.
 
-The objective is to measure the boundary layer thickness as a function of wind tunnel speed and position. To do this, you will first obtain plots of velocity vs. distance from the wall in the channel. The boundary layer should be clearly visible!
+In measuring the velocity profile in the flow, you should see the presence of a **boundary layer**, which changes in thickness with the position in the tunnel (*x*) and the flow speed (*U*).
 
 ## Quick intro to boundary layers
 
-Boundary layers will be covered in greater detail in the lab lecture next week. When a fluid is flowing over a solid surface (such as an airplane wing or, in this lab, the bottom surface of a wind tunnel), friction causes the air directly on top of the surface to "stick" to the surface, and its velocity is 0. The boundary layer is the region of the flow above this surface in which the velocity goes from 0 (directly above the surface) to the nearly-constant velocity well above the surface. As we'll learn next week, the boundary layer gets thicker and thicker along the direction of the flow, as is sketched in the image below.
+Boundary layers were covered in the Monday lab lecture, and you'll study them in greater depth in the fluids lecture course. A quick recap: when a fluid is flowing over a solid surface (such as an airplane wing or, in this lab, the bottom surface of a wind tunnel), friction causes the air directly on top of the surface to "stick" to the surface, and its velocity is 0. The boundary layer is the region of the flow above this surface in which the velocity goes from 0 (directly above the surface) to the nearly-constant velocity well above the surface. As we'll learn next week, the boundary layer gets thicker and thicker along the direction of the flow, as is sketched in the image below.
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/BL1.png" width="600">  
 </p>  
 
+Before you go on, talk with your group and make sure you understand what the solid thick line, arrows, and curved dashed line correspond to in the figure above!
 
 # Calibrating the servo, which moves the pitot probe
 
@@ -17,7 +18,7 @@ Measuring the boundary layer profile involves finding the velocity of the flow o
 
 ## Setting up Matlab to communicate with the Photon
 
-As in Thermo last semester, you'll control the Particle Photon using Matlab. To get this set up, add the file [`photon.m`](https://github.com/d008/MAE224/blob/master/Source%20Files/MATLAB%20v1/Photon.m), which defines the `Photon` class with which we interact with the Particle Photon, to your Matlab path. **This is a different file than the `photon.m` that was used in thermo, so make sure you're using the right one!** It may be easiest to delete the file from last year, so there's no confusion.
+As in Thermo last semester, you'll control the Particle Photon using Matlab. To get this set up, add the file [`photon.m`](https://github.com/d008/MAE224/blob/master/Source%20Files/MATLAB%20v1/Photon.m), which defines the `Photon` class with which we interact with the Particle Photon, to your Matlab path. **This is a different file than the `photon.m` that was used in Thermo last semester, so make sure you're using the right one!** It may be easiest to delete the file from last year, so there's no confusion.
 
 Your AI will give you the photon name and access token which you can use to communicate with your group's Photon.
 
@@ -104,3 +105,9 @@ for ... % each position you want to move to
    end
 end
 ```
+
+If you're making *n* pressure measurements at *m* locations each, a good option for storing your data would be to put it into an [array](https://www.mathworks.com/help/matlab/matrices-and-arrays.html), in which the rows each correspond to one position of the transducer, and the columns correspond to the 20 measurements you make at each position. You'll also want to record the position of the servo at each row. Refer to the portion of the [Matlab tutorial](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab0/MATLAB_Tutorial.m) on saving and loading data, and make your script save data (to a well-organized directory on your computer!) periodically, so if your code crashes or the connection is lost mid-experiment, you don't need to re-start from scratch.
+
+You're setting the position of the servo with a "tick", which you can convert to a height (with your calibration), and you're recording voltages from the pressure transducer, which you'll convert to velocities. A question comes up: **should you save your data in these "raw" units (ticks and voltages), or convert them right away to the quantities that are relevant for this lab (heights and velocities) and save those?** Consider what would happen if, next week when you're making figures for your lab report, you realized you might have forgotten the 2 in the Bernoulli equation when converting the pressure to the velocity, or you might have used the calibration equation for the wrong pressure transducer, but you no longer have the Matlab file that you used to take the data to refer to. If you saved the velocities, but not the voltages, you'd be out of luck. Since the conversion from the "raw" units to the "physically-relevant" ones is computationally very fast in this case (you're just evaluating some algebraic equations), to avoid scenarios like this, **it's recommended that you store data in the "raw" units (tick positions, voltages), and then convert to the physically-relevant ones in the scripts you use to analyze your data**.
+
+# Analyzing your results for the report: how do the boundary layers behave?
