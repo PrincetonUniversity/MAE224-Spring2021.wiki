@@ -96,7 +96,7 @@ Now that you've gotten used to controlling the servo and making measurements wit
 
 Moreover, for every position at which you're making a velocity measurement, you'll want to make ~20 measurements, for two reasons. First, having many measurements to average will reduce the experimental error associated with each datapoint you report. Second, we do not know if the boundary layer will be laminar or turbulent--if it is turbulent, there will be *natural* fluctuations in the velocity (that may appear to be error at first glance!) that we need to average out in order to obtain the *average* velocity profile.
 
-This may sound incredibly tedious. Luckily, we can make use of loops in Matlab to drastically reduce the amount of manual input we need to provide to the software as we're collecting data. Work with your group to write a Matlab script that can be run once per velocity profile you're obtaining (so you'll run it six times). Here is a suggestion for the structure of your loops:
+This may sound incredibly tedious. Luckily, we can make use of loops in Matlab to drastically reduce the amount of manual input we need to provide to the software as we're collecting data. Work with your group to write a Matlab script that can be run once per velocity profile you're obtaining (so you'll run it six times). You'll want to have **finer resolution near the surface** (measuring the velocity at every tick position for the first 20 ticks, say), but after that, you can have coarser resolution (skipping every other position, for example) to save time. Here is a suggestion for the structure of your loops:
 
 ```matlab
 for ... % each position you want to move to
@@ -124,7 +124,7 @@ Your report is expected to include:
 ### Abstract (10%)  
 - A short paragraph summarizing your work, including the task and the results.   
 
-### Introduction (15%)   
+### Introduction (15%)
 - Clearly state lab objective.  
 - Physics of boundary layers.  
 o	Why do they exist?  
