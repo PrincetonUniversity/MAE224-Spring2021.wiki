@@ -49,7 +49,6 @@ access_token = 'abc123'; % YOUR ACCESS TOKEN HERE
 
 %Instantiates a new Photon object
 g = Photon(photon_name,access_token);
-g.getConnectedDevices();
 ```
 
 Now, `g` is an instance of the `Photon` class, which you will use to interact with the Photon device in the lab. To tell Matlab that a servo is attached to pin `D0`, use the following code:
@@ -59,12 +58,10 @@ g.attachServo('D0');
 
 To move the servo, use the following code:
 ```matlab
-if g.getConnection()
-    current_position_ticks = g.move(servo_position_ticks);
-end
+current_position_ticks = g.move(servo_position_ticks);
 ```
 
-This will move the servo to the position set by your variable `servo_position_ticks`, which is a number ranging from approximately 60 to 115. Note that in the code above, the `.move()` method is used only if Matlab is able to connect to the Photon (that is, if `g.getConnection()` returns True).
+This will move the servo to the position set by your variable `servo_position_ticks`, which is a number ranging from approximately 60 to 115.
 
 ## Calibrating the servo movements
 
