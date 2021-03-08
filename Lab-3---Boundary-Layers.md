@@ -88,7 +88,7 @@ In this lab, you will have to draw on your knowledge of pitot tubes from Lab 2 t
 <img src="https://github.com/d008/MAE224/blob/master/Lab%20Equipment%20and%20Etc/HSCDRRN001NDAA3%20Lab%203%20Low%20Range%20Pitot%20Tube%20Sensor.png" width="600">  
 </p> 
 
-The output of the pressure transducer is wired to the analog pin `A0` on your Photon. Work with your group members to write a new Matab script (called `print_data_continuously.m`, say) that continuously prints (a) the voltage measured by the transducer, using `g.AnalogRead(read_pin)`, (b) the corresponding pressure, using the calibration equation above, and (c) the corresponding velocity, using the Bernoulli equation. When you have this working, ask your AI to install the pitot probe in the wind tunnel and turn it on, and see if you're calculating a reasonable velocity. Try moving the pitot probe to a new position with `move_servo.m` and see if the velocity changes as you expect it to!
+The output of the pressure transducer is wired to the analog pin `A0` on your Photon. Work with your group members to write a new Matab script (called `print_data_continuously.m`, say) that continuously prints (a) the voltage measured by the transducer, using `g.analogRead(read_pin)`, (b) the corresponding pressure, using the calibration equation above, and (c) the corresponding velocity, using the Bernoulli equation. When you have this working, ask your AI to install the pitot probe in the wind tunnel and turn it on, and see if you're calculating a reasonable velocity. Try moving the pitot probe to a new position with `move_servo.m` and see if the velocity changes as you expect it to!
 
 # Running the experiment
 
