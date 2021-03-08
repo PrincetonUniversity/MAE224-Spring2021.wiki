@@ -4,7 +4,7 @@ In measuring the velocity profile in the flow, you should see the presence of a 
 
 ## Viewing the Photons and servos remotely
 
-A camera in the lab is set up to observe the servos, so you can see when you've gotten your servo to move. Get the **IP address**, **username**, and **password** from your AI, and then navigate to the IP address in Chrome. Download the plugin and launch the app, then re-enter the IP address, username, and password. *Please do not control the camera from the app!*
+A camera in the lab is set up to observe the servos, so you can see when you've gotten your servo to move. One person from each group should get the **IP address**, **username**, and **password** from your AI, and then navigate to the IP address in Chrome. Download the plugin and launch the app, then re-enter the IP address, username, and password. *Please do not control the camera from the app!*
 
 
 ## Recap of boundary layers
@@ -82,7 +82,7 @@ Once you've done this, work with your group members to write out a linear equati
 
 # Velocity measurements with the pressure transducer
 
-In this lab, you will have to draw on your knowledge of pitot tubes from Lab 2 to calculate the velocity, given a pressure difference you measure with a pitot tube. Your AI has wired a Honeywell pressure transducer to your Particle Photon, and connected the two probes (total pressure and static pressure) from the pitot sensor to the transducer's two ports. With your group, use the data sheet for pressure transducer provided below to relate the voltage difference that the transducer measures to the corresponding velocity.
+In this lab, you will have to draw on your knowledge of pitot tubes from Lab 2 to calculate the velocity, given a pressure difference you measure with a pitot tube. Your AI has wired a Honeywell pressure transducer to your Particle Photon, and connected the two probes (total pressure and static pressure) from the pitot sensor to the transducer's two ports. With your group, use the data sheet for pressure transducer provided below to relate the voltage difference that the transducer measures to the corresponding velocity. (With the Photon, the voltage supplied V+ is 3.3 V.)
 
 <p align="center">
 <img src="https://github.com/d008/MAE224/blob/master/Lab%20Equipment%20and%20Etc/HSCDRRN001NDAA3%20Lab%203%20Low%20Range%20Pitot%20Tube%20Sensor.png" width="600">  
