@@ -1,6 +1,11 @@
 Today, we explore the **velocity profile** in a **channel flow** (ie, how the velocity changes as a function of the distance from the channel wall), which exhibits **boundary layers**. You will do this by measuring the velocity along the cross section of the channel using a **pitot tube**. An actuator (**servo**) connected to the pitot tube allows it to be moved up and down with commands from the Photon. A **pressure transducer** connected to the pitot tube will record the difference in pressure between the total pressure and the static pressure.
 
-In measuring the velocity profile in the flow, you should see the presence of a **boundary layer**, which changes in thickness with the position in the tunnel (*x*) and the flow speed (*U*).
+In measuring the velocity profile in the flow, you should see the presence of a **boundary layer**, which changes in thickness with the position in the tunnel (*x*) and the flow speed (*U*). We will see how the boundary layer changes with **flow speed** (making measurements with the wind tunnel at three different speeds) and **position** (making measurements at two positions along the wind tunnel).
+
+## Viewing the Photons and servos remotely
+
+A camera in the lab is set up to observe the servos, so you can see when you've gotten your servo to move. Get the **IP address**, **username**, and **password** from your AI, and then navigate to the IP address in Chrome. Download the plugin and launch the app, then re-enter the IP address, username, and password. *Please do not control the camera from the app!*
+
 
 ## Recap of boundary layers
 
@@ -19,10 +24,6 @@ Boundary layers eventually become **turbulent** far enough down a plate, typical
 # Calibrating the servo, which moves the pitot probe
 
 Measuring the boundary layer profile involves finding the velocity of the flow over a range of positions above the surface. To do this, you will move a pitot tube linearly using a servo (connected to a Particle Photon).
-
-## Viewing the Photons and servos remotely
-
-A camera in the lab is set up to observe the servos, so you can see when you've gotten your servo to move. Get the **IP address**, **username**, and **password** from your AI, and then navigate to the IP address in Chrome. Download the plugin and launch the app, then re-enter the IP address, username, and password. *Please do not control the camera from the app!*
 
 ## Setting up Matlab to communicate with the Photon
 
