@@ -112,7 +112,9 @@ g = Photon(photon_name,atoken);
 g.attachServo('D0');
 
 % Define the tick positions to test, a vector called
-% "tick_positions_to_test".
+% "tick_positions_to_test". Measure every position for the first 20 positions 
+% above the surface, then every other position until you get to halfway up the
+% channel height (the total height is 78 mm).
 % ...
 
 % Create an array called "voltages" to store the recorded voltages in. The 
