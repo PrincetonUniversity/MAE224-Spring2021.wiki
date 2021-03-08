@@ -4,7 +4,7 @@ In measuring the velocity profile in the flow, you should see the presence of a 
 
 ## Recap of boundary layers
 
-Boundary layers were covered in the Monday lab lecture, and you'll study them in greater depth in the fluids lecture course. A quick recap: when a fluid is flowing over a solid surface (such as an airplane wing or, in this lab, the bottom surface of a wind tunnel), **friction** causes the air directly on top of the surface to "stick" to the surface, and its velocity is 0. **The boundary layer is the region of the flow above this surface in which the velocity goes from 0** (directly above the surface) **to the nearly-constant velocity well above the surface** (we'll define it to be the point at which the velocity is 99% of the free-stream velocity). The **thickness of the boundary layer ![](https://github.com/d008/MAE224/blob/master/equations/delta.png) grows** along the direction of the flow (it increase with *x*), as is sketched in the image below.
+Boundary layers were covered in the Monday lab lecture, and you'll study them in greater depth in the fluids lecture course. A quick recap: when a fluid is flowing over a solid surface (such as an airplane wing or, in this lab, the bottom surface of a wind tunnel), **friction** causes the fluid directly on top of the surface to "stick" to the surface, and its velocity is 0. **The boundary layer is the region of the flow above this surface in which the velocity goes from 0** (directly above the surface) **to the nearly-constant velocity well above the surface** (we'll define it to be the point at which the velocity is 99% of the free-stream velocity). The **thickness of the boundary layer ![](https://github.com/d008/MAE224/blob/master/equations/delta.png) grows** along the direction of the flow (it increase with *x*), as is sketched in the image below.
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/BL1.png" width="600">  
@@ -44,7 +44,7 @@ White | Signal | SIG
 <img src="https://github.com/mkfu/MAE224/blob/master/images/example2circuit.png" width="600">  
 </p>   
 
-At the start of your Matlab script, set up the connection to the Photon with the following code:
+Create one Matlab script (called `move_servo.m`, say), that you'll be able to use to move the servo throughout the course of this lab. At the start of your Matlab script, set up the connection to the Photon with the following code:
 ```matlab
 photon_name =  'my_photon'; % YOUR PHOTON ID OR NAME HERE
 access_token = 'abc123'; % YOUR ACCESS TOKEN HERE
@@ -63,7 +63,7 @@ To move the servo, use the following code:
 g.move(servo_position_ticks);
 ```
 
-This will move the servo to the position set by your variable `servo_position_ticks`, which is a number ranging from approximately 60 to 115. Create one Matlab script (called `move_servo.m`, say), that you'll be able to use to move the servo throughout the course of this lab.
+This will move the servo to the position set by your variable `servo_position_ticks`, which is a number ranging from approximately 60 to 115. 
 
 ## Calibrating the servo movements
 
@@ -87,7 +87,7 @@ In this lab, you will have to draw on your knowledge of pitot tubes from Lab 2 t
 <img src="https://github.com/d008/MAE224/blob/master/Lab%20Equipment%20and%20Etc/HSCDRRN001NDAA3%20Lab%203%20Low%20Range%20Pitot%20Tube%20Sensor.png" width="600">  
 </p> 
 
-The output of the pressure transducer is wired to the analog pin `A0` on your Photon. Work with your group members to write a script that continuously prints (a) the voltage measured by the transducer, using `g.AnalogRead(read_pin)`, (b) the corresponding pressure, using the calibration equation above, and (c) the corresponding velocity, using the Bernoulli equation. When you have this working, ask your AI to blow into the end of the probe, and see if you're calculating a reasonable velocity (what were the typical velocities you measured by blowing into the pitot probe connected to a manometer in Lab 2?).
+The output of the pressure transducer is wired to the analog pin `A0` on your Photon. Work with your group members to write a new Matab script (called `print_data_continuously.m`, say) that continuously prints (a) the voltage measured by the transducer, using `g.AnalogRead(read_pin)`, (b) the corresponding pressure, using the calibration equation above, and (c) the corresponding velocity, using the Bernoulli equation. When you have this working, ask your AI to install the pitot probe in the wind tunnel and turn it on, and see if you're calculating a reasonable velocity. Try moving the pitot probe to a new position with `move_servo.m` and see if the velocity changes as you expect it to!
 
 # Running the experiment
 
