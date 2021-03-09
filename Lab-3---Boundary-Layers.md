@@ -1,4 +1,4 @@
-Today, we explore the **velocity profile** in a **channel flow** (ie, how the velocity changes as a function of the distance from the channel wall), which exhibits **boundary layers**. You will do this by measuring the velocity along the cross section of the channel using a **pitot tube**. An actuator (**servo**) connected to the pitot tube allows it to be moved up and down with commands from the Photon. A **pressure transducer** connected to the pitot tube will record the difference in pressure between the total pressure and the static pressure.
+Today, we explore the **velocity profile** in a **channel flow** (ie, how the velocity changes as a function of the distance from the channel wall), which exhibits **boundary layers**. You will do this by measuring the velocity along the cross section of the channel using a **pitot tube**. An actuator (**servo**) connected to the pitot tube allows it to be moved up and down (in the *y* direction) with commands from the Photon. A **pressure transducer** connected to the pitot tube will record the difference in pressure between the total pressure and the static pressure.
 
 In measuring the velocity profile in the flow, you should see the presence of a **boundary layer**, which changes in thickness with the position in the tunnel (*x*) and the flow speed (*U*). We will see how the boundary layer changes with **flow speed** (making measurements with the wind tunnel at three different speeds) and **position** (making measurements at two positions along the wind tunnel).
 
@@ -9,7 +9,7 @@ A camera in the lab is set up to observe the servos, so you can see when you've 
 
 ## Recap of boundary layers
 
-Boundary layers were covered in the Monday lab lecture, and you'll study them in greater depth in the fluids lecture course. A quick recap: when a fluid is flowing over a solid surface (such as an airplane wing or, in this lab, the bottom surface of a wind tunnel), **friction** causes the fluid directly on top of the surface to "stick" to the surface, and its velocity is 0. **The boundary layer is the region of the flow above this surface in which the velocity goes from 0** (directly above the surface) **to the nearly-constant velocity well above the surface** (we'll define it to be the point at which the velocity is 99% of the free-stream velocity). The **thickness of the boundary layer ![](https://github.com/d008/MAE224/blob/master/equations/delta.png) grows** along the direction of the flow (it increase with *x*), as is sketched in the image below.
+Boundary layers were covered in the Monday lab lecture, and you'll study them in greater depth in the fluids lecture course. A quick recap: when a fluid is flowing over a solid surface (such as an airplane wing or, in this lab, the bottom surface of a wind tunnel), **friction** causes the fluid directly on top of the surface to "stick" to the surface, and its velocity is 0. **The boundary layer is the region of the flow above this surface in which the velocity goes from 0** (directly above the surface) **to the nearly-constant velocity well above the surface** (we'll define it to be the point at which the velocity is 99% of the free-stream velocity). The **thickness of the boundary layer ![](https://github.com/d008/MAE224/blob/master/equations/delta.png) grows** along the direction of the flow (it increases with *x*), as is sketched in the image below.
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/BL1.png" width="600">  
@@ -68,7 +68,7 @@ This will move the servo to the position set by your variable `servo_position_ti
 
 ## Calibrating the servo movements
 
-Now, we can make the servo move to some position set by a "tick" value, but we do not yet know what *physical* position this corresponds to. For our lab, we want to report the velocity in the boundary layer as a function of the distance above the channel surface, not as a function of the number of ticks we've made the servo move (which has no physical relevance).
+Now, we can make the servo move to some position set by a "tick" value, but we do not yet know what *physical* position this corresponds to. For our lab, we want to report the velocity in the boundary layer as a function of the distance above the channel surface *y*, not as a function of the number of ticks we've made the servo move (which has no physical relevance).
 
 So, we must calibrate the servo position; in other words, we must find out **what the change in position of the servo is (in millimeters, for example) per the change in "ticks" we set in Matlab**. Talk with your group and try to figure out how you can determine this quantity (millimeters/tick) for your group's servo. Your AI has a ruler in the lab that they can help make measurements with. In your lab report, you should include what the (millimeters/tick) value is for your servo, explain what procedure you used to determine it, and show a figure that presents your calibration data and the way you got the calibration from the data.
 
@@ -92,9 +92,9 @@ The output of the pressure transducer is wired to the analog pin `A0` on your Ph
 
 # Running the experiment
 
-Now that you've gotten used to controlling the servo and making measurements with the pressure transducer, it's time to write the code you'll use to run the experiment. The lab will involve determining **six total velocity profiles**, each obtained by making velocity measurements at different heights above the channel surface. You will do this at **two positions along the channel**, and with **three wind tunnel air speeds**, for a total of six velocity profiles. The measurements will be done at *x* = 0.494 m and *x* = 1.495 m along the wind tunnel.
+Now that you've gotten used to controlling the servo and making measurements with the pressure transducer, it's time to write the code you'll use to run the experiment. The lab will involve determining **six total velocity profiles**, each obtained by making velocity measurements at different heights (*y* values) above the channel surface. You will do this at **two positions along the channel** (two *x* values), and with **three wind tunnel air speeds**, for a total of six velocity profiles. The measurements will be done at *x* = 0.494 m (the "closer" position) and *x* = 1.495 m (the "farther" position) along the wind tunnel.
 
-Moreover, for every position at which you're making a velocity measurement, you'll want to make ~20 measurements, for two reasons. First, having many measurements to average will reduce the experimental error associated with each datapoint you report. Second, we do not know if the boundary layer will be laminar or turbulent--if it is turbulent, there will be *natural* fluctuations in the velocity (that may appear to be error at first glance!) that we need to average out in order to obtain the *average* velocity profile.
+Moreover, for every *y* position at which you're making a velocity measurement, you'll want to make ~20 measurements, for two reasons. First, having many measurements to average will reduce the experimental error associated with each datapoint you report. Second, we do not know if the boundary layer will be laminar or turbulent--if it is turbulent, there will be *natural* fluctuations in the velocity (that may appear to be error at first glance!) that we need to average out in order to obtain the *average* velocity profile.
 
 This may sound incredibly tedious. Luckily, we can make use of loops in Matlab to drastically reduce the amount of manual input we need to provide to the software as we're collecting data. The code below serves as a template for the script you can use to take data. **Work with your group to fill in code marked with the ellipses (...) to create a script that you can run once per velocity profile.**
 
@@ -117,7 +117,7 @@ g.attachServo('D0');
 % channel height (the total height is 78 mm).
 % ...
 
-% Create an array called "voltages" to store the recorded voltages in. The 
+% Create a 2D array called "voltages" to store the recorded voltages in. The 
 % rows should correspond to the different tick positions to test; the 
 % columns should correspond to each of the ~20 measurements you make at
 % each position.
