@@ -183,9 +183,9 @@ o	For parallel flow over a flat plate, how do boundary layers grow in height wit
 - As a separate plot, show the boundary layer thickness as a function of position for the three different free-stream velocities.
 
 ### Discussion (x%) (**done individually**)
-- Compare the boundary layer height to the theoretical growth of a laminar and turbulent boundary layers over a flat plate. How similar are they? Discuss some reasons that they might differ (*hint: think how the experimental setup differs from the assumed conditions on which the theoretical results are based!*).
+- Non-dimensionalize your velocity profiles to do a comparison with the Blasius solution for the profile of a laminar boundary layer over a flat plate, which is provided from a numerical solution [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab3/blasius_solution_laminar_boundary_layer.csv). (The first column is eta, and the second column is u/u_infinity.) How do they compare, and why do they differ?
+- With a plot of the boundary layer thickness vs position for the three velocities, compare the boundary layer height to the theoretical growth of a laminar and turbulent boundary layers over a flat plate. How similar are they? Discuss some reasons that they might differ (*hint: think how the experimental setup differs from the assumed conditions on which the theoretical results are based!*).
 - Calculate, for a flat plate boundary layer that is initially laminar, at what *x* position you'd expect it to begin to transition to turbulence (with the free-stream velocities you measure). Where is this in relation to the locations at which you made measurements?
-- Comment on the standard deviation of the velocities you measure. What sets how big these are?
 - Follow the [Error Analysis Guidelines from Lab 2](https://github.com/d008/MAE224/wiki/Lab-2:-Pipe-Flow#error-analysis-guidelines) to perform a similar error analysis in which you propagate uncertainty in your measurements--the reported accuracy of the pressure transducer--to uncertainties in your velocities. Comment on the differences between this source of uncertainty and the variability in velocities you measure at a single location/flow rate. [???]
 - What other techniques could someone have employed to measure the velocity in a similar flow? 
 
