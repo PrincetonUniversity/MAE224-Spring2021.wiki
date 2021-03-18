@@ -23,6 +23,9 @@
 * [Photon.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/Photon.m)
 * [IP_Photon.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/IP_Photon.m)
 * [tinker.m](https://github.com/MAE221/Thermodynamics-Lab/wiki/tinker.m)
+* [Photon_lab4.m](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab4/Photon_lab4.m)
+* [airfoil_normals.m](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab4/airfoil_normals.m)
+* [cylinder_normals.m](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab4/cylinder_normals.m)
 
 ## QBlade resources
 * [Introduction to Airfoils and QBlade](https://github.com/d008/MAE224/wiki/Introduction-to-Airfoils-and-Qblade)
