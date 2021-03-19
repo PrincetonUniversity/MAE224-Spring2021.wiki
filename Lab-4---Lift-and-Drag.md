@@ -128,6 +128,17 @@ We have added a matlab function to blackboard called `airfoil_normals.m`. This f
 ```
 
 `aoa` is the input angle of attack for the airfoil. The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag.
+
+## QBlade Simulation
+Using the QBlade software, simulate the airfoil used in this lab 
+1. 	Plot cL and cD versus alpha for three different Reynold’s numbers and compare it with the experimental data. In addition, make a Cp plot for 0 
+        degrees and the critical angle for a given Reynold’s number.
+2.	Determine the critical angle for each Reynolds number and plot this as a function of the Reynold’s number.
+3.	Make a figure plotting cL as a function of Reynold’s numbers for alpha = 0 degrees, 5 degrees, critical angle.
+4.	Now vary the thickness using the NACA 0018 profile as the starting point. For three thicknesses, plot cL and cD versus alpha.
+5.	Vary the max camber ratio using the NACA 0018 profile as the starting point. For three ratios, plot cL and cD versus alpha.
+
+
 ## Lab Write-Up  
 
 **Remember, you will be submitting a group report and an individual report. The group report will contain the abstract, introduction, experimental procedure, and results, and must be a maximum of 5 pages. The individual report will contain the discussion and conclusion, and should reference the results from the group section. This report must be a maximum of 2 pages.**
@@ -150,9 +161,10 @@ Your report is expected to include:
 o	How did you calculate lift and drag from the pressure data?
 - Lift and drag coefficient plots.
 - Detailed findings.
+- Include QBlade simulation figures
 
 ### Discussion (35%)
-- Compare results from experiment.  
+- Compare results from experiment and QBlade.  
 - Discuss flow separations for airfoil.  
 - Answer discussion questions for each part of the lab (see above in Lab Manual Procedure).  
 - Error analysis.
