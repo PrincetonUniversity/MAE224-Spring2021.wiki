@@ -19,7 +19,9 @@ The objective of this lab is to understand lift and drag on an airfoil and a cyl
 ## Theory
 The aerodynamic force on an airfoil is the result of redirecting fluid momentum. For example, a typical airfoil in flow (Figure 1.2) will exert a force, redirecting the incoming flow downward. Consequently, the flow will exert an equal and opposite force on the airfoil which we can decompose into tangential and perpendicular components relative to the incoming flow. The tangential component of the aerodynamic force is called _drag_ and the perpendicular component is called _lift_.   
 
-Streamlines deflected over the top of the airfoil experience a higher velocity than streamlines under the bottom of the airfoil. From Bernoulli’s equation, we know that this velocity difference will manifest itself as a pressure difference between the top and bottom surfaces. Integrating the net pressure forces along the airfoil surface is one way to calculate the lift and drag force on the airfoil. The shape of the airfoil and the angle of attack determine the amount of lift and drag.  
+Streamlines deflected over the top of the airfoil experience a higher velocity than streamlines under the bottom of the airfoil. From Bernoulli’s equation, we know that this velocity difference will manifest itself as a pressure difference between the top and bottom surfaces. Integrating the net pressure forces along the airfoil surface is one way to calculate the lift and drag force on the airfoil. The shape of the airfoil and the angle of attack determine the amount of lift and drag. 
+
+Another factor that contributes ...
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Airfoil2.png" width="600">  
@@ -73,7 +75,7 @@ where D is the drag force. A typical plot of drag coefficient versus angle of at
 To calculate the lift and drag coefficients to study airfoils, one is interested in finding the flow pattern and pressure distribution. A method to achieve this is called the Joukowski transformation (fun fact: the name of the man who determined this transformation is actually spelled [Zhukovsky](https://en.wikipedia.org/wiki/Nikolay_Yegorovich_Zhukovsky)). This is a mathematical trick (using complex analysis). Basically, it is relatively easy to know the velocity and pressures for a flow around a cylinder in potential flow. Through a mapping function that converts a circular cylinder into a family of airfoil shapes, we can find the velocities and pressures around a certain type of airfoil, and then compute the lift and drag. The computations are difficult to perform by hand, but can be solved quickly on a computer. If you want to learn more, please refer to ([NASA](http://www.grc.nasa.gov/WWW/k-12/airplane/map.html)) .
 
 <p align="center">
-<img src = "https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Lab4%20images/pressdis.jpg">  
+<img src = "https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Lab4%20images/pressdis.jpg" width="300">  
 </p>
 
 <p align="center"> Figure 1.5: Pressure distributon along the airfoil shapeline</p>
