@@ -90,7 +90,7 @@ A good tool to use is http://airfoiltools.com/airfoil/ which provides definition
 
 # Procedure
 
-This lab will occur in four different parts, and each group member can assume different parts to work together. The four components are Qblade simulation of a cylinder and an airfoil in the wind tunnel, and processing their experimental data. You will be comparing the simulation and experimental results to see the effects of shape on lift and drag, and the difference between real experiments and simulations. 
+This lab will occur in two different parts, and each group member can assume different parts to work together. The twocomponents are Qblade simulation of an airfoil in the wind tunnel, and processing their experimental data. You will be comparing the simulation and experimental results to see the effects of shape on lift and drag, and the difference between real experiments and simulations. 
 
 ## Experiment: Airfoil
 
