@@ -1,4 +1,4 @@
-The objective of this lab is to understand lift and drag on an airfoil and a cylinder. You will be provided with the experimental data of the surface pressure measurements and force sensor measurements. You will also be guided through the Qblade simulation. You will compare the simulation and experimental results and determine the lift and drag characteristics. You will need to understand the pressure distribution around an object in a flow field and how it relates to the generated lift.
+The objective of this lab is to understand lift and drag on an airfoil. You will be provided with the experimental data of the surface pressure measurements and force sensor measurements. You will also be guided through the Qblade simulation. You will compare the simulation and experimental results and determine the lift and drag characteristics. You will need to understand the pressure distribution around an object in a flow field and how it relates to the generated lift.
 
 # Background
 ## Terminology
@@ -21,7 +21,7 @@ The aerodynamic force on an airfoil is the result of redirecting fluid momentum.
 
 Streamlines deflected over the top of the airfoil experience a higher velocity than streamlines under the bottom of the airfoil. From Bernoulli’s equation, we know that this velocity difference will manifest itself as a pressure difference between the top and bottom surfaces. Integrating the net pressure forces along the airfoil surface is one way to calculate the lift and drag force on the airfoil. The shape of the airfoil and the angle of attack determine the amount of lift and drag. 
 
-Another factor that contributes ...
+Another factor that contributes to the lift and drag forces is the boundary layer, which we have discussed in Lab 3. In the boundary layer, air viscosity resists the shearing, giving rise to a shear stress called at the airfoil's surface called skin friction drag. In most cases, the boundary layer is naturally turbulent, which increases the skin friction drag. Compared to the predictions by inviscid flow theory, the attached boundary layer reduces the lift by a modest amount and also modifies the pressure distribution on the surface. For relevant details, please refer to [wiki](https://en.wikipedia.org/wiki/Lift_(force)#Boundary_layer_and_profile_drag). The contribution from the boundary layer cannot be quantified by the integration of net pressure forces alone. 
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Airfoil2.png" width="600">  
@@ -54,7 +54,7 @@ Figure 1.3: Lift coefficient versus angle of attack and the flow separation. Not
 
 In addition to the lift force (which often is the reason we use an airfoil), we need to worry about the drag force. The drag on an airfoil can be decomposed into two main sources – viscous shear and pressure: 
 
-* Viscous drag comes from “fluid friction” between the fluid and the surfaces due to the effect of viscosity (no-slip at the wall). This friction is associated with the development of boundary layers, and depends on the Reynolds number.   
+* Viscous drag comes from “fluid friction” between the fluid and the surfaces due to the effect of viscosity (no-slip at the wall). This friction is associated with the development of boundary layers, and depends on the Reynolds number. This component also affects the total lift on the airfoil and the pressure distribution on the surface. 
 
 * Form drag or pressure drag results from the pressure difference between the forward and rearward-facing  areas of the airfoil. This drag is responsible for the significant increase in drag around stall as the flow separates from the airfoil, resulting in an unbalanced pressure distribution.  
 
@@ -80,7 +80,7 @@ To calculate the lift and drag coefficients to study airfoils, one is interested
 
 <p align="center"> Figure 1.5: Pressure distributon along the airfoil shapeline</p>
 
-Finally, the coefficient of pressure is defined the following way:
+Figure 1.5 shows the pressure distribution along the airfoil shapeline, from which you can understand the sources of lift and drag more easily. Please also think about the streamlines and the velocity profile around the airfoil according to Bernoulli's equation. Finally, the coefficient of pressure is defined the following way:
 
 <p align="center">
 <img src = "https://github.com/d008/MAE224/blob/master/equations/Cpress_eqn.png">  
@@ -127,7 +127,7 @@ g = Photon(name,atoken);
 ```
 2. Turn on the wind tunnel. Start at the minimum speed. Manually set the airfoil to be at aoa of 0 deg. (Unlike Lab3, no servos are installed and the aoa of the airfoil can only be adjusted manually.) 
 
-3. Increase aoa monotonically, and take 5 measurements from photon each time the aoa is changed. There is a huge force sensor below suppporting the airfoil with two connecting rods, as can be seen in the airfoil figure. The force data (in gram), including drag (horizontal component) and lift (vertical one) are taken simultaneously with a Labview Program developed by Mike. Since the airfoil we are using is symmetric, only one side is measured, which is the one shown in the above airfoil figure.
+3. Increase aoa monotonically, and take 5 measurements from photon each time the aoa is increased. There is a huge force sensor below suppporting the airfoil with two connecting rods, as can be seen in the airfoil figure. The force data (in gram), including drag (horizontal component) and lift (vertical one) are taken simultaneously with a Labview Program developed by Mike. Since the airfoil we are using is symmetric, only one side is measured, which is the one shown in the above airfoil figure.
 
 4. After finishing all the measurements for that speed, manually change to another higher speed and repeat all the measurements twice.
 
@@ -150,16 +150,23 @@ We have a MATLAB function called `airfoil_normals.m`, which again, can be found 
 `aoa` is the input aoa for the airfoil (from saved data). The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag. **The function of the curve for the airfoil shape is also provided in the code of this function.**
 
 ### Questions
+To answer the questions, discussion within the lab group or with instructors is strongly encouraged. Bonus will be given to valuable insights in the lab reports. 
+
 1. Calculate the Reynolds number for each speed, taking air density to be 1.2 kg/m^3 and the characteristic length to be the cord length.
-2. For speed3, choose 4 angles that spans the dataset. Calculate the coefficient of pressure at each point and plot its distribution profile for each angle in one figure. The position of each pressure tap can be found with the MATLAB function mentioned above. The easiest way is just to plot the distribution profile versus the pressure tap number. Bonus for plotting against the shape (Fig. XXX shown above), or making x-cord to be the arc-length from the leading edge, or the projected position on the cord, or any other direct and clear visualization way.
 
-3. For speed2, find the critical aoa, which is the stall position. Plot the pressure distribution on the top of the airfoil at an angle right before stall and another angle right after stall. Compare them and explain why.
-4. To find the lift and drag coefficients, you will need to know the forces on the body. Can you think of a way to determine the forces based on the pressures measured via the taps? Remember, F = P*A, you cannot directly sum up the pressure as the force! For each speed (Speed 1-3), calculate the lift and drag coefficients from the pressure taps and plot them against aoa. Plot these 6 curves in two figures (lift and drag) with measured scattered points. Include the error bars for aoa and these coefficients from averaging 5 measurements at each angle. Summarize your findings in terms of critical aoa, changing trends of drag and lift, their relative magnitudes and the effects of speed. Bonus for valuable insights not mentioned here.
-5. For each speed, calculate the lift and drag coefficients from the force sensor data, and also plot them against the aoa. Here, it is better
- to use the aoa averaged from 
+2. For speed3, choose 4 angles that spans the dataset. Calculate the coefficient of pressure at each point and plot its distribution profile for each angle in one figure. The position of each pressure tap can be found with the MATLAB function mentioned above. The easiest way is just to plot the distribution profile versus the pressure tap number. Bonus for plotting against the shape (Figure 1.5 shown above), or making x-cord to be the arc-length from the leading edge, or the projected position on the cord, or any other direct and clear visualization way.
+
+3. For speed2, find the critical aoa, which is probably the stall position. Plot the pressure distribution on the top of the airfoil at an angle right before stall and another angle right after stall. Compare them, summarize the differences and explain why. 
+
+4. To find the lift and drag coefficients, you will need to know the forces on the body. If the influence of the developed boundary layer on the airfoil is not strong, can you think of a way to determine the forces based on the pressures measured from the pressure taps? Remember, F = P*A, you cannot directly sum up the pressure as the force! For each speed (Speed 1-3), calculate the lift and drag coefficients from the pressure taps and plot them against aoa. Plot these 6 curves in two figures (lift and drag) with measured scattered points. Include the error bars for aoa and these coefficients from averaging 5 measurements at each angle. Summarize your findings in terms of critical aoa, changing trends of drag and lift, their relative magnitudes and the effects of speed. 
+
+5. For each speed, using the data from the force sensor, plot the lift and drag coefficients against aoa. It is better to use the averaged aoa with the error bar from Q4 rather than the angle in the txt filename, since these force data are measured simultaneously with the pressure taps. Choose one speed to compare the computed coefficients from the force sensor and pressure taps. Summarize the difference and explain the possible reasons.
+
+6. "speed1R.mat" is collected in the same way as "speed1.mat" except that the measurements are performed starting from 30 deg to 0 deg. ("speed1.mat" and other data are measured from 0 deg to ~40 deg, see the steps 2 and 3 above). Plot the lift and drag coefficients against aoa, and compare with the plots of "speed1.mat". Maybe it is better to plot each coefficient in one figure, showing the comparison between "speed1.mat" and "speed1R.mat". Summarize the difference and explain why. (Hint: how flow detaches and re-attaches to the airfoil surface).
+
+7. **Bonus**: Force data for another speed, "speed4" are provided in one txt file. During the measurements, aoa of the airfoil is increased manually and monotonically from 0 to ~40 deg. The changing speed is not uniform. So the time cannot give you any useful information. Can you provide a reasonable guess of the wind speed based on the data analysis above? Can you also provide a way to infer the critical aoa? 
 
 
-Once you have calculated the lift and drag coefficients using the pressure measurements, calculate the lift and drag coefficients using the force sensor measurements, and compare the two methods.
 
 
 1.  What happens to the lift at zero angle of attack? Why?
@@ -170,7 +177,6 @@ Once you have calculated the lift and drag coefficients using the pressure measu
 6.  Stunt planes are capable of flying upside down. How is this possible?
 7.  Why is the pressure coefficient never higher than 1 (although it can be much lower than -1)?
 
-## Experiment: Cylinder
 
 
 ### Questions
