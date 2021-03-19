@@ -89,7 +89,9 @@ Figure 5: Airfoil in the wind tunnel (Left) and Positions of pressure taps (Righ
 </p>
 
 
-The airfoil was mounted into a wind tunnel like the picture shown above. <!--The data you will be using was obtained in a pressurized wind tunnel. Therefore, you cannot assume that the density is constant across all data.-->Instead, the density at each measurement point is provided in the data. The chord of the airfoil is 30.5 cm, the thickness is 5.6 cm, and the span is 47 cm (roughly corresponding to the NACA 0018 profile). The airfoil is hollow and contains 32 pressure taps along the center of the body completely encircling it. Using these pressure taps, you can determine the coefficients of lift and drag around the body.
+The airfoil was mounted into a wind tunnel like the picture shown above. 
+<!--The data you will be using was obtained in a pressurized wind tunnel. Therefore, you cannot assume that the density is constant across all data. Instead, the density at each measurement point is provided in the data. --> 
+The chord of the airfoil is 30.5 cm, the thickness is 5.6 cm, and the span is 47 cm (roughly corresponding to the NACA 0018 profile). The airfoil is hollow and contains 32 pressure taps along the center of the body completely encircling it. Using these pressure taps, you can determine the coefficients of lift and drag around the body.
 
 The data you are provided with consists of three text files, each corresponding to a different Reynolds number. The columns in the text file are angle of attack, velocity, density, lift from force sensor, drag from force sensor, and the pressures from all pressure taps. The first pressure tap is at the trailing edge. The order then moves along the bottom of the airfoil to the leading edge, and then along the top of the airfoil towards the trailing edge. Thus, the top side is taps [17:32,1] and the bottom side is taps [1:17]. Pressure output is in Pascals (Pa). Force output is in Newtons.
 
