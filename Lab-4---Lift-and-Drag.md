@@ -7,7 +7,7 @@ The objective of this lab is to understand lift and drag on an airfoil and a cyl
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Airfoil1.png" width="700">  
 </p> 
 
-<p align="center"> Figure 1 - Airfoil. </p>
+<p align="center"> Figure 1.1 - Airfoil. </p>
 
 -	The **leading edge** of an airfoil is the portion that meets the air first.   
 -	The **trailing edge** is the sharp edge at the back of the airfoil.  
@@ -17,7 +17,7 @@ The objective of this lab is to understand lift and drag on an airfoil and a cyl
 -	The **thickness** is the distance between the upper and lower surfaces. The **thickness ratio** is the ratio of the maximum thickness to the chord length.  
 
 ## Theory
-The aerodynamic force on an airfoil is the result of redirecting fluid momentum. For example, a typical airfoil in flow (Figure 2) will exert a force, redirecting the incoming flow downward. Consequently, the flow will exert an equal and opposite force on the airfoil which we can decompose into tangential and perpendicular components relative to the incoming flow. The tangential component of the aerodynamic force is called _drag_ and the perpendicular component is called _lift_.   
+The aerodynamic force on an airfoil is the result of redirecting fluid momentum. For example, a typical airfoil in flow (Figure 1.2) will exert a force, redirecting the incoming flow downward. Consequently, the flow will exert an equal and opposite force on the airfoil which we can decompose into tangential and perpendicular components relative to the incoming flow. The tangential component of the aerodynamic force is called _drag_ and the perpendicular component is called _lift_.   
 
 Streamlines deflected over the top of the airfoil experience a higher velocity than streamlines under the bottom of the airfoil. From Bernoulli’s equation, we know that this velocity difference will manifest itself as a pressure difference between the top and bottom surfaces. Integrating the net pressure forces along the airfoil surface is one way to calculate the lift and drag force on the airfoil. The shape of the airfoil and the angle of attack determine the amount of lift and drag.  
 
@@ -25,7 +25,7 @@ Streamlines deflected over the top of the airfoil experience a higher velocity t
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Airfoil2.png" width="600">  
 </p> 
 
-<p align="center"> Figure 2: Lift and drag forces on an airfoil.</p>
+<p align="center"> Figure 1.2: Lift and drag forces on an airfoil.</p>
 
 Lift is typically expressed in terms of the “lift coefficient”. This is a non-dimensional parameter, similar to the friction factor in Lab 2. The “lift coefficient” is defined as:  
 
@@ -41,14 +41,14 @@ Where L is the total lift force, ![](https://github.com/d008/MAE224/blob/master/
 
 which is given for an infinite (or 2-D) airfoil. If we assume that our 3-D, real life airfoil acts like a 2-D airfoil then ![](https://github.com/d008/MAE224/blob/master/equations/lab4%203.png). Without delving too far into the theory, a 3-D airfoil is influenced by having a finite span where tip vortices form and cause the velocity distribution along the wing to deviate from the 2-D case. **Be careful which lift coefficient you are dealing with!**
 
-For a given airfoil and flow conditions, a typical plot of lift coefficient versus angle of attack can be seen in Figure 3. For thin profiles at low angles of attack, the section lift coefficient predicted by potential flow theory is approximately ![](https://github.com/d008/MAE224/blob/master/equations/lab4%204.png). The slope of ![](https://github.com/d008/MAE224/blob/master/equations/2pi.png) is a very good approximation. The major difference between potential flow theory and real life flows is the effect of viscosity, characterized by the Reynolds number, which you know from the second lab. As can be seen, lift increases with angle of attack until a maximum point beyond which a dramatic decrease is observed due to a phenomenon known as stall (or separation). Physically, stall is flow separation caused by the inability of the flow to withstand the adverse pressure gradient along the top of the airfoil (see Figure 3).  
+For a given airfoil and flow conditions, a typical plot of lift coefficient versus angle of attack can be seen in Figure 1.3. For thin profiles at low angles of attack, the section lift coefficient predicted by potential flow theory is approximately ![](https://github.com/d008/MAE224/blob/master/equations/lab4%204.png). The slope of ![](https://github.com/d008/MAE224/blob/master/equations/2pi.png) is a very good approximation. The major difference between potential flow theory and real life flows is the effect of viscosity, characterized by the Reynolds number, which you know from the second lab. As can be seen, lift increases with angle of attack until a maximum point beyond which a dramatic decrease is observed due to a phenomenon known as stall (or separation). Physically, stall is flow separation caused by the inability of the flow to withstand the adverse pressure gradient along the top of the airfoil (see Figure 1.3).  
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Airfoil3.png" width="200"> 
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Airfoil4.png" width="200">
 </p> 
 
-Figure 3: Lift coefficient versus angle of attack and the flow separation. Note that the top right airfoil has zero angle of attack, and the bottom right is a stalled airfoil.  
+Figure 1.3: Lift coefficient versus angle of attack and the flow separation. Note that the top right airfoil has zero angle of attack, and the bottom right is a stalled airfoil.  
 
 In addition to the lift force (which often is the reason we use an airfoil), we need to worry about the drag force. The drag on an airfoil can be decomposed into two main sources – viscous shear and pressure: 
 
@@ -62,21 +62,28 @@ Similar to the lift coefficient, drag can be expressed in terms of the “drag c
 <img src = "https://github.com/d008/MAE224/blob/master/equations/lab4%205.png">  
 </p>
 
-where D is the drag force. A typical plot of drag coefficient versus angle of attack can be seen in Figure 4.  
-
+where D is the drag force. A typical plot of drag coefficient versus angle of attack can be seen in Figure 1.4. 
+ 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/ClCd1.png" width="300">  
 </p> 
 
-<p align="center"> Figure 4: Drag coefficient versus angle of attack. </p>
+<p align="center"> Figure 1.4: Drag coefficient versus angle of attack. </p>
   
 To calculate the lift and drag coefficients to study airfoils, one is interested in finding the flow pattern and pressure distribution. A method to achieve this is called the Joukowski transformation (fun fact: the name of the man who determined this transformation is actually spelled [Zhukovsky](https://en.wikipedia.org/wiki/Nikolay_Yegorovich_Zhukovsky)). This is a mathematical trick (using complex analysis). Basically, it is relatively easy to know the velocity and pressures for a flow around a cylinder in potential flow. Through a mapping function that converts a circular cylinder into a family of airfoil shapes, we can find the velocities and pressures around a certain type of airfoil, and then compute the lift and drag. The computations are difficult to perform by hand, but can be solved quickly on a computer. If you want to learn more, please refer to ([NASA](http://www.grc.nasa.gov/WWW/k-12/airplane/map.html)) .
+
+<p align="center">
+<img src = "https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Lab4%20images/pressdis.jpg">  
+</p>
+
+<p align="center"> Figure 1.5: Pressure distributon along the airfoil shapeline</p>
 
 Finally, the coefficient of pressure is defined the following way:
 
 <p align="center">
 <img src = "https://github.com/d008/MAE224/blob/master/equations/Cpress_eqn.png">  
 </p>
+
 
 # Procedure
 
@@ -90,7 +97,7 @@ This lab will occur in four different parts, and each group member can assume di
 </p>
 
 <p align="center">
-Figure 5: Airfoil in the wind tunnel (Left) and Positions of pressure taps (Right) by Mike.  
+Figure 2.1: Airfoil in the wind tunnel (Left) and Positions of pressure taps (Right) by Mike.  
 </p>
 
 
@@ -142,7 +149,8 @@ We have a MATLAB function called `airfoil_normals.m`, which again, can be found 
 
 ### Questions
 1. Calculate the Reynolds number for each speed, taking air density to be 1.2 kg/m^3 and the characteristic length to be the cord length.
-2. For speed3, choose 4 angles that spans the dataset. Calculate the coefficient of pressure at each point and plot its distribution profile for each angle in one figure. The position of each pressure tap can be found with the MATLAB function mentioned above. The easiest way is just to plot the distribution profile versus the pressure tap number. Bonus for plotting against the shapeline, i.e. making the x-coordinate the arc length from the leading edge and a clockwise cycle corresponds to the perimeter of the airfoil, or against the projected position on the cord, or any other direct and clear visualization way.
+2. For speed3, choose 4 angles that spans the dataset. Calculate the coefficient of pressure at each point and plot its distribution profile for each angle in one figure. The position of each pressure tap can be found with the MATLAB function mentioned above. The easiest way is just to plot the distribution profile versus the pressure tap number. Bonus for plotting against the shape (Fig. XXX shown above), or making x-cord to be the arc-length from the leading edge, or the projected position on the cord, or any other direct and clear visualization way.
+
 3. For speed2, find the critical aoa, which is the stall position. Plot the pressure distribution on the top of the airfoil at an angle right before stall and another angle right after stall. Compare them and explain why.
 4. To find the lift and drag coefficients, you will need to know the forces on the body. Can you think of a way to determine the forces based on the pressures measured via the taps? Remember, F = P*A, you cannot directly sum up the pressure as the force! For each speed (Speed 1-3), calculate the lift and drag coefficients from the pressure taps and plot them against aoa. Plot these 6 curves in two figures (lift and drag) with measured scattered points. Include the error bars for aoa and these coefficients from averaging 5 measurements at each angle. Summarize your findings in terms of critical aoa, changing trends of drag and lift, their relative magnitudes and the effects of speed. Bonus for valuable insights not mentioned here.
 5. For each speed, calculate the lift and drag coefficients from the force sensor data, and also plot them against the aoa. Here, it is better
