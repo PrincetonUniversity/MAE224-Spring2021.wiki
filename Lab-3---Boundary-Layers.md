@@ -170,11 +170,11 @@ Your report is expected to include:
 - Clearly state lab objective.  
 - Physics of boundary layers.  
 o	Why do they exist?  
-o	For parallel flow over a flat plate, how do boundary layers grow in height with *x*, when they are laminar and when they are turbulent?
+o	For parallel flow over a flat plate, how do boundary layers grow in height with *x*, when they are laminar and when they are turbulent? What are qualitative differences between laminar and turbulent flow?
 
 ### Experimental procedure (x%) 
 - Calibration of the servo motor (including the figure discussed earlier).
-- Explain why and how you made each of your measurements, and explain the data processing you employed to arrive at your final results. This should include a derivation of the equation used to calculate velocity given pressure, starting with the Bernoulli equation.
+- Explain why and how you made each of your measurements, and explain the data processing you employed to arrive at your final results. Among other things, this should include a derivation of the equation used to calculate velocity given pressure, starting with the Bernoulli equation. Make sure to state how you determined the boundary layer thickness for each of the profiles.
 
 ### Results (x%) 
 - Show one figure of the **velocities in all six measured boundary layers** (with vertical position on the vertical axis, and velocity on the horizontal axis). Include error bars corresponding to the standard deviation of the measured velocities at each point.
