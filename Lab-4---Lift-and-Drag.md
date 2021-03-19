@@ -192,7 +192,7 @@ To answer the questions, discussion within the lab group or with instructors is 
 ## QBlade Simulation
 Using the QBlade software, simulate the airfoil used in this lab 
 1. 	Plot cL and cD versus alpha for the three different Reynold’s numbers calculated in Q2.1 and compare it with the experimental data. In addition, make a C_P plot for 0 
-        degrees and the critical angle for a given Reynold’s number.
+        degrees and the critical angle for v = 8.4 m/s.
 2.	Determine the critical angle for each Reynolds number and plot this as a function of the Reynold’s number.
 3.	Make a figure plotting cL as a function of Reynold’s numbers for alpha = 0 degrees, 5 degrees, critical angle.
 4.	Now vary the thickness using the NACA 0018 profile as the starting point. For three thicknesses, plot cL and cD versus alpha.
