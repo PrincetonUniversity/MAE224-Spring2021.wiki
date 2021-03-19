@@ -198,7 +198,7 @@ Using the QBlade software, simulate the airfoil used in this lab
 4.	Now vary the thickness using the NACA 0018 profile as the starting point. For three thicknesses, plot cL and cD versus alpha.
 5.	Vary the max camber ratio using the NACA 0018 profile as the starting point. For three ratios, plot cL and cD versus alpha.
 
-For the instructions on QBlade, please refer to this [page](https://github.com/d008/MAE224/wiki/Introduction-to-Airfoils-and-Qblade). Please also ignore all the questions and "Lab4 Manual" on that page. You can also seek assistance from the official [guidelines](q-blade.org/project_images/files/guidelines_v06(1).pdf) and a short [manual](https://sourceforge.net/projects/qblade/files/QBlade_ShortManual_v08.pdf/download). There are variable lists at the end of the official guideline, in case you are confused with or interested in some variables in QBlade.
+For the instructions on QBlade, please refer to this [page](https://github.com/d008/MAE224/wiki/Introduction-to-Airfoils-and-Qblade). Please also ignore all the questions and "Lab4 Manual" on that page. You can also seek assistance from the official [guidelines](q-blade.org/project_images/files/guidelines_v06(1).pdf) and a short [manual](https://sourceforge.net/projects/qblade/files/QBlade_ShortManual_v08.pdf/download). There are variable lists at the end of Chapter 6 and Chapter 7 in the official guideline, in case you are confused with or interested in some variables in QBlade.
 
 ## Lab Write-Up  
 
