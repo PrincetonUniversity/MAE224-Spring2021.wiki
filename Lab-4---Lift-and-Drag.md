@@ -90,8 +90,24 @@ Figure 5: Airfoil in the wind tunnel (Left) and Positions of pressure taps (Righ
 
 
 The airfoil was mounted into a wind tunnel like the picture shown above. 
+
 <!--The data you will be using was obtained in a pressurized wind tunnel. Therefore, you cannot assume that the density is constant across all data. Instead, the density at each measurement point is provided in the data. --> 
-The chord of the airfoil is 30.5 cm, the thickness is 5.6 cm, and the span is 47 cm (roughly corresponding to the NACA 0018 profile). The airfoil is hollow and contains 32 pressure taps along the center of the body completely encircling it. Using these pressure taps, you can determine the coefficients of lift and drag around the body.
+
+The chord of the airfoil is 30.5 cm, the thickness is 5.6 cm, and the span is 47 cm (roughly corresponding to the NACA 0018 profile). The airfoil is hollow and contains 30 pressure taps along the body, as shown in the right figure. Using these pressure taps, you can collect the pressure data at each position and integrate them into lift and drag forces, from which the coefficients of lift and drag could be roughly determined.
+
+Since the data collection procedure is similar to what we did in Lab3, you will be provided with the experimental data collected in the following procedure. Here is how TA collected the data:
+
+1. Write the Matlab code to get the pressure data from 30 pressure transducers via Photon at the same time.
+```
+%Name of the photon inside the airfoil
+name = 'MRSAIRFOIL'; 
+%Access token
+atoken = 'e9cf36b5a026caed895292f11d0d2cb7e201fd12'; 
+
+g = Photon(name,atoken);
+
+[pt,pb,aoa] = g.mrsairfoil;
+```
 
 The data you are provided with consists of three text files, each corresponding to a different Reynolds number. The columns in the text file are angle of attack, velocity, density, lift from force sensor, drag from force sensor, and the pressures from all pressure taps. The first pressure tap is at the trailing edge. The order then moves along the bottom of the airfoil to the leading edge, and then along the top of the airfoil towards the trailing edge. Thus, the top side is taps [17:32,1] and the bottom side is taps [1:17]. Pressure output is in Pascals (Pa). Force output is in Newtons.
 
