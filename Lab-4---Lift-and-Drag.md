@@ -1,12 +1,13 @@
-The objective of this lab is to understand lift and drag on an airfoil. You will be provided with force sensor measurements and surface pressure measurements. You will have to use this data to determine the lift and drag characteristics. You will need to understand the pressure distribution around the airfoil and how it relates to the generated lift.
+The objective of this lab is to understand lift and drag on an airfoil and a cylinder. You will be provided with the experimental data of the surface pressure measurements and force sensor measurements. You will also be guided through the Qblade simulation. You will compare the simulation and experimental results and determine the lift and drag characteristics. You will need to understand the pressure distribution around an object in a flow field and how it relates to the generated lift.
 
 # Background
 ## Terminology
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Airfoil1.png" width="700">  
-Figure 1 - Airfoil.
 </p> 
+
+<p align="center"> Figure 1 - Airfoil. </p>
 
 -	The **leading edge** of an airfoil is the portion that meets the air first.   
 -	The **trailing edge** is the sharp edge at the back of the airfoil.  
@@ -77,7 +78,11 @@ Finally, the coefficient of pressure is defined the following way:
 <img src = "https://github.com/d008/MAE224/blob/master/equations/Cpress_eqn.png">  
 </p>
 
-## Experiment
+# Procedure
+
+This lab will occur in four different parts, and each group member can assume different parts to work together. The four components are Qblade simulation of a cylinder and an airfoil in the wind tunnel, and processing their experimental data. You will be comparing the simulation and experimental results to see the effects of shape on lift and drag, and the difference between real experiments and simulations. 
+
+## Experiment: Airfoil
 
 <p align="center">
 <img src="https://github.com/d008/MAE224/blob/master/images/Airfoilexp.png" width="400">  
@@ -85,7 +90,7 @@ Finally, the coefficient of pressure is defined the following way:
 </p>
 
 <p align="center">
-Figure 5: Airfoil in the wind tunnel (Left) and Positions of pressure taps (Right).  
+Figure 5: Airfoil in the wind tunnel (Left) and Positions of pressure taps (Right) by Mike.  
 </p>
 
 
@@ -95,10 +100,11 @@ The airfoil was mounted into a wind tunnel like the picture shown above.
 
 The chord of the airfoil is 30.5 cm, the thickness is 5.6 cm, and the span is 47 cm (roughly corresponding to the NACA 0018 profile). The airfoil is hollow and contains 30 pressure taps along the body, as shown in the right figure. Using these pressure taps, you can collect the pressure data at each position and integrate them into lift and drag forces, from which the coefficients of lift and drag could be roughly determined.
 
-Since the data collection procedure is similar to what we did in Lab3, you will be provided with the experimental data collected in the following procedure. Here is how TA collected the data:
+Since the data collection procedure is similar to what we did in Lab3, you will be provided with the experimental data collected in the following procedure. Here is how your TA collected the data:
 
-1. Write the Matlab code to get the pressure data from 30 pressure transducers via Photon at the same time.
-```
+1. Write the MATLAB code to get the pressure data from 30 pressure transducers via Photon at the same time. The MATLAB files can be accessed [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts).
+
+```MATLAB
 %Name of the photon inside the airfoil
 name = 'MRSAIRFOIL'; 
 %Access token
@@ -106,31 +112,46 @@ atoken = 'e9cf36b5a026caed895292f11d0d2cb7e201fd12';
 
 g = Photon(name,atoken);
 
-[pt,pb,aoa] = g.mrsairfoil;
+[pt,pb,aoa] = g.mrsairfoil; % This command collects the pressure data in pt (pressure top), pb (pressure bottom) and angle of attack (aoa) from a gyro sensor embedded in the airfoil. 
+%In real experiments, there is actually a for-loop to execute this command multiple times.
+
+```
+2. Turn on the wind tunnel. Start at the minimum speed. Manually set the airfoil to be at aoa of 0 deg. (Unlike Lab3, no servos are installed and the aoa of the airfoil can only be adjusted manually.) 
+
+3. Increase aoa monotonically, and take 5 measurements from photon each time the aoa is changed. There is a huge force sensor below suppporting the airfoil with two connecting rods, as can be seen in the airfoil figure. The force data (in gram), including drag (horizontal component) and lift (vertical one) are taken simultaneously with a Labview Program developed by Mike. Since the airfoil we are using is symmetric, only one side is measured, which is the one shown in the above airfoil figure.
+
+4. After finishing all the measurements for that speed, manually change to another higher speed and repeat all the measurements twice.
+
+5. Data format: you will be provided with two kinds of data.
+
+One is from MATLAB. The name indicates the speed (Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s) and it contains [aoa from gyro sensor, pressure tap1, pressure tap2, ..., pressure tap30], 31 data in the column. Pressure taps 1 to 16 are on the top and 17-30 are on the bottom. 5 measurements are taken each time aoa is changed manually, but unfortunately, the aoa data from the gyro sensor always exhibit some uncertainty. It is recommended that the aoa data are averaged for these 5 measurements. **Measured pressure is gauge pressure.**
+
+The other one is from the huge force sensor. The folder name indicates the speed and the file name indicates the angle where the measurements are taken. The angle is input manually by reading the data from the gyro sensor. The force measurements and the pressure measurements above are taken simultaneously. So each file here corresponds to 5 measurements in the matrix above. **Please ignore the Velocity column (the 3rd column) in the txt files.**
+
+Units: aoa in deg, pressure in Pascals (Pa), and force in gram (g).
+
+### Matlab Code to help with Pressure Integration
+
+We have a MATLAB function called `airfoil_normals.m`, which again, can be found [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts). This function has the following format:
+
+```MATLAB
+[ xn, yn, u, v ] = airfoil_normals( aoa );
 ```
 
-The data you are provided with consists of three text files, each corresponding to a different Reynolds number. The columns in the text file are angle of attack, velocity, density, lift from force sensor, drag from force sensor, and the pressures from all pressure taps. The first pressure tap is at the trailing edge. The order then moves along the bottom of the airfoil to the leading edge, and then along the top of the airfoil towards the trailing edge. Thus, the top side is taps [17:32,1] and the bottom side is taps [1:17]. Pressure output is in Pascals (Pa). Force output is in Newtons.
+`aoa` is the input aoa for the airfoil (from saved data). The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag. **The function of the curve for the airfoil shape is also provided in the code of this function.**
 
-Calculate the Reynolds number of each data set.
+### Questions
+1. Calculate the Reynolds number for each speed, taking air density to be 1.2 kg/m^3 and the characteristic length to be the cord length.
+2. For speed3, choose 4 angles that spans the dataset. Calculate the coefficient of pressure at each point and plot its distribution profile for each angle in one figure. The position of each pressure tap can be found with the MATLAB function mentioned above. The easiest way is just to plot the distribution profile versus the pressure tap number. Bonus for plotting against the shapeline, i.e. making the x-coordinate the arc length from the leading edge and a clockwise cycle corresponds to the perimeter of the airfoil, or against the projected position on the cord, or any other direct and clear visualization way.
+3. For speed2, find the critical aoa, which is the stall position. Plot the pressure distribution on the top of the airfoil at an angle right before stall and another angle right after stall. Compare them and explain why.
+4. To find the lift and drag coefficients, you will need to know the forces on the body. Can you think of a way to determine the forces based on the pressures measured via the taps? Remember, F = P*A, you cannot directly sum up the pressure as the force! For each speed (Speed 1-3), calculate the lift and drag coefficients from the pressure taps and plot them against aoa. Plot these 6 curves in two figures (lift and drag) with measured scattered points. Include the error bars for aoa and these coefficients from averaging 5 measurements at each angle. Summarize your findings in terms of critical aoa, changing trends of drag and lift, their relative magnitudes and the effects of speed. Bonus for valuable insights not mentioned here.
+5. For each speed, calculate the lift and drag coefficients from the force sensor data, and also plot them against the aoa. Here, it is better
+ to use the aoa averaged from 
 
-Choose one Reynolds number and plot the pressure distribution of the top surface and the bottom surface at zero angle of attack (c_p vs. position along chord). Is this what you would expect? When plotting pressure distributions, make sure your signs are correct.
 
-Choose one Reynolds number and plot the pressure distribution on the top of the airfoil at the angle right before stall, and the angle right after stall. Compare them.
+Once you have calculated the lift and drag coefficients using the pressure measurements, calculate the lift and drag coefficients using the force sensor measurements, and compare the two methods.
 
-To find the lift and drag coefficients, you will need to know the forces on the body. Can you think of a way to determine the forces based on the pressures measured via the taps?  If not, you should definitely ask your TA or refer to the lab lecture slides.  Once you have calculated the lift and drag coefficients using the pressure measurements, calculate the lift and drag coefficients using the force sensor measurements, and compare the two methods.
 
-For each velocity, make a plot showing the lift and drag coefficients as a function of angle of attack from pressure transducers and from force sensors. Specify the Reynolds number of each plot. Include error bars. Is this what you expected? Are they measuring the exact same things? What accounts for the difference between the drag from pressure and the drag from the force sensor?
-
-Make one plot showing only the lift and drag coefficients from the pressure transducers for all three velocities.
-
-Theory tells us that the slope of the lift curve in the attached region should be 2*pi, so that the function of the slope is c_L = 2 * pi * alpha. Choose a Reynolds number and fit a line to the data points in the attached flow region. What is the slope? Why is it not 2 * pi? What do the endplates have to do with this? (Hint: downwash!)
-
-Error analysis:
-What is the standard deviation in the velocity? In the density? Use these as your errors in velocity and density. Use a value of +- 25 Pa as the error in the pressure taps, and +- 2.5 N in the force sensor. Assume all other measurements have no error. Show error bars on lift and drag coefficients from pressure and force sensors in the three plots in which you compared the pressure sensors to the force sensors. Don't include error bars in the plot in which you compare the three Reynolds numbers.
-
-You should, in your report, make a comparison between ![](https://github.com/d008/MAE224/blob/master/equations/Cp.png), ![](https://github.com/d008/MAE224/blob/master/equations/Cl.png) and ![](https://github.com/d008/MAE224/blob/master/equations/Cd.png), the direct force measurements, and the determinations made from the pressure taps.
-
-### Questions:
 1.  What happens to the lift at zero angle of attack? Why?
 2.  The lift appears to decrease at a certain angle of attack, why do you think this is the case?
 3.  The drag increases also, why is this? Are these two phenomena related?
@@ -139,15 +160,28 @@ You should, in your report, make a comparison between ![](https://github.com/d00
 6.  Stunt planes are capable of flying upside down. How is this possible?
 7.  Why is the pressure coefficient never higher than 1 (although it can be much lower than -1)?
 
-## Matlab Code to help with Pressure Integration
+## Experiment: Cylinder
 
-We have added a matlab function to blackboard called `airfoil_normals.m`. This function has the following format:
 
-```matlab
-[ xn, yn, u, v ] = airfoil_normals( aoa );
-```
+### Questions
 
-`aoa` is the input angle of attack for the airfoil. The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag.
+
+
+For each velocity, make a plot showing the lift and drag coefficients as a function of angle of attack from pressure transducers and from force sensors. Specify the Reynolds number of each plot. Include error bars. Is this what you expected? Are they measuring the exact same things? What accounts for the difference between the drag from pressure and the drag from the force sensor?
+
+Make one plot showing only the lift and drag coefficients from the pressure transducers for all three velocities.
+
+
+<!-- Theory tells us that the slope of the lift curve in the attached region should be 2*pi, so that the function of the slope is c_L = 2 * pi * alpha. Choose a Reynolds number and fit a line to the data points in the attached flow region. What is the slope? Why is it not 2 * pi? What do the endplates have to do with this? (Hint: downwash!) -->
+
+Error analysis:
+What is the standard deviation in the velocity? In the density? Use these as your errors in velocity and density. Use a value of +- 25 Pa as the error in the pressure taps, and +- 2.5 N in the force sensor. Assume all other measurements have no error. Show error bars on lift and drag coefficients from pressure and force sensors in the three plots in which you compared the pressure sensors to the force sensors. Don't include error bars in the plot in which you compare the three Reynolds numbers.
+
+You should, in your report, make a comparison between ![](https://github.com/d008/MAE224/blob/master/equations/Cp.png), ![](https://github.com/d008/MAE224/blob/master/equations/Cl.png) and ![](https://github.com/d008/MAE224/blob/master/equations/Cd.png), the direct force measurements, and the determinations made from the pressure taps.
+
+
+
+
 
 ## QBlade Simulation
 Using the QBlade software, simulate the airfoil used in this lab 
