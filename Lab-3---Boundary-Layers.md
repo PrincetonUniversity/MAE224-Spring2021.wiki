@@ -160,9 +160,7 @@ Your code will save two variables, the 1-D vector `tick_positions_to_test` and t
 
 To understand why we do this, consider what would happen if, next week when you're making figures for your lab report, you realized you might have forgotten the 2 in the Bernoulli equation when converting the pressure to the velocity, or you might have used the calibration equation for the wrong pressure transducer, but you no longer have the Matlab file that you used to take the data to refer to. If you saved the velocities, but not the voltages, you'd be out of luck. Since the conversion from the "raw" units to the "physically-relevant" ones is computationally very fast in this case (you're just evaluating some algebraic equations), to avoid scenarios like this, **it's recommended that you store data in the "raw" units (tick positions, voltages), and then convert to the physically-relevant ones in the scripts you use to analyze your data**.
 
-# Analyzing your results for the report: how do the boundary layers behave?
-
-## Lab Write-Up  
+# Lab Write-Up  
 
 Your report is expected to include:  
 ### Abstract (x%)  
@@ -179,15 +177,17 @@ o	For parallel flow over a flat plate, how do boundary layers grow in height wit
 - Explain why and how you made each of your measurements, and explain the data processing you employed to arrive at your final results. This should include a derivation of the equation used to calculate velocity given pressure, starting with the Bernoulli equation.
 
 ### Results (x%) 
-- Show one figure of the velocities in all six measured boundary layers (with vertical position on the vertical axis, and velocity on the horizontal axis. Include error bars corresponding to the standard deviation of the measured velocities.
-- As a separate plot, show the boundary layer thickness as a function of position for the three different free-stream velocities.
+- Show one figure of the **velocities in all six measured boundary layers** (with vertical position on the vertical axis, and velocity on the horizontal axis). Include error bars corresponding to the standard deviation of the measured velocities at each point.
+- In a separate figure, show the **boundary layer thickness** as a function of position *x* for the three different free-stream velocities.
 
 ### Discussion (x%) (**done individually**)
 - **Non-dimensionalize** your velocity profiles to do a comparison with the **Blasius solution** for the profile of a laminar boundary layer over a flat plate, which is provided from a numerical solution [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab3/blasius_solution_laminar_boundary_layer.csv). (The first column is eta, and the second column is u/u_infinity.) How do they compare, and why do they differ?
 - Along with comparing the boundary layer profiles at certain positions to the laminar solution, we can compare the measured *growth* of the boundary layer thickness with *x* to the accepted results. With a new plot of the boundary layer thickness vs position for the lowest free-stream velocity, **compare the boundary layer height to the theoretical growth of a laminar and turbulent boundary layers over a flat plate** (ie, your plot should have one experimental curve and two theoretical curves). How similar are they? Discuss some reasons that they might differ (*hint: think how the experimental setup differs from the assumed conditions on which the theoretical results are based!*).
 - In the previous two points, you probably found that the experimental results aren't congruent with a laminar boundary layer over a flat plate. Calculate, for a flat plate boundary layer that is initially laminar, at what *x* position you'd expect it to begin to **transition** to turbulence (with the free-stream velocities you measure). Where is this in relation to the locations at which you made measurements?
 - Thinking back to the lecture for Lab 2, what **other techniques** could someone have employed to measure the velocity in a similar flow? What would be their pros/cons relative to the pitot tube measurements we used?
-- **Extra credit:** Follow the [Error Analysis Guidelines from Lab 2](https://github.com/d008/MAE224/wiki/Lab-2:-Pipe-Flow#error-analysis-guidelines) to perform a similar error analysis in which you propagate uncertainty in your measurements--the reported accuracy of the pressure transducer--to uncertainties in your velocities. Comment on the differences between this source of uncertainty and the variability in velocities you measure at a single location/flow rate.
+- **Extra credit:** Follow the [Error Analysis Guidelines](https://github.com/d008/MAE224/wiki/Technical-Report-Guidelines#error-analysis) to perform an error analysis in which you **propagate uncertainty in your measurements--the reported accuracy of the pressure transducer--to uncertainties in your velocities**. Comment on the differences between this source of uncertainty and the variability in velocities you measure. *(You can do this by either taking a single, characteristic value for the pressure, and calculate the associated uncertainty, or by taking a more involved approach and calculating the uncertainty for each of the points you measure. The second approach will be worth more extra credit than the first!)*
 
 ### Conclusions (x%)  (**done individually**)
-- Summarize your **findings** (don’t just state what you did!).  
+- Summarize your **findings** (don’t just state what you did!). 
+
+Make sure each figure has a descriptive caption, and is referenced and discussed in the text in the section in which it appears!
