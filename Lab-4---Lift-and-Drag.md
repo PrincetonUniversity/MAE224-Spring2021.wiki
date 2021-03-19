@@ -80,12 +80,14 @@ Finally, the coefficient of pressure is defined the following way:
 ## Experiment
 
 <p align="center">
-<img src="https://github.com/d008/MAE224/blob/master/images/Airfoilexp.png" width="600">  
+<img src="https://github.com/d008/MAE224/blob/master/images/Airfoilexp.png" width="400">  
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Lab4%20images/Pressure_tap.png" width="400">  
 </p>
 
 <p align="center">
-Figure 5: Airfoil in the wind tunnel.  
+Figure 5: Airfoil in the wind tunnel (Left) and Positions of pressure taps (Right).  
 </p>
+
 
 The airfoil was mounted into a wind tunnel like the picture shown above. The data you will be using was obtained in a pressurised wind tunnel. Therefore, you cannot assume that the density is constant across all data. Instead, the density at each measurement point is provided in the data. The chord of the airfoil is 30.5 cm, the thickness is 5.6 cm, and the span is 47 cm (roughly corresponding to the NACA 0018 profile). The airfoil is hollow and contains 32 pressure taps along the center of the body completely encircling it. Using these pressure taps, you can determine the coefficients of lift and drag around the body.
 
