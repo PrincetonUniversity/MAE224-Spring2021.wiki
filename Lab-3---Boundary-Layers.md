@@ -162,6 +162,8 @@ To understand why we do this, consider what would happen if, next week when you'
 
 # Lab Write-Up  
 
+You can download experimental data that has been obtained by the AIs [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab3/experimental_data). There is one `.mat` file for each velocity profile, which contains two variables: `tick_positions_to_test` and `voltages`. The *i*-th row of `voltages` gives the 20 measurements taken at the tick position in the *i*-th entry of `tick_positions_to_test`. To convert the tick positions to a physical height above the boundary layer surface (the *y* value), use a calibration of 1.0 mm/tick, and a lowest tick position of 118. You can use all six provided datasets for your report.
+
 Your report is expected to include:  
 ### Abstract (x%)  
 - A short paragraph summarizing your work, including the task and the results.   
