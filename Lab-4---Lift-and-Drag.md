@@ -190,7 +190,8 @@ To answer the questions, discussion within the lab group or with instructors is 
 2.8 **Bonus**: Force data for another speed, "speed4" are provided in one txt file. During the measurements, aoa of the airfoil is increased manually and monotonically from 0 to ~40 deg. The changing speed is not uniform. So the time cannot give you any useful information. Can you provide a reasonable guess of the wind speed based on the data analysis above? Can you also provide a way to infer the critical aoa? 
 
 ## QBlade Simulation
-Using the QBlade software, simulate the airfoil used in this lab 
+Using the QBlade software, simulate the airfoil used in this lab. If you could not download and use the QBlade software, you may access it through apporto here: https://princeton.apporto.com/  by logging in using your netID and password, then launching the Q-Blade app. 
+
 1. 	Plot cL and cD versus alpha for the three different Reynold’s numbers calculated in Q2.1 and compare it with the experimental data. In addition, make a C_P plot for 0 
         degrees and the critical angle for v = 8.4 m/s.
 2.	Determine the critical angle for each Reynolds number and plot this as a function of the Reynold’s number.
