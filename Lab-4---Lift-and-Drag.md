@@ -173,7 +173,7 @@ To answer the questions, discussion within the lab group or with instructors is 
 
 1.6 **Bonus** In some research, people are interested in the motion of [droplets](https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.5.122501) or bubbles, like how the aerosol transport spreads virus in covid-19 research. One easy way to do this is to model the droplets or bubbles as spheres in a flow field, and do a force analysis. Obviously, one component would be the drag force. Can you write the formulae for the drag coefficient and the drag force in terms of sphere diameter d, flow dynamic viscosity μ and flow density ρ_l? Can you explain roughly how to derive them? 
 
-2.1 Calculate the Reynolds number for each speed, taking air density to be 1.2 kg/m^3, air dynamic viscosity to be 1.8e-5 Pa*s and the characteristic length to be the chord length.
+2.1 Calculate the Reynolds number for each speed, taking air density to be 1.2 kg/m^3, air dynamic viscosity to be 1.8e-5 Pa*s and the characteristic length to be the chord length. (Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s) 
 
 2.2 For speed3, choose 4 angles that spans the dataset. Calculate the coefficient of pressure at each point and plot its distribution profile for each angle in one figure. The position of each pressure tap can be found with the MATLAB function mentioned above. The easiest way is just to plot the distribution profile versus the pressure tap number. Bonus for plotting against the shape (Figure 1.5 shown above), or making x-cord to be the arc-length from the leading edge, or the projected position on the chord, or any other direct and clear visualization way.
 
@@ -192,8 +192,7 @@ To answer the questions, discussion within the lab group or with instructors is 
 ## QBlade Simulation
 Using the QBlade software, simulate the airfoil used in this lab. If you could not download and use the QBlade software, you may access it through apporto here: https://princeton.apporto.com/  by logging in using your netID and password, then launching the Q-Blade app. 
 
-1. 	Plot cL and cD versus alpha for the three different Reynold’s numbers calculated in Q2.1 and compare it with the experimental data. In addition, make a C_P plot for 0 
-        degrees and the critical angle for v = 8.4 m/s.
+1. 	Plot cL and cD versus alpha for the three different Reynold's numbers in the experiments and compare it with the experimental data.(Please refer to questions 2.1 for three Reynold's numbers we will use in the experiment.) In addition, make a C_P plot for 0 degrees and the critical angle for v = 8.4 m/s (speed3)
 2.	Determine the critical angle for each Reynolds number and plot this as a function of the Reynold’s number.
 3.	Make a figure plotting cL as a function of Reynold’s numbers for alpha = 0 degrees, 5 degrees, critical angle.
 4.	Now vary the thickness using the NACA 0018 profile as the starting point. For three thicknesses, plot cL and cD versus alpha.
