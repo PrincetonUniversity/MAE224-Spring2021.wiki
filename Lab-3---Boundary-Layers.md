@@ -23,6 +23,8 @@ One canonical fluid dynamics problem is the **laminar boundary layer growing ove
 <img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/blasius_variables.PNG" width="300">  
 </p>  
 
+Here, *ν* is the kinematic viscosity of the fluid.
+
 Boundary layers eventually become **turbulent** far enough down a plate, when the Reynolds number *Re_x* has grown to a large enough value. This transition is sketched in the figure below.
 
 <p align="center">
