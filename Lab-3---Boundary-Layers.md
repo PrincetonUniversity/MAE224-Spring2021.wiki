@@ -194,7 +194,7 @@ o	For parallel flow over a flat plate, how do boundary layers grow in height wit
 
 ### Experimental procedure (15%) 
 - Calibration of the servo motor (including the figure discussed earlier).
-- Explain why and how you made each of your measurements, and explain the data processing you employed to arrive at your final results. Among other things, this should include a derivation of the equation used to calculate velocity given pressure, starting with the Bernoulli equation. Make sure to state how you determined the boundary layer thickness *δ* for each of the profiles.
+- Explain why and how you made each of your measurements, and explain the data processing you employed to arrive at your final results. Among other things, this should include a derivation of the equation used to calculate velocity given pressure, starting with the Bernoulli equation. Make sure to state how you determined the free-stream velocity and the boundary layer thickness *δ* for each of the profiles. (These can be eyeballed, or obtained more rigorously with Matlab for +1 extra credit for the free-stream velocity and +2 extra credit for the boundary layer thickness.)
 
 ### Results (25%) 
 - Show one figure of the **velocities in all six measured boundary layers** (with vertical position on the vertical axis, and velocity on the horizontal axis). Include error bars corresponding to the standard deviation of the measured velocities at each point.
