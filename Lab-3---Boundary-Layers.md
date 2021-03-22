@@ -181,31 +181,31 @@ To understand why we do this, consider what would happen if, next week when you'
 You can download experimental data that has been obtained by the AIs [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab3/experimental_data). There is one `.mat` file for each velocity profile, which contains two variables: `tick_positions_to_test` and `voltages`. The *i*-th row of `voltages` gives the 20 measurements taken at the tick position in the *i*-th entry of `tick_positions_to_test`. To convert the tick positions to a physical height above the boundary layer surface (the *y* value), use a calibration of 1.0 mm/tick, and a lowest tick position of 118. You can use all six provided datasets for your report.
 
 Your report is expected to include:  
-### Abstract (x%)  
+### Abstract (5%)  
 - A short paragraph summarizing your work, including the task and the results.   
 
-### Introduction (x%)
+### Introduction (20%)
 - Clearly state lab objective.  
 - Physics of boundary layers.  
 o	Why do they exist?  
 o	For parallel flow over a flat plate, how do boundary layers grow in height with *x*, when they are laminar and when they are turbulent? What are qualitative differences between laminar and turbulent flow?
 
-### Experimental procedure (x%) 
+### Experimental procedure (15%) 
 - Calibration of the servo motor (including the figure discussed earlier).
 - Explain why and how you made each of your measurements, and explain the data processing you employed to arrive at your final results. Among other things, this should include a derivation of the equation used to calculate velocity given pressure, starting with the Bernoulli equation. Make sure to state how you determined the boundary layer thickness *δ* for each of the profiles.
 
-### Results (x%) 
+### Results (25%) 
 - Show one figure of the **velocities in all six measured boundary layers** (with vertical position on the vertical axis, and velocity on the horizontal axis). Include error bars corresponding to the standard deviation of the measured velocities at each point.
 - In a separate figure, show the **boundary layer thickness** *δ* as a function of position *x* for the three different free-stream velocities.
 
-### Discussion (x%) (**done individually**)
+### Discussion (25%) (**done individually**)
 - **Non-dimensionalize** your velocity profiles to do a comparison with the **Blasius solution** for the profile of a laminar boundary layer over a flat plate, which is provided from a numerical solution [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab3/blasius_solution_laminar_boundary_layer.csv). (The first column is *η*, and the second column is *u* divided by the free-stream velocity.) The *x*-axis of your plot should be the non-dimensional velocity, and the *y*-axis should be *η*, calculated with the definitions given at the [top of this page](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Lab-3---Boundary-Layers/_edit#recap-of-boundary-layers). How does the experimental data compare to the Blasius solution, and why do they differ?
 - Along with comparing the boundary layer profiles at certain positions to the laminar solution, we can compare the measured *growth* of the boundary layer thickness *δ* with *x* to the accepted results. With a new plot of the boundary layer thickness *δ* vs position *x* for the lowest free-stream velocity, **compare the experimental boundary layer height to the theoretical growth of a laminar boundary layer and a turbulent boundary layer** (ie, your plot should have one experimental curve and two theoretical curves). How similar are they? Discuss some reasons that they might differ (*hint: think how the experimental setup differs from the assumed conditions on which the theoretical results are based!*).
 - In the previous two points, you probably found that the experimental results aren't congruent with a laminar boundary layer over a flat plate. Calculate, for a flat plate boundary layer that is initially laminar, at what *x* position you'd expect it to begin to **transition** to turbulence (with the free-stream velocities you measure). Where is this in relation to the locations at which you made measurements?
 - Thinking back to the lecture for Lab 2, what **other techniques** could someone have employed to measure the velocity in a similar flow? What would be their pros/cons relative to the pitot tube measurements we used?
 - **Extra credit:** Follow the [Error Analysis Guidelines](https://github.com/d008/MAE224/wiki/Technical-Report-Guidelines#error-analysis) to perform an error analysis in which you **propagate uncertainty in your measurements--the reported accuracy of the pressure transducer--to uncertainties in your velocities**. Comment on the differences between this source of uncertainty and the variability in velocities you measure. *(You can do this by either taking a single, characteristic value for the pressure, and calculate the associated uncertainty, or by taking a more involved approach and calculating the uncertainty for each of the points you measure. The second approach will be worth more extra credit than the first!)*
 
-### Conclusions (x%)  (**done individually**)
+### Conclusions (10%)  (**done individually**)
 - Summarize your **findings** (don’t just state what you did!). 
 
 Make sure each figure has a descriptive caption, and is referenced and discussed in the text in the section in which it appears!
