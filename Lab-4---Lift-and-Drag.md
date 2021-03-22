@@ -173,7 +173,7 @@ To answer the questions, discussion within the lab group or with instructors is 
 
 1.6 **Bonus** In some research, people are interested in the motion of [droplets](https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.5.122501) or bubbles, like how the aerosol transport spreads virus in covid-19 research. One easy way to do this is to model the droplets or bubbles as spheres in a flow field, and do a force analysis. Obviously, one component would be the drag force. Can you write the formulae for the drag coefficient and the drag force in terms of sphere diameter d, flow dynamic viscosity μ and flow density ρ_l? Can you explain roughly how to derive them? 
 
-2.1 Calculate the Reynolds number for each speed, taking air density to be 1.2 kg/m^3 and the characteristic length to be the chord length.
+2.1 Calculate the Reynolds number for each speed, taking air density to be 1.2 kg/m^3, air dynamic viscosity to be 1.8e-5 Pa*s and the characteristic length to be the chord length.
 
 2.2 For speed3, choose 4 angles that spans the dataset. Calculate the coefficient of pressure at each point and plot its distribution profile for each angle in one figure. The position of each pressure tap can be found with the MATLAB function mentioned above. The easiest way is just to plot the distribution profile versus the pressure tap number. Bonus for plotting against the shape (Figure 1.5 shown above), or making x-cord to be the arc-length from the leading edge, or the projected position on the chord, or any other direct and clear visualization way.
 
