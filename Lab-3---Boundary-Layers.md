@@ -17,10 +17,22 @@ Boundary layers were covered in the Monday lab lecture, and you'll study them in
 
 Before you go on, talk with your group and make sure you understand what the solid thick line, arrows, and curved dashed line correspond to in the figure above!
 
-One canonical fluid dynamics problem is the **laminar boundary layer growing over a flat plate**. When a flat plate is introduced to a uniform, laminar flow parallel to the plate surface, as sketched above, the thickness of the boundary layer grows as ![](https://github.com/d008/MAE224/blob/master/equations/deltasimx.png), which means the thickness is proportional to the square root of the position along the plate.
+One canonical fluid dynamics problem is the **laminar boundary layer growing over a flat plate**. When a flat plate is introduced to a uniform, laminar flow parallel to the plate surface, as sketched above, the thickness of the boundary layer grows as ![](https://github.com/d008/MAE224/blob/master/equations/deltasimx.png), which means the thickness is proportional to the square root of the position along the plate. More specifically, the dimensionless laminar boundary layer height is equal to a constant value times the inverse of the square root of the Reynolds number of the position along the plate (*Re_x*). The **Reynolds number** describes the ratio between the inertial forces and viscous forces in the flow; turbulence tends to occur when the Reynolds number is very large, meaning the viscous forces are much smaller than the inertial forces.
 
-Boundary layers eventually become **turbulent** far enough down a plate, typically starting the transition around Re_x = 10^5 and becoming fully turbulent by Re_x = 3x10^6, where Re_x is the Reynolds number based on distance x.
+Boundary layers eventually become **turbulent** far enough down a plate, typically starting the transition around Re_x = 10^5 and becoming fully turbulent by Re_x = 3x10^6, where Re_x is the Reynolds number based on distance x. This transition is sketched in the figure below.
 
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/BL_transition_schematic_CengelCimbala.PNG" width="700">  
+</p>  
+
+*(From Fluid Mechanics: Fundamentals and Applications by Cengel and Cimbala)*
+
+This transition to turbulence tends to occur when *Re_x* is around 10^5. The equations below give the definition of the Reynolds number and the equations for the boundary layer height in the laminar and turbulent cases.
+
+<p align="center">
+<img src="https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/bl_height_equations.PNG" width="500">  
+</p> 
+ 
 # Calibrating the servo, which moves the pitot probe
 
 Measuring the boundary layer profile involves finding the velocity of the flow over a range of positions above the surface. To do this, you will move a pitot tube linearly using a servo (connected to a Particle Photon).
