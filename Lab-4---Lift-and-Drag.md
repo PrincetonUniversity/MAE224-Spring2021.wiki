@@ -196,7 +196,7 @@ Using the QBlade software, simulate the airfoil used in this lab. You can find t
 2.	Determine the critical angle for each Reynold's number and plot this as a function of Reynold's number.
 3.	Make a figure plotting C_L as a function of Reynold’s numbers for alpha = 0 degrees, 5 degrees, critical angle.
 4.	Now vary the thickness using the NACA 0018 profile as the starting point. For three thicknesses, plot C_L and C_D versus alpha.
-5.	Vary the max camber ratio using the NACA 0018 profile as the starting point. For three ratios, plot C_L and C_D versus alpha.
+5.	Vary the max camber ratio using the NACA 0018 profile as the starting point, then keeping the max camber position constant at 40% and changing the max camber ratio (i.e. NACA 1418 and NACA 2418). For three ratios, plot C_L and C_D versus alpha.
 
 For the instructions on QBlade, please refer to this [page](https://github.com/d008/MAE224/wiki/Introduction-to-Airfoils-and-Qblade). Please also ignore all the questions and "Lab4 Manual" on that page. You can also seek assistance from the official [guidelines](q-blade.org/project_images/files/guidelines_v06(1).pdf) and a short [manual](https://sourceforge.net/projects/qblade/files/QBlade_ShortManual_v08.pdf/download). There are variable lists at the end of Chapter 6 and Chapter 7 in the official guideline, in case you are confused with or interested in some variables in QBlade.
 
