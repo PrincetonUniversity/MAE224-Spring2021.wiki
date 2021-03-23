@@ -116,7 +116,7 @@ The airfoil was mounted into a wind tunnel like the picture shown above.
 
 **The chord of the airfoil is 30.5 cm, the thickness is 5.6 cm, and the span is 47 cm (roughly corresponding to the NACA 0018 profile). The airfoil is hollow and contains 30 pressure taps along the body, as shown in the right figure.** Using these pressure taps, you can collect the pressure data at each position and integrate them into lift and drag forces, from which the coefficients of lift and drag could be roughly determined.
 
-Since the data collection procedure is similar to what we did in Lab3, you will be provided with the experimental data collected in the following procedure. Here is how your TA collected the data:
+Since the data collection procedure is similar to what we did in Lab3, you will be provided with the experimental data collected in the following procedure. **Here is how your AI collected the data:**
 
 1. Write the MATLAB code to get the pressure data from 30 pressure transducers via Photon at the same time. The MATLAB files can be accessed [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts).
 
