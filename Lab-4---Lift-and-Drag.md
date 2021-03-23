@@ -193,6 +193,7 @@ Using the QBlade software, simulate the airfoil used in this lab. You can find t
 1. 	Plot C_L and C_D versus alpha for the three different Reynold's numbers in the experiments and compare it with the experimental data.(Please refer to questions 2.1 for three Reynold's numbers we will use in the experiment.) In addition, make a C_P plot for 0 degrees and the critical angle for v = 8.4 m/s (speed3)
 2.	Determine the critical angle for each Reynold's number and plot this as a function of Reynold's number.
 3.	Make a figure plotting C_L as a function of Reynold’s numbers for alpha = 0 degrees, 5 degrees, critical angle.
+For the following two equations, please choose one of the three Reynold's numbers. 
 4.	Now vary the thickness using the NACA 0018 profile as the starting point. For three thicknesses, plot C_L and C_D versus alpha.
 5.	Vary the max camber ratio using the NACA 0018 profile as the starting point. For three ratios, plot C_L and C_D versus alpha.
 
