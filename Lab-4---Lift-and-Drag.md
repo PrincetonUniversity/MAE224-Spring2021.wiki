@@ -43,7 +43,7 @@ Where L is the total lift force, ![](https://github.com/d008/MAE224/blob/master/
 
 which is given for an infinite (or 2-D) airfoil. If we assume that our 3-D, real life airfoil acts like a 2-D airfoil then ![](https://github.com/d008/MAE224/blob/master/equations/lab4%203.png). Without delving too far into the theory, a 3-D airfoil is influenced by having a finite span where tip vortices form and cause the velocity distribution along the wing to deviate from the 2-D case. **Be careful which lift coefficient you are dealing with!**
 
-For a given airfoil and flow conditions, a typical plot of lift coefficient versus angle of attack can be seen in Figure 1.3. For thin profiles at low angles of attack, the section lift coefficient predicted by potential flow theory is approximately ![](https://github.com/d008/MAE224/blob/master/equations/lab4%204.png). The slope of ![](https://github.com/d008/MAE224/blob/master/equations/2pi.png) is a very good approximation. The major difference between potential flow theory and real life flows is the effect of viscosity, characterized by the Reynolds number, which you know from the second lab. As can be seen, lift increases with angle of attack until a maximum point beyond which a dramatic decrease is observed due to a phenomenon known as stall (or separation). Physically, stall is flow separation caused by the inability of the flow to withstand the adverse pressure gradient along the top of the airfoil (see Figure 1.3).  
+For a given airfoil and flow conditions, a typical plot of lift coefficient versus angle of attack can be seen in Figure 1.3. For thin profiles at low angles of attack, the section lift coefficient predicted by potential flow theory is approximately ![](https://github.com/d008/MAE224/blob/master/equations/lab4%204.png). The slope of ![](https://github.com/d008/MAE224/blob/master/equations/2pi.png) is a very good approximation. The major difference between potential flow theory and real life flows is the effect of viscosity, characterized by the Reynold's number, which you know from the second lab. As can be seen, lift increases with angle of attack until a maximum point beyond which a dramatic decrease is observed due to a phenomenon known as stall (or separation). Physically, stall is flow separation caused by the inability of the flow to withstand the adverse pressure gradient along the top of the airfoil (see Figure 1.3).  
 
 <p align="center">
 <img src="https://github.com/mkfu/MAE224/blob/master/images/Airfoil3.png" width="200"> 
@@ -54,7 +54,7 @@ Figure 1.3: Lift coefficient versus angle of attack and the flow separation. Not
 
 In addition to the lift force (which often is the reason we use an airfoil), we need to worry about the drag force. The drag on an airfoil can be decomposed into two main sources – viscous shear and pressure: 
 
-* Viscous drag comes from “fluid friction” between the fluid and the surfaces due to the effect of viscosity (no-slip at the wall). This friction is associated with the development of boundary layers, and depends on the Reynolds number. This component also affects the total lift on the airfoil and the pressure distribution on the surface. 
+* Viscous drag comes from “fluid friction” between the fluid and the surfaces due to the effect of viscosity (no-slip at the wall). This friction is associated with the development of boundary layers, and depends on the Reynold's number. This component also affects the total lift on the airfoil and the pressure distribution on the surface. 
 
 * Form drag or pressure drag results from the pressure difference between the forward and rearward-facing  areas of the airfoil. This drag is responsible for the significant increase in drag around stall as the flow separates from the airfoil, resulting in an unbalanced pressure distribution.  
 
@@ -171,7 +171,7 @@ To answer the questions, discussion within the lab group or with instructors is 
 
 1.6 **Bonus** In some research, people are interested in the motion of [droplets](https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.5.122501) or bubbles, like how the aerosol transport spreads virus in covid-19 research. One easy way to do this is to model the droplets or bubbles as spheres in a flow field, and do a force analysis. Obviously, one component would be the drag force. Can you write the formulae for the drag coefficient and the drag force in terms of sphere diameter d, flow dynamic viscosity μ and flow density ρ_l? Can you explain roughly how to derive them? You need to do some online searching or literature reading.  
 
-2.1 Calculate the Reynolds number for each speed, taking air density to be 1.2 kg/m^3, air dynamic viscosity to be 1.8e-5 Pa*s and the characteristic length to be the chord length. (Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s) 
+2.1 Calculate the Reynold's number for each speed, taking air density to be 1.2 kg/m^3, air dynamic viscosity to be 1.8e-5 Pa*s and the characteristic length to be the chord length. (Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s) 
 
 2.2 For speed3, choose 4 angles that spans the dataset. Calculate the pressure coefficient at each point and plot its distribution profile for each angle in one figure. The position of each pressure tap can be found with the MATLAB function mentioned above. Plot the distribution against the 
 
