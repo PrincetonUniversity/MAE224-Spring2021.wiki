@@ -154,7 +154,7 @@ We have a MATLAB function called `airfoil_normals.m`, which again, can be found 
 [ xn, yn, u, v ] = airfoil_normals( aoa );
 ```
 
-`aoa` is the input aoa for the airfoil (from saved data). The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag. **The function of the curve for the airfoil shape is also provided in the code of this function.** It is a NC0018 airfoil.
+`aoa` is the input aoa for the airfoil (from saved data). The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag. **The function of the curve for the airfoil shape is also provided in the code of this function.** It is a NACA0018 airfoil.
 
 ### Questions
 To answer the questions, discussion within the lab group or with instructors is strongly encouraged. Bonus will be given to valuable insights in the lab reports.
