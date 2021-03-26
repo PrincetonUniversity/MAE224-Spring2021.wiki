@@ -164,7 +164,7 @@ To answer the questions, discussion within the lab group or with instructors is 
 
 1.2 Explain why the lift starts decreasing at a certain aoa. What is that angle called? How will drag change? Why is that?
 
-1.3 Why is the pressure coefficient never higher than 1 (although it can be much lower than -1)?
+1.3 Why is the pressure coefficient never higher than 1 (although it can be much lower than -1) theoretically? (hint: think about Bernoulli's equation)
 
 1.4 Where do you suppose most aircraft operate in terms of aoa?
 
@@ -174,7 +174,7 @@ To answer the questions, discussion within the lab group or with instructors is 
 
 2.1 Calculate the Reynold's number for each speed, taking air density to be 1.2 kg/m^3, air dynamic viscosity to be 1.8e-5 Pa*s and the characteristic length to be the chord length. (Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s) 
 
-2.2 For speed3, choose 3 angles that spans the dataset. Calculate the pressure coefficient at each point and plot its distribution profile for each angle against the position along the chord length (x/c). (Hint: Find the projections of these pressure tap points on the chord by using the airfoil_normals with aoa = 0). Refer to the figure on "Theory" Slides P6. 
+2.2 For speed3, choose 3 angles that spans the dataset. Calculate the pressure coefficient at each point and plot its distribution profile for each angle against the position along the chord length (x/c). (Hint: Find the projections of these pressure tap points on the chord by using the airfoil_normals with aoa = 0. Refer to the figure on "Theory" Slides P6.) Does C_p exceed 1 at some positions? Why is that? (hint: what will happen to Cp if the assumptions for Bernoulli's equation are not valid? What are the extra terms? You can also explain from other aspects.) 
 
 2.3 To find the lift and drag coefficients, you will need to know the forces on the body. If the influence of the developed boundary layer, i.e. the viscous effects, on the airfoil is not strong, can you think of a way to determine the forces based on the pressures measured from the pressure taps? Remember, F = P*A, you cannot directly sum up the pressure as the force! For each speed (Speed 1-3), calculate the section lift and drag coefficients from the pressure taps and plot them against aoa. Plot these 6 curves in two figures (lift and drag) with measured scattered points. Include the error bars for aoa and these coefficients from averaging 5 measurements at each angle. Explain how you calculate C_l and C_d from the pressure taps. Summarize your findings in terms of critical aoa, changing trends of drag and lift, their relative magnitudes and the effects of speed. 
 
