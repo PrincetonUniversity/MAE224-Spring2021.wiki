@@ -147,6 +147,8 @@ The other one is from the huge force sensor. The folder name indicates the speed
 
 Units: aoa in deg, pressure in Pascals (Pa), and force in gram (g).
 
+You can use the MATLAB program called [dataread_.m](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts) to read these two kinds of data. 
+
 ### Matlab Code to help with Pressure Integration
 
 We have a MATLAB function called `airfoil_normals.m`, which again, can be found [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts). This function has the following format:
