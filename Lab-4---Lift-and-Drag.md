@@ -143,7 +143,7 @@ g = Photon(name,atoken);
 
 One is from MATLAB. The name indicates the speed (**Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s**) and it contains [aoa from gyro sensor, pressure tap1, pressure tap2, ..., pressure tap30], 31 data in the column. Pressure taps 1 to 16 are on the top and 17-30 are on the bottom. 5 measurements are taken each time aoa is changed manually, but unfortunately, the aoa data from the gyro sensor always exhibit some uncertainty. It is recommended that the aoa data are averaged for these 5 measurements. **Measured pressure is gauge pressure.** **You will only be required to use "speed1R.mat" for questions 2.6.**
 
-The other one is from the huge force sensor. The folder name indicates the speed and the file name indicates the angle where the measurements are taken. The angle is input manually by reading the data from the gyro sensor. The force measurements and the pressure measurements above are taken simultaneously. So each txt file here corresponds to 5 measurements in the matrix above. **Please ignore the Velocity column (the 3rd column) in the txt files.** **You will only be required to use the averaged force data for questions 2.5 and 2.8.** 
+The other one is from the huge force sensor. The folder name indicates the speed and the file name indicates the angle where the measurements are taken. The angle is input manually by reading the data from the gyro sensor. The force measurements and the pressure measurements above are taken simultaneously. So each txt file here corresponds to 5 measurements in the matrix above. It is better to use the averaged aoa data in mat file for the angle of force data than use the angle contained in the txt filename. **Please ignore the Velocity column (the 3rd column) in the txt files.** **You will only be required to use the averaged force data for questions 2.5 and 2.8.** 
 
 Units: aoa in deg, pressure in Pascals (Pa), and force in gram (g).
 
@@ -154,10 +154,20 @@ You can use the MATLAB program called [dataread_.m](https://github.com/Princeton
 We have a MATLAB function called `airfoil_normals.m`, which again, can be found [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts). This function has the following format:
 
 ```MATLAB
-[ xn, yn, u, v ] = airfoil_normals( aoa, plot_flag ); %plot_flag = 0 for not plotting.
+%eqn to enerate NACA 0018 Points%
+naca = @(x,t,c) 5.*t./100.*c.*( 0.2969.*sqrt(x./c) ...
+                -0.1260.*(x./c) - 0.3516.*(x./c).^2 ...
+                +0.2843.*(x./c).^3 - 0.1015.*(x./c).^4 );
+xs=c.*[0:0.01:1];  % c is the chord length 
+ys=naca(xs,18,c);  % 18 corresponds to 18% thickness in NACA0018. 
+%plot(xs,ys); %that will generate the top surface of NACA0018
 ```
 
 `aoa` is the input aoa for the airfoil (from saved data). The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag. **The function of the curve for the airfoil shape is also provided in the code of this function.** It is a NACA0018 airfoil.
+
+```MATLAB
+[ xn, yn, u, v ] = airfoil_normals( aoa, plot_flag ); %plot_flag = 0 for not plotting.
+```
 
 ### Questions
 To answer the questions, discussion within the lab group or with instructors is strongly encouraged. Bonus will be given to valuable insights in the lab reports.
