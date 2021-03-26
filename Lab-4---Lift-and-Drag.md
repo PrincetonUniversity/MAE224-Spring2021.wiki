@@ -121,6 +121,7 @@ Since the data collection procedure is similar to what we did in Lab3, you will 
 1. Write the MATLAB code to get the pressure data from 30 pressure transducers via Photon at the same time. The MATLAB files can be accessed [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts).
 
 ```MATLAB
+%You will not use this script. Just to explain how to collect the data.
 %Name of the photon inside the airfoil
 name = 'MRSAIRFOIL'; 
 %Access token
@@ -140,9 +141,9 @@ g = Photon(name,atoken);
 
 5. Data format: you will be provided with two kinds of [data](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/expdata).
 
-One is from MATLAB. The name indicates the speed (**Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s**) and it contains [aoa from gyro sensor, pressure tap1, pressure tap2, ..., pressure tap30], 31 data in the column. Pressure taps 1 to 16 are on the top and 17-30 are on the bottom. 5 measurements are taken each time aoa is changed manually, but unfortunately, the aoa data from the gyro sensor always exhibit some uncertainty. It is recommended that the aoa data are averaged for these 5 measurements. **Measured pressure is gauge pressure.** **You will only use Speed1R for questions 2.6.**
+One is from MATLAB. The name indicates the speed (**Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s**) and it contains [aoa from gyro sensor, pressure tap1, pressure tap2, ..., pressure tap30], 31 data in the column. Pressure taps 1 to 16 are on the top and 17-30 are on the bottom. 5 measurements are taken each time aoa is changed manually, but unfortunately, the aoa data from the gyro sensor always exhibit some uncertainty. It is recommended that the aoa data are averaged for these 5 measurements. **Measured pressure is gauge pressure.** **You will only be required to use "speed1R.mat" for questions 2.6.**
 
-The other one is from the huge force sensor. The folder name indicates the speed and the file name indicates the angle where the measurements are taken. The angle is input manually by reading the data from the gyro sensor. The force measurements and the pressure measurements above are taken simultaneously. So each file here corresponds to 5 measurements in the matrix above. **Please ignore the Velocity column (the 3rd column) in the txt files.** **You will only use the force data for questions 2.5 and 2.8.**
+The other one is from the huge force sensor. The folder name indicates the speed and the file name indicates the angle where the measurements are taken. The angle is input manually by reading the data from the gyro sensor. The force measurements and the pressure measurements above are taken simultaneously. So each file here corresponds to 5 measurements in the matrix above. **Please ignore the Velocity column (the 3rd column) in the txt files.** **You will only be required to use the force data for questions 2.5 and 2.8.**
 
 Units: aoa in deg, pressure in Pascals (Pa), and force in gram (g).
 
@@ -151,7 +152,7 @@ Units: aoa in deg, pressure in Pascals (Pa), and force in gram (g).
 We have a MATLAB function called `airfoil_normals.m`, which again, can be found [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts). This function has the following format:
 
 ```MATLAB
-[ xn, yn, u, v ] = airfoil_normals( aoa );
+[ xn, yn, u, v ] = airfoil_normals( aoa, plot_flag ); %plot_flag = 0 for not plotting.
 ```
 
 `aoa` is the input aoa for the airfoil (from saved data). The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag. **The function of the curve for the airfoil shape is also provided in the code of this function.** It is a NACA0018 airfoil.
