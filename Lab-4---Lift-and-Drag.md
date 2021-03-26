@@ -135,7 +135,7 @@ g = Photon(name,atoken);
 ```
 2. Turn on the wind tunnel. Start at the minimum speed. Manually set the airfoil to be at aoa of 0 deg. (Unlike Lab3, no servos are installed and the aoa of the airfoil can only be adjusted manually.) 
 
-3. Increase aoa monotonically, and take 5 measurements from photon each time the aoa is increased. There is a huge force sensor below suppporting the airfoil with two connecting rods, as can be seen in the airfoil figure. The force data (in gram), including drag (horizontal component) and lift (vertical one) are taken simultaneously with a Labview Program developed by Mike. Since the airfoil we are using is symmetric, only one side is measured, which is the one shown in the above airfoil figure.
+3. Increase aoa monotonically, and take 5 measurements from photon each time the aoa is increased. There is a huge force sensor below suppporting the airfoil with two connecting rods, as can be seen in the airfoil figure. The force data (in gram), including drag (horizontal component) and lift (vertical one) are taken simultaneously with a Labview Program developed by Mike. Since the airfoil we are using is symmetric, only one side is measured, which is the one shown in Fig 2.1. 
 
 4. After finishing all the measurements for that speed, manually change to another higher speed and repeat all the measurements twice.
 
@@ -143,7 +143,7 @@ g = Photon(name,atoken);
 
 One is from MATLAB. The name indicates the speed (**Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s**) and it contains [aoa from gyro sensor, pressure tap1, pressure tap2, ..., pressure tap30], 31 data in the column. Pressure taps 1 to 16 are on the top and 17-30 are on the bottom. 5 measurements are taken each time aoa is changed manually, but unfortunately, the aoa data from the gyro sensor always exhibit some uncertainty. It is recommended that the aoa data are averaged for these 5 measurements. **Measured pressure is gauge pressure.** **You will only be required to use "speed1R.mat" for questions 2.6.**
 
-The other one is from the huge force sensor. The folder name indicates the speed and the file name indicates the angle where the measurements are taken. The angle is input manually by reading the data from the gyro sensor. The force measurements and the pressure measurements above are taken simultaneously. So each file here corresponds to 5 measurements in the matrix above. **Please ignore the Velocity column (the 3rd column) in the txt files.** **You will only be required to use the averaged force data for questions 2.5 and 2.8.**
+The other one is from the huge force sensor. The folder name indicates the speed and the file name indicates the angle where the measurements are taken. The angle is input manually by reading the data from the gyro sensor. The force measurements and the pressure measurements above are taken simultaneously. So each txt file here corresponds to 5 measurements in the matrix above. **Please ignore the Velocity column (the 3rd column) in the txt files.** **You will only be required to use the averaged force data for questions 2.5 and 2.8.** 
 
 Units: aoa in deg, pressure in Pascals (Pa), and force in gram (g).
 
