@@ -142,7 +142,7 @@ g = Photon(name,atoken);
 
 One is from MATLAB. The name indicates the speed (**Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s**) and it contains [aoa from gyro sensor, pressure tap1, pressure tap2, ..., pressure tap30], 31 data in the column. Pressure taps 1 to 16 are on the top and 17-30 are on the bottom. 5 measurements are taken each time aoa is changed manually, but unfortunately, the aoa data from the gyro sensor always exhibit some uncertainty. It is recommended that the aoa data are averaged for these 5 measurements. **Measured pressure is gauge pressure.** **You will only use Speed1R for questions 2.6.**
 
-The other one is from the huge force sensor. The folder name indicates the speed and the file name indicates the angle where the measurements are taken. The angle is input manually by reading the data from the gyro sensor. The force measurements and the pressure measurements above are taken simultaneously. So each file here corresponds to 5 measurements in the matrix above. **Please ignore the Velocity column (the 3rd column) in the txt files.**
+The other one is from the huge force sensor. The folder name indicates the speed and the file name indicates the angle where the measurements are taken. The angle is input manually by reading the data from the gyro sensor. The force measurements and the pressure measurements above are taken simultaneously. So each file here corresponds to 5 measurements in the matrix above. **Please ignore the Velocity column (the 3rd column) in the txt files.** **You will only use the force data for questions 2.5 and 2.8.**
 
 Units: aoa in deg, pressure in Pascals (Pa), and force in gram (g).
 
@@ -183,7 +183,7 @@ To answer the questions, discussion within the lab group or with instructors is 
 
 2.6 "speed1R.mat" is collected in the same way as "speed1.mat" except that the measurements are performed starting from 30 deg to 0 deg. ("speed1.mat" and other data are measured from 0 deg to ~40 deg, see the steps 2 and 3 above). Plot the section lift and drag coefficients against aoa, and compare with the plots of "speed1.mat". Maybe it is better to plot each coefficient in one figure, showing the comparison between "speed1.mat" and "speed1R.mat". Summarize the difference and explain why. (Hint: how flow detaches and re-attaches to the airfoil surface).
 
-2.7 Theory tells us that the lift curve is almost linear in the attached region. In speed 1 to 3, fit a line to the data points in the attached flow region or for small aoa. What are the slope? Are they different from theoretical predictions? Are they different from each other? 
+2.7 Theory tells us that the lift curve is almost linear in the attached region. In speed 1 to 3, fit a line to the data points in the attached flow region or for small aoa. What are the slope? Are they different from theoretical predictions? Are they different from each other? The theoretical prediction is 2*pi when angle is expressed in rad. 
 
 2.8 **Bonus**: Force data for another speed, "speed4" are provided in one txt file. During the measurements, aoa of the airfoil is increased manually and monotonically from 0 to ~40 deg. The changing speed is not uniform. So the time cannot give you any useful information. Can you provide a reasonable guess of the wind speed based on the data analysis above? Can you also provide a way to infer the critical aoa? 
 
