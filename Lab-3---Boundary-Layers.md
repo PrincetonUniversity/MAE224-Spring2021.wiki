@@ -210,4 +210,4 @@ o	For parallel flow over a flat plate, how do boundary layers grow in height wit
 ### Conclusions (10%)  (**done individually**)
 - Summarize your **findings** (don’t just state what you did!). 
 
-Make sure each figure has a descriptive caption, and is referenced and discussed in the text in the section in which it appears!
+Make sure each figure has a descriptive caption, and is referenced and discussed in the text in the section in which it appears! **The group submission should be a maximum of five pages, and the individual submission should be a maximum of two pages.**
