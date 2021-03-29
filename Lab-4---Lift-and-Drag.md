@@ -224,6 +224,8 @@ For the instructions on QBlade, please refer to this [page](https://github.com/d
 
 ## Lab Write-Up  
 
+This lab does not have a group part, but discussion is encouraged to finish the lab report. 
+
 Your report is expected to include:  
 
 ### Abstract (5%)  
