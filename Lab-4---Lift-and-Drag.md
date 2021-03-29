@@ -223,6 +223,7 @@ For the following two equations, please choose one of the three Reynold's number
 For the instructions on QBlade, please refer to this [page](https://github.com/d008/MAE224/wiki/Introduction-to-Airfoils-and-Qblade). Please also ignore all the questions and "Lab4 Manual" on that page. You can also seek assistance from the official [guidelines](q-blade.org/project_images/files/guidelines_v06(1).pdf) and a short [manual](https://sourceforge.net/projects/qblade/files/QBlade_ShortManual_v08.pdf/download). There are variable lists at the end of Chapter 6 and Chapter 7 in the official guideline, in case you are confused with or interested in some variables in QBlade.
 
 ## Lab Write-Up  
+You can use the same plots within the same group, but work on your own texts for the individual parts.
 
 ### Abstract (5%)   
 - A short paragraph summarizing your work, including the task and the results.   
