@@ -118,7 +118,7 @@ The airfoil was mounted into a wind tunnel like the picture shown above.
 
 Since the data collection procedure is similar to what we did in Lab3, you will be provided with the experimental data collected in the following procedure. **Here is how your AI collected the data:**
 
-1. Write the MATLAB code to get the pressure data from 30 pressure transducers via Photon at the same time. The MATLAB files can be accessed [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts).
+1. Write the MATLAB code to get the pressure data from 30 pressure transducers via Photon at the same time. The MATLAB files can be accessed [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab4/Code%26Data.zip) for direct download.
 
 ```MATLAB
 %You will not use this script. Just to explain how to collect the data.
@@ -151,7 +151,7 @@ You can use the MATLAB program called [dataread_.m](https://github.com/Princeton
 
 ### Matlab Code to help with Pressure Integration
 
-We have a MATLAB function called `airfoil_normals.m`, which again, can be found [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts). This function has the following format:
+We have a MATLAB function called `airfoil_normals.m`, which again, can be found [here](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab4/Code%26Data.zip). This function has the following format:
 
 ```MATLAB
 [ xn, yn, u, v ] = airfoil_normals( aoa, plot_flag ); %plot_flag = 0 for not plotting.
