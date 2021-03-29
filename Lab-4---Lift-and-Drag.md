@@ -139,7 +139,7 @@ g = Photon(name,atoken);
 
 4. After finishing all the measurements for that speed, manually change to another higher speed and repeat all the measurements twice.
 
-5. Data format: you will be provided with two kinds of [data](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/expdata).
+5. Data format: you will be provided with two kinds of [data](https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/Lab4/Code%26Data.zip).
 
 One is from MATLAB. The name indicates the speed (**Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s**) and it contains [aoa from gyro sensor, pressure tap1, pressure tap2, ..., pressure tap30], 31 data in the column. Pressure taps 1 to 16 are on the top and 17-30 are on the bottom. 5 measurements are taken each time aoa is changed manually, but unfortunately, the aoa data from the gyro sensor always exhibit some uncertainty. It is recommended that the aoa data are averaged for these 5 measurements. **Measured pressure is gauge pressure.** **You will only be required to use "speed1R.mat" for questions 2.6.**
 
