@@ -157,7 +157,7 @@ We have a MATLAB function called `airfoil_normals.m`, which again, can be found 
 [ xn, yn, u, v ] = airfoil_normals( aoa, plot_flag ); %plot_flag = 0 for not plotting.
 ```
 
-`aoa` is the input aoa for the airfoil (from saved data). The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. Each function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag. **The function of the curve for the airfoil shape is also provided in the code of this function.** It is a NACA0018 airfoil.
+`aoa` is the input aoa for the airfoil (from saved data). The function returns 4 vectors: `xn` and `yn` are the x and y locations of the pressure taps given from the leading edge of the airfoil and cylinder. `u` and `v` are the surface normals at those locations. If plot_flag is nonzero, the function also generates a plot of the body with the associated surface normals, note that flow is from left to right (as it should be). You will need the information about the surface normals in order to integrate the pressure distribution along the airfoil to resolve lift and drag. The function of the curve for the airfoil shape is also provided in the code of this function. It is a NACA0018 airfoil.
 
 ```MATLAB
 %eqn to enerate NACA 0018 Points%
@@ -169,12 +169,20 @@ ys=naca(xs,18,c);  % 18 corresponds to 18% thickness in NACA0018.
 %plot(xs,ys); %that will generate the top surface of NACA0018
 ```
 
+We also provide a MATLAB function called `airfoil_normals`. It will return an array, which contains the "1D surface area" of each pressure tap on the airfoil section. (unit: meter). For full surface area (unit of m^2) , you need to multiply the array by the airfoil span. 
+
+```MATLAB
+Sn = airfoil_surface(c)
+%input: c, the chord length in meter
+%output: Sn, the surface area for each pressure tap, corresponding to the order of pressure transducers. 
+```
+
 ### Questions
 To answer the questions, discussion within the lab group or with instructors is strongly encouraged. Bonus will be given to valuable insights in the lab reports.
 
 1.1 Theoretically, what is the lift for our symmetric airfoil at zero aoa? Why?
 
-1.2 Explain why the lift starts decreasing at a certain aoa. What is that angle called? How will drag change? Why is that?
+1.2 Explain why the lift starts decreasing at a certain aoa. What is that angle called? How will drag change? Why is that? (Hint: take a look at P19 of the "Theory" Slides. )
 
 1.3 Why is the pressure coefficient never higher than 1 (although it can be much lower than -1) theoretically? (hint: think about Bernoulli's equation)
 
@@ -186,7 +194,9 @@ To answer the questions, discussion within the lab group or with instructors is 
 
 2.2 For speed3, choose 3 angles that spans the dataset. Calculate the pressure coefficient at each point and plot its distribution profile for each angle against the position along the chord length (x/c). (Hint: Find the projections of these pressure tap points on the chord by using the airfoil_normals with aoa = 0. Refer to the figure on "Theory" Slides P6.) Does C_p exceed 1 at some positions? Why is that? (hint: what will happen to Cp if the assumptions for Bernoulli's equation are not valid? You can also explain from other aspects.) 
 
-2.3 To find the lift and drag coefficients, you will need to know the forces on the body. If the influence of the developed boundary layer, i.e. the viscous effects, on the airfoil is not strong, can you think of a way to determine the forces based on the pressures measured from the pressure taps? Remember, F = P*A, you cannot directly sum up the pressure as the force! For each speed (Speed 1-3), calculate the section lift and drag coefficients from the pressure taps and plot them against aoa. Plot these 6 curves in two figures (lift and drag) with measured scattered points. Include the error bars for aoa and these coefficients from averaging 5 measurements at each angle. Explain how you calculate C_l and C_d from the pressure taps. From your plot, determine the critical angle of attack. Briefly explain the trends you see in terms of the relative magnitude and effect of Reynolds number.
+2.3 To find the lift and drag coefficients, you will need to know the forces on the body. If the influence of the developed boundary layer, i.e. the viscous effects, on the airfoil is not strong, can you think of a way to determine the forces based on the pressures measured from the pressure taps? Remember, F = P*A, you cannot directly sum up the pressure as the force! Hint1: refer to the last problem in Lab0 worksheet. Hint2: Use the MATLAB functions airfoil_normals and airfoil_surface. 
+
+For each speed (Speed 1-3), calculate the section lift and drag coefficients from the pressure taps and plot them against aoa. Plot these 6 curves in two figures (lift and drag) with measured scattered points. Include the error bars for aoa and these coefficients from averaging 5 measurements at each angle. Explain how you calculate C_l and C_d from the pressure taps. From your plot, determine the critical aoa. Briefly explain the trends you see in terms of the relative magnitude and effect of Reynolds number.
 
 2.4 For speed2, find the critical aoa by C_l and C_d calculated from 2.3. Plot the pressure distribution on the top of the airfoil at an angle right before stall and another angle right after stall. Compare them and explain the differences. 
 
