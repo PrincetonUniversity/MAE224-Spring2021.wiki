@@ -172,17 +172,16 @@ ys=naca(xs,18,c);  % 18 corresponds to 18% thickness in NACA0018.
 ### Questions
 To answer the questions, discussion within the lab group or with instructors is strongly encouraged. Bonus will be given to valuable insights in the lab reports.
 
-1.1 Theoretically, what is the lift force for our symmetric airfoil at 0 aoa? Why?
+1.1 Theoretically, what is the lift for our symmetric airfoil at zero aoa? Why?
 
 1.2 Explain why the lift starts decreasing at a certain aoa. What is that angle called? How will drag change? Why is that?
 
 1.3 Why is the pressure coefficient never higher than 1 (although it can be much lower than -1) theoretically? (hint: think about Bernoulli's equation)
 
-1.4 Where do you suppose most aircraft operate in terms of aoa?
 
-1.5 The wings of aircraft are usually designed in such a way that the pressure difference between top and bottom surfaces generates an upward lift force. If the aircraft is flipped over, then the lift force will become downward, causing crash. So, why are stunt planes capable of flying upside down?
+1.5 The wings of aircraft are usually designed in such a way that the pressure difference between top and bottom surfaces generates an upward lift force. If the aircraft is flipped over, then the lift force will become downward, causing the plane to fall. So, why are stunt planes capable of flying upside down?
 
-1.6 **Bonus:** In some research, people are interested in the motion of [droplets](https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.5.122501) or bubbles, like how the aerosol transport spreads virus in covid-19 research. One easy way to do this is to model the droplets or bubbles as spheres in a flow field, and do a force analysis. Obviously, one component would be the drag force. Can you write the formulae explicitly for the drag coefficient and the drag force in terms of sphere diameter d, flow dynamic viscosity μ and flow density ρ_l? Dont just use D for drag, like the C_d formula above. Write explicitly. If the sphere density is ρ_s, what would be the acceleration due to drag? Can you explain roughly how to derive them? You need to do some online searching or literature reading.  
+1.6 **Bonus:** In some research, people are interested in the motion of [droplets](https://journals.aps.org/prfluids/abstract/10.1103/PhysRevFluids.5.122501) or bubbles, like how the aerosol transport spreads virus in covid-19 research. One easy way to do this is to model the droplets or bubbles as spheres in a flow field, and do a force analysis. One component would be the drag force. For laminar flow, can you write the formulae explicitly for the drag coefficient and the drag force in terms of sphere diameter d, flow dynamic viscosity μ and flow density ρ_l? Dont just use D for drag, like the C_d formula above. Write explicitly. If the sphere density is ρ_s, what would be the acceleration due to drag? Can you explain roughly how to derive the expressions? Hint: In Lab3, we did a dimensional analysis for the relation betweeen these parameters. For an explicit expression, you may refer to Stoke's law. 
 
 2.1 Calculate the Reynold's number for each speed, taking air density to be 1.2 kg/m^3, air dynamic viscosity to be 1.8e-5 Pa*s and the characteristic length to be the chord length. (Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s) 
 
