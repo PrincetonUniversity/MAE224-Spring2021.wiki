@@ -224,21 +224,21 @@ For the instructions on QBlade, please refer to this [page](https://github.com/d
 
 ## Lab Write-Up  
 
-This lab does not have a group part, but discussion is encouraged to finish the lab report. 
-
-Your report is expected to include:  
+Your group report is expected to include:  
 
 ### Abstract (5%)  
 - A short paragraph summarizing your work, including the task and the results.   
 
-### Introduction (15% + 5%)  
+### Introduction (20%)  
 - Clearly state lab objective.(5%)
-- Conceptual questions (1.1-1.5 in Question part) (10% for 1.1-1.4, 5% for Bonus 1.5)
+- Conceptual questions (1.1-1.4 in Questions section) (15% for 1.1-1.4)
 
-### Experimental Results & Discussion (30% + 10%)
-- Questions 2.1 to 2.8 (30% for 2.1 to 2.7, 10% for Bonus 2.8)
+You should each turn in an individual report including:
 
-### QBlade Simulation (30%)
+### Experimental Results & Discussion (30% + 15%)
+- Questions 2.1 to 2.8 (30% for 2.1 to 2.7, 10% for Bonus 2.8, 5% for Bonus 1.5)
+
+### QBlade Simulation (25%)
 - Follow the instructions
 
 ### Conclusion (20%) 
