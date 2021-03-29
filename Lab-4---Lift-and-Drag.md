@@ -226,17 +226,18 @@ For the instructions on QBlade, please refer to this [page](https://github.com/d
 
 Your report is expected to include:  
 
-### Abstract (10%)  
+### Abstract (5%)  
 - A short paragraph summarizing your work, including the task and the results.   
 
-### Introduction (20%)   
-- Discuss the scientific concept of the lab.  
-- Effectively present the objectives and purpose of the lab.
+### Introduction (15% + 5%)  
+- Clearly state lab objective.(5%)
+- Conceptual questions (1.1-1.5 in Question part) (10% for 1.1-1.4, 5% for Bonus 1.5)
 
-### Results & Discussion (50%)
-- Answer the questions
-- Follow the instructions in QBlade Simulation
-- Any other insightful discussion 
+### Experimental Results & Discussion (30% + 10%)
+- Questions 2.1 to 2.8 (30% for 2.1 to 2.7, 10% for Bonus 2.8)
+
+### QBlade Simulation (30%)
+- Follow the instructions
 
 ### Conclusion (20%) 
 - Summarize your **findings** (don’t just state what you did!).  
