@@ -178,7 +178,7 @@ Sn = airfoil_surface(c)
 ```
 
 ### Questions
-To answer the questions, discussion within the lab group or with instructors is strongly encouraged. Bonus will be given to valuable insights in the lab reports.
+To answer the questions, discussion within the lab group or with instructors is strongly encouraged. 
 
 1.1 Theoretically, what is the lift for our symmetric airfoil at zero aoa? Why?
 
