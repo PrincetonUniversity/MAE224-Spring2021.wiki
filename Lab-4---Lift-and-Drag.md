@@ -202,7 +202,7 @@ For each speed (Speed 1-3), calculate the section lift and drag coefficients fro
 
 2.5 For each speed, using the data from the force sensor, plot the section lift and drag coefficients against aoa. Choose one speed to compare the computed coefficients from the force sensor and pressure taps. Are they exactly measuring the same thing? What accounts for the differences?
 
-2.6 "speed1R.mat" is collected in the same way as "speed1.mat" except that the measurements are performed starting from 30 deg to 0 deg. ("speed1.mat" and other data are measured from 0 deg to ~40 deg, see the steps 2 and 3 above). Plot the section lift and drag coefficients against aoa, and compare with the plots of "speed1.mat". Maybe it is better to plot each coefficient in one figure, showing the comparison between "speed1.mat" and "speed1R.mat". Summarize the difference and explain why. (Hint: how flow detaches and re-attaches to the airfoil surface).
+2.6 "speed1R.mat" is collected in the same way as "speed1.mat" except that the measurements are performed starting from 30 deg to 0 deg. ("speed1.mat" and other data are measured from 0 deg to ~40 deg, see the steps 2 and 3 above). Plot the section lift and drag coefficients against aoa, and compare with the plots of "speed1.mat". Maybe it is better to plot each coefficient in one figure, showing the comparison between "speed1.mat" and "speed1R.mat". Briefly state the difference. 
 
 2.7 Theory tells us that the lift curve is almost linear in the attached region. For speed 3, fit a line to the data points in the attached flow region (small aoa). Plot this line along with your lift curve. What is the slope? Is it different from theoretical predictions? The theoretical prediction is 2*pi when angle is expressed in rad. 
 
