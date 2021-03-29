@@ -191,6 +191,8 @@ Sn = airfoil_surface(c)
 
 2.1 Calculate the Reynold's number for each speed, taking air density to be 1.2 kg/m^3, air dynamic viscosity to be 1.8e-5 Pa*s and the characteristic length to be the chord length. (Speed1: 4.5m/s, Speed2: 5.5 m/s, Speed3: 8.4 m/s) 
 
+**For the following questions, you should first average the five measurements in the mat files before using them to plot.**
+
 2.2 For speed3, choose 3 angles that spans the dataset. Calculate the pressure coefficient at each point and plot its distribution profile for each angle against the position along the chord length (x/c). (Hint: Find the projections of these pressure tap points on the chord by using the airfoil_normals with aoa = 0. Refer to the figure on "Theory" Slides P6.) Does C_p exceed 1 at some positions? Why is that? (hint: what will happen to Cp if the assumptions for Bernoulli's equation are not valid? You can also explain from other aspects.) 
 
 2.3 To find the lift and drag coefficients, you will need to know the forces on the body. If the influence of the developed boundary layer, i.e. the viscous effects, on the airfoil is not strong, can you think of a way to determine the forces based on the pressures measured from the pressure taps? Remember, F = P*A, you cannot directly sum up the pressure as the force! Hint1: refer to the last problem in Lab0 worksheet. Hint2: Use the MATLAB functions airfoil_normals and airfoil_surface. 
