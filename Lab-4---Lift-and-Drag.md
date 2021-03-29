@@ -224,18 +224,18 @@ For the instructions on QBlade, please refer to this [page](https://github.com/d
 
 ## Lab Write-Up  
 
-### Abstract (5% Done as a group)   
+### Abstract (5%)   
 - A short paragraph summarizing your work, including the task and the results.   
 
-### Introduction (20% Done as a group)  
+### Introduction (20%)  
 - Clearly state lab objective.(5%)
-- Conceptual questions (1.1-1.4 in Questions section) (15% for 1.1-1.4)
+- Conceptual questions (1.1-1.4,2.1 in Questions section) (15% for 1.1-1.4,2.1)
 
-### Experimental Results & Discussion (30% + 15% Done individually)
-- Questions 2.1 to 2.8 (30% for 2.1 to 2.7, 10% for Bonus 2.8, 5% for Bonus 1.5)
+### Experimental Results & Discussion (30% + 15%) (done individually)
+- Questions 2.1 to 2.8 (30% for 2.2 to 2.7, 10% for Bonus 2.8, 5% for Bonus 1.5)
 
-### QBlade Simulation (25% Done individually)
+### QBlade Simulation (25%) (done individually)
 - Follow the instructions
 
-### Conclusion (20% Done individually) 
+### Conclusion (20%) (done individually) 
 - Summarize your **findings** (don’t just state what you did!).  
