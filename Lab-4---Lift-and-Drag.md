@@ -169,7 +169,7 @@ ys=naca(xs,18,c);  % 18 corresponds to 18% thickness in NACA0018.
 %plot(xs,ys); %that will generate the top surface of NACA0018
 ```
 
-We also provide a MATLAB function called `airfoil_normals`. It will return an array, which contains the "1D surface area" of each pressure tap on the airfoil section. (unit: meter). For full surface area (unit of m^2) , you need to multiply the array by the airfoil span. 
+We also provide a MATLAB function called `airfoil_surface`. It will return an array, which contains the "1D surface area" of each pressure tap on the airfoil section. (unit: meter). For full surface area (unit of m^2) , you need to multiply the array by the airfoil span. 
 
 ```MATLAB
 Sn = airfoil_surface(c)
