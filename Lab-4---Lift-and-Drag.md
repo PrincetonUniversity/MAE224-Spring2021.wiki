@@ -235,7 +235,7 @@ You can use the same plots within the same group, but work on your own texts for
 - Plots in Questions 2.2, 2.3, 2.4, 2.5, 2.7, and 2.8
 
 ### Discussion (30%) (done individually)
-- Questions 2.1 to 2.8 (30% for 2.2 to 2.7, 10% for Bonus 2.8, 5% for Bonus 1.5)
+- Questions 2.1 to 2.8
 
 ### QBlade Simulation (25%) (done individually)
 - Follow the instructions
