@@ -231,8 +231,9 @@ You can use the same plots within the same group, but work on your own texts for
 - Clearly state lab objective.(5%)
 - Conceptual questions (1.1-1.4,2.1 in Questions section) (15% for 1.1-1.4,2.1)
 
-### Experimental Results (15%)
+### Experimental & Computational Results (15%)
 - Plots in Questions 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, and 2.8
+- Qblade plots
 
 ### Discussion (30%) (done individually)
 - Questions 2.1 to 2.8
