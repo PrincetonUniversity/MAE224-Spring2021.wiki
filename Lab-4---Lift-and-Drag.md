@@ -229,7 +229,7 @@ You can use the same plots within the same group, but work on your own texts for
 ### Abstract (5%)   
 - A short paragraph summarizing your work, including the task and the results.   
 
-### Introduction (20%)  
+### Introduction (15%)  
 - Clearly state lab objective.(5%)
 - Conceptual questions (1.1-1.4,2.1 in Questions section) (10% for 1.1-1.4,2.1)
 
