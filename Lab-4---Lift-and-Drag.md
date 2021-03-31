@@ -231,16 +231,16 @@ You can use the same plots within the same group, but work on your own texts for
 
 ### Introduction (20%)  
 - Clearly state lab objective.(5%)
-- Conceptual questions (1.1-1.4,2.1 in Questions section) (15% for 1.1-1.4,2.1)
+- Conceptual questions (1.1-1.4,2.1 in Questions section) (10% for 1.1-1.4,2.1)
 
-### Experimental Results (25%)
-- Plots in Questions 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, and 2.8
+### Experimental Results (30%)
+- Plots in Questions 2.2, 2.3, 2.4, 2.5, 2.6 and 2.7.
 
-### QBlade Simulation (10%) (done individually)
+### QBlade Simulation (20%) (done individually)
 - Follow the instructions
 - Include all plots and discussion of your observations
 
-### Discussion (30% + 15%) (done individually)
+### Discussion (20% + 15%) (done individually)
 - Questions 1.5 (5% bonus), 2.1 to 2.7, 2.8 (10% bonus)
 
 ### Conclusion (10%) (done individually) 
