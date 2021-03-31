@@ -147,7 +147,7 @@ The other one is from the huge force sensor. The folder name indicates the speed
 
 Units: aoa in deg, pressure in Pascals (Pa), and force in gram (g).
 
-You can use the MATLAB program called [dataread_.m](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts) to read these two kinds of data. Read the code to learn how to use the data. 
+You can use the MATLAB program called [dataread_.m](https://github.com/PrincetonUniversity/MAE224-Spring2021/tree/main/Lab4/MATLAB_Scripts) to read these two kinds of data. Read the code to learn how to use the data. On MAC OS, you need to change the backslash to slash in line 9, 10 and 44 due to the difference in filepath from Windows.
 
 ### Matlab Code to help with Pressure Integration
 
