@@ -240,8 +240,8 @@ You can use the same plots within the same group, but work on your own texts for
 - Follow the instructions
 - Include all plots and discussion of your observations
 
-### Discussion (30%) (done individually)
-- Questions 2.1 to 2.8
+### Discussion (30% + 15%) (done individually)
+- Questions 1.5 (5% bonus), 2.1 to 2.7, 2.8 (10% bonus)
 
 ### Conclusion (10%) (done individually) 
 - Summarize your **findings** (don’t just state what you did!).  
