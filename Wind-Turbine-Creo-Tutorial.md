@@ -67,7 +67,7 @@ Click OK and move on to create the axial plane by selecting the plane tab again.
 
 <p align="center">
 
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo8.png width="800"> 
+<img src=https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/AxialPlane.PNG width="800"> 
 
 </p>  
 
@@ -75,7 +75,7 @@ For the final plane, we essentially want something which is normal to both our o
 
 <p align="center">
 
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo9.png width="800"> 
+<img src=https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/NormalPlane.PNG width="800"> 
 
 </p> 
 
