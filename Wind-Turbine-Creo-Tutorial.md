@@ -59,7 +59,7 @@ A dialog window appears! We want to set the bottom of the blade first, so choose
 
 <p align="center">
 
-<img src=https://github.com/https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Plane.PNG width="800"> 
+<img src=https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Plane.PNG width="800"> 
 
 </p>
 
