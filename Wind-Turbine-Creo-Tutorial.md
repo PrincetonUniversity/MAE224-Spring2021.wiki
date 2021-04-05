@@ -28,7 +28,7 @@ Once you have Creo open, select your working directory by clicking the tab of th
 
 <p align="center">
 
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo3.png width="800"> 
+<img src=https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/OpeningSTL.PNG width="1000"> 
 
 </p>  
 
@@ -38,17 +38,11 @@ In the new dialog that appears click the Details button at the top. Now click th
 
 <p align="center">
 
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo4.png width="500"> 
+<img src=https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Setting%20Units.PNG width="1000"> 
 
 </p>
 
-Click OK twice and your imported blade should appear. If not, try the Creo import steps again and make sure you follow them exactly. If you are still having problems, check with YFNTAs.
-
-<p align="center">
-
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo5.png width="500"> 
-
-</p>  
+Click OK and your imported blade should appear. If not, try the Creo import steps again and make sure you follow them exactly. If you are still having problems, check with YFNTAs.
 
 Now we have a blade which looks kind of like a bunch of triangles if you click on it and zoom in with the mouse wheel. The issue is that we do not have a coordinate system, so if we were to add a hub to this part we could only reference individual points or sides of the triangle elements. We will now use our clever diamond hub© to set up a coordinate system. 
 
@@ -58,15 +52,14 @@ Change your view so that the diamond hub section is visible and select the “Pl
 
 <p align="center">
 
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo6.png width="800"> 
+<img src=https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Orient.PNG width="1000"> 
 
-</p>  
 
 A dialog window appears! We want to set the bottom of the blade first, so choose the leading edge point, the trailing edge point, and another point on the bottom edge by CTRL+clicking them (3 points = definition of a plane!). See the picture below. 
 
 <p align="center">
 
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo7.png width="800"> 
+<img src=https://github.com/https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Plane.PNG width="800"> 
 
 </p>
 
