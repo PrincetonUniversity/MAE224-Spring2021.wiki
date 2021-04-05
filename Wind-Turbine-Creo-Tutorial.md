@@ -42,13 +42,7 @@ In the new dialog that appears click the Details button at the top. Now click th
 
 </p>
 
-Click OK twice and your imported blade should appear. If not, try the Creo import steps again and make sure you follow them exactly. If you are still having problems, check with YFNTAs.
-
-<p align="center">
-
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo5.png width="500"> 
-
-</p>  
+Click OK and your imported blade should appear. If not, try the Creo import steps again and make sure you follow them exactly. If you are still having problems, check with YFNTAs.
 
 Now we have a blade which looks kind of like a bunch of triangles if you click on it and zoom in with the mouse wheel. The issue is that we do not have a coordinate system, so if we were to add a hub to this part we could only reference individual points or sides of the triangle elements. We will now use our clever diamond hub© to set up a coordinate system. 
 
