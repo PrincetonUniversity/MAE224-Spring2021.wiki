@@ -28,7 +28,7 @@ Once you have Creo open, select your working directory by clicking the tab of th
 
 <p align="center">
 
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo3.png width="800"> 
+<img src=https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/OpeningSTL.PNG width="800"> 
 
 </p>  
 
@@ -38,7 +38,7 @@ In the new dialog that appears click the Details button at the top. Now click th
 
 <p align="center">
 
-<img src=https://github.com/mkfu/MAE224/blob/master/images/Final%20Project/Creo4.png width="500"> 
+<img src=https://github.com/PrincetonUniversity/MAE224-Spring2021/blob/main/images/Setting%20Units.PNG width="500"> 
 
 </p>
 
