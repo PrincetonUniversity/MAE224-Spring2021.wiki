@@ -41,7 +41,7 @@ Next, we'll compute the fluids-relevant quantities from the experiment. The foll
 --- | --- | ---
 ![](https://github.com/d008/MAE224/blob/master/equations/lab5%202.png)| _Power Coefficient_ | Power the turbine produces divided by the available power in the incoming wind  
 ![](https://github.com/d008/MAE224/blob/master/equations/lab5%203.png) | _Thrust Coefficient_  | Force acting on the turbine hub in the axial direction (same direction as free-stream velocity)    
-![](https://github.com/d008/MAE224/blob/master/equations/lab5%204.png) | _Tip Speed Ratio_ | Ratio of the blade tip velocity to the free-stream velocity  
+![](https://github.com/d008/MAE224/blob/master/equations/lab5%204.png) | _Tip Speed Ratio_ | Ratio of the blade tip velocity to the free-stream velocity. Note that ω here is in radians/s, while the frequency obtained experimentally is in revolutions/s. 
 ![](https://github.com/d008/MAE224/blob/master/equations/lab5%205.png) | _Reynolds Number Based on diameter_ | This value does not change with rotational speed  
 ![](https://github.com/d008/MAE224/blob/master/equations/lab5%206.png) | _Reynolds number based on chord and on estimated local velocity_ | This value is the “local” Reynolds number, and changes at each radial station, r, which has a chord, c.  
 ![](https://github.com/d008/MAE224/blob/master/equations/lab5%207.png) | _Betz Limit Power_ | This is the theoretical maximum value of the power coefficient a turbine can produce.  
