@@ -33,7 +33,9 @@ Characterize your turbines and construct your power curves. This is your last la
 
 # Analysis of a wind turbine
 
-The following table gives the relevant dimensionless parameters that are used to characterize wind turbines.
+The first plot you can make is of the I-V curve for each velocity, which characterizes the behavior of the generator during the experiment.
+
+Next, we'll compute the fluids-relevant quantities from the experiment. The following table gives the relevant dimensionless parameters that are used to characterize wind turbines.
 
 **Parameter** | **Definition** | **Explanation**
 --- | --- | ---
