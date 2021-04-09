@@ -31,6 +31,25 @@ Characterize your turbines and construct your power curves. This is your last la
 
 ## Wind Turbine Competition: April 26
 
+# Analysis of a wind turbine
+
+The following table gives the relevant dimensionless parameters that are used to characterize wind turbines.
+
+**Parameter** | **Definition** | **Explanation**
+--- | --- | ---
+![](https://github.com/d008/MAE224/blob/master/equations/lab5%202.png)| _Power Coefficient_ | Power the turbine produces divided by the available power in the incoming wind  
+![](https://github.com/d008/MAE224/blob/master/equations/lab5%203.png) | _Thrust Coefficient_  | Force acting on the turbine hub in the axial direction (same direction as free-stream velocity)    
+![](https://github.com/d008/MAE224/blob/master/equations/lab5%204.png) | _Tip Speed Ratio_ | Ratio of the blade tip velocity to the free-stream velocity  
+![](https://github.com/d008/MAE224/blob/master/equations/lab5%205.png) | _Reynolds Number Based on diameter_ | This value does not change with rotational speed  
+![](https://github.com/d008/MAE224/blob/master/equations/lab5%206.png) | _Reynolds number based on chord and on estimated local velocity_ | This value is the “local” Reynolds number, and changes at each radial station, r, which has a chord, c.  
+![](https://github.com/d008/MAE224/blob/master/equations/lab5%207.png) | _Betz Limit Power_ | This is the theoretical maximum value of the power coefficient a turbine can produce.  
+
+You will characterize each wind turbine you create by running tests in a wind tunnel. This involves **setting the velocity** in the wind channel _V_0_ and the **resistance of the load** to which the turbine is connected, and then measuring the **frequency** at which the turbine rotates and the **current generated** by the turbine. Then, you will be able to calculate the **dimensionless power generated** C_p as a function of the operating conditions (the **tip-speed ratio** and the turbine-scale **Reynolds number**).
+
+For each V_0 at which you run tests, calculate Re_D, and plot C_p as a function of TSR. To **compare with simulations**, calculate a typical value of Re_c for those conditions (using, perhaps, the average chord length and average "local" velocity), and then update your polars in QBlade to simulate the 2-D airflow at this value of Re_c. (Be sure to update the extrapolations over all angles of attack!) Move over to the **turbine simulations**, and simulate C_p at the values of TSR you achieve experimentally. Export this data, and add it to your plots in Matlab to enable a comparison between experiments and simulations.
+
+To provide results that are relevant to the design of full-scale wind turbines, everything in your final plots should be **dimensionless**! This will enable you to determine if your experimental results are converged with respect to Re_D (ie, do all your C_p vs TSR curves collapse on top of each other, or is Re_D still important?).
+
 # Final Report Guidelines
 Final Report **due by 5pm on Dean's Date (May 5th, 2021)**. There are two components to the final lab report: an 8 page group report and a 3 page individual abstract and discussion.
 
