@@ -24,3 +24,4 @@
 ## Project Tutorials
 * [Simulating In QBlade](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Simulating-Wind-Turbine-Rotors-using-Qblade)   
 * [Exporting Blades to Creo](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Wind-Turbine-Creo-Tutorial)    
+* [Electric Motors and Electrical Impedance](https://github.com/PrincetonUniversity/MAE224-Spring2021/wiki/Electric-motors-and-electrical-impedance)
