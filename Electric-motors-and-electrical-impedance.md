@@ -1,8 +1,8 @@
-See how an electric motor works at the link:
+See how an electric motor works:
 
-https://www.youtube.com/watch?v=CWulQ1ZSE3c
+[Electric Motor](https://www.youtube.com/watch?v=CWulQ1ZSE3c)
 
 
 A quick overview on electrical impedance:
 
-https://www.youtube.com/watch?v=ozeYaikI11g
+[Electrical Impedance](https://www.youtube.com/watch?v=ozeYaikI11g)
