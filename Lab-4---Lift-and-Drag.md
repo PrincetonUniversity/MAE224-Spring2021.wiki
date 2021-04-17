@@ -234,14 +234,14 @@ You can use the same plots within the same group, but work on your own texts for
 - Conceptual questions (1.1-1.4,2.1 in Questions section) (10% for 1.1-1.4,2.1)
 
 ### Experimental Results (30%)
-- Plots in Questions 2.2, 2.3, 2.4, 2.5, 2.6 and 2.7.
+- Plots in Questions 2.2, 2.3, 2.4, 2.5, 2.6 and 2.7. You should include one brief sentence to explain what each plot is, or put a title on those plots. **If you are asked to explain how to plot the figures in those Questions, please include the plot procedure in the group part.**
 
 ### QBlade Simulation (20%) (done individually)
 - Follow the instructions
 - Include all plots and discussion of your observations
 
 ### Discussion (20% + 15%) (done individually)
-- Questions 1.5 (5% bonus), 2.1 to 2.7, 2.8 (10% bonus)
+- Questions 1.5 (5% bonus), 2.1 to 2.7, 2.8 (10% bonus) 
 
 ### Conclusion (10%) (done individually) 
 - Summarize your **findings** (don’t just state what you did!).  
