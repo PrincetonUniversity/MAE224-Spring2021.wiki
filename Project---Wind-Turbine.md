@@ -66,8 +66,8 @@ You and your lab partners will collaborate on the 8 page group report and hand i
 - Discuss scientific concept of the final project.
 - Effectivelly present the objectives and purpose of the final project.
 
-### Experimental Setup
-- Give some detail on the measurements you made.
+### Methods
+- Describe how the experiments are run. Explain what kind of data is retrieved and how this is used to calculate TSR and C_P (show a figure of the raw voltage versus resistance here).
 
 ### Design Process
 - Images and specifications (don't go overboard with the dimensions you give us).
