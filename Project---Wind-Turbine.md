@@ -70,14 +70,14 @@ You and your lab partners will collaborate on the 8 page group report and hand i
 
 ### Design Process and Results
 
-This section should synthesize the results you obtained for each design with explanations of the thought process that led to the changes you implemented in each design. For each turbine blade design you have which spins, show and describe the following information:
+This section should synthesize the results you obtained for each design with explanations of the thought process that led to the changes you implemented in each design. **For each turbine blade design** you have which spins, show and discuss the following information (it'll help to organize this with sub-sections for each design):
 - Images and specifications of the turbine design.
 - One plot of **C_p and TSR**, including data for each Re_D at which you have data. If you have data for two values of V_0, this plot should have four curves on it: the experimental results and the QBlade results for each Re_D (ie for each V_0). To make results generalizable, **everything in this plot** (the data on the axes and the legend) should be **dimensionless**.
 - Discuss the conditions at which the turbine performs best, as well as differences between the experimental and simulation results. If you have data for multiple Re_D, discuss if your data suggests a dependence on Re_D (ie, the two datasets do not overlap), or if results are converged with respect to Re_D.
 - Show and discuss the plots of the **thrust coefficient** vs TSR.
 - Discuss the **fluid mechanics** of your design. Why did you choose the blade design you did and the number of blades? In doing so, show a single plot of the **angle of attack vs. the radial position** along the blade for a couple different values of TSR (as discussed in the lecture, the AoA is dependent on TSR, as it sets the flow around the blade). Discuss where the AoA at various positions along the blade is in relation to the stall point.
 
-Between the discussion of each turbine design, discuss what you changed in the design and why.
+If your result didn't spin, discuss why you think this was the case. Between the discussions of each turbine design, discuss **what you changed** in the design and why.
 
 After having discussed all of your designs, produce plots that compile data from your various designs to **compare the experimental results** of your designs. For instance, if you changed the number of blades between each design, you may choose to plot and discuss the maximum C_p value vs. the number of blades. The specifics of what you include in this section will vary based on your results and the design choices you made, but it should succinctly and effectively summarize the evolution of your turbine design.
 
@@ -85,10 +85,10 @@ After having discussed all of your designs, produce plots that compile data from
 Each lab member is required to write a 3 page maximum report, also turned in to the lab email address as a .pdf document. The report should contain the following:
 
 ### Discussion
-- Discuss how the experimental results you obtained compared with the simulation results. Did they match? If not, what might be some reasons why? (Specifically, what is happening in the experiment that is not accounted for in QBlade?)
-- How can the turbine design be improved?
-
-### Conclusions
-- Summarize the findings of the final project (don't just state what you did).
+- Discuss how the **experimental results you obtained compared with the simulation results**. Did they match? If not, what might be some reasons why? (Specifically, what is happening in the experiment that is not accounted for in QBlade?)
 - How do the conditions you ran tests at compare to conditions at which modern full-scale wind turbines operate? Discuss this in terms of the **dimensionless numbers** we have used.
 - Why might the optimal design you arrived at not resemble modern full-scale wind turbines?
+
+### Conclusions
+- Summarize the **findings** of the final project (don't just state what you did).
+- How can your turbine design be **improved**? Discuss the changes you would make had you been able to make an additional design iteration.
