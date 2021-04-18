@@ -56,10 +56,10 @@ If your experimental data isn't ready by your lab session, or you wish to see re
 Final Report **due by 5pm on Dean's Date (May 5th, 2021)**. There are two components to the final lab report: an 8 page group report and a 3 page individual abstract and discussion.
 
 ## 8 Page Group Report
-You and your lab partners will collaborate on the 8 page group report and hand in one single .pdf document (via email to the lab email address). Maximum length is 8 pages for the group section. It should include the following:
+You and your lab partners will collaborate on the 8 page group report and hand in one single .pdf document. The maximum length is 8 pages for the group section. It should include the following:
 
 ### Abstract
-- In a paragraph, summarize the purpose of the project, the methods you employed (simulations and the testing of scale models), the course of your design, and the final results you obtained.
+- In a paragraph, summarize the purpose of the project, the methods you employed (simulations and the testing of scale models), the course of your design process, and the final results you obtained.
 
 ### Introduction
 - Cite at least three references in your Introduction. To motivate the work, discuss the **current state** of wind power and projections of its **future use**. Discuss some of the considerations that engineers designing wind turbines must consider. Additionally, discuss how dimensional analysis can be used to **scale** fluids problems to laboratory-scale experiments that yield useful information.
@@ -70,23 +70,27 @@ You and your lab partners will collaborate on the 8 page group report and hand i
 
 ### Design Process and Results
 
-This section should synthesize the results you obtained for each design with explanations of the thought process that led to the changes you implemented in each design. **For each turbine blade design** you have which spins, show and discuss the following information (it'll help to organize this with sub-sections for each design):
+This section should synthesize the results you obtained for each design with explanations of the thought process that led to the changes you implemented in each design. Start by explaining that the design process involves experiments and simulations, and describe the general process of how the simulations in QBlade are carried out.
+
+**For each turbine blade design** you have which spins, show and discuss the following information (it'll help to organize this with sub-sections for each design):
 - Images and specifications of the turbine design.
-- One plot of **C_p and TSR**, including data for each Re_D at which you have data. If you have data for two values of V_0, this plot should have four curves on it: the experimental results and the QBlade results for each Re_D (ie for each V_0). To make results generalizable, **everything in this plot** (the data on the axes and the legend) should be **dimensionless**.
+- One plot of **C_p vs. TSR**, including data for each Re_D at which you have data. If you have data for two values of V_0, for example, this plot should have four curves on it: the experimental results and the QBlade results for each Re_D (ie for each V_0). To make results generalizable, **everything in this plot** (the data on the axes and the legend) should be **dimensionless**.
 - Discuss the conditions at which the turbine performs best, as well as differences between the experimental and simulation results. If you have data for multiple Re_D, discuss if your data suggests a dependence on Re_D (ie, the two datasets do not overlap), or if results are converged with respect to Re_D.
 - Show and discuss the plots of the **thrust coefficient** vs TSR.
 - Discuss the **fluid mechanics** of your design. Why did you choose the blade design you did and the number of blades? In doing so, show a single plot of the **angle of attack vs. the radial position** along the blade for a couple different values of TSR (as discussed in the lecture, the AoA is dependent on TSR, as it sets the flow around the blade). Discuss where the AoA at various positions along the blade is in relation to the stall point.
 
-If your result didn't spin, discuss why you think this was the case. Between the discussions of each turbine design, discuss **what you changed** in the design and why.
+We're conveying a lot of information in this section: we have simulation and experimental results at various value of Re_D for multiple turbine blades, often shown together in the same plots. To make the report easy to follow, try to be **consistent in how you represent each type of data**: for example, you may choose to always use open markers to represent QBlade results and filled-in markers to represent experimental results, and the color of the markers may represent the Reynolds number.
+
+If your model didn't spin, discuss why you think this was the case. Between the discussions of each turbine design, discuss **what you changed** in the design and why.
 
 After having discussed all of your designs, produce plots that compile data from your various designs to **compare the experimental results** of your designs. For instance, if you changed the number of blades between each design, you may choose to plot and discuss the maximum C_p value vs. the number of blades. The specifics of what you include in this section will vary based on your results and the design choices you made, but it should succinctly and effectively summarize the evolution of your turbine design.
 
 ## 3 Page Individual Report
-Each lab member is required to write a 3 page maximum report, also turned in to the lab email address as a .pdf document. The report should contain the following:
+Each lab member is required to write a 3 page maximum report. The report should contain the following:
 
 ### Discussion
 - Discuss how the **experimental results you obtained compared with the simulation results**. Did they match? If not, what might be some reasons why? (Specifically, what is happening in the experiment that is not accounted for in QBlade?)
-- How do the conditions you ran tests at compare to conditions at which modern full-scale wind turbines operate? Discuss this in terms of the **dimensionless numbers** we have used.
+- How do the conditions you ran tests at compare to conditions at which modern full-scale wind turbines operate? Discuss this in terms of the **dimensionless numbers** we have used. How does the performance of your turbine compare to full-scale ones?
 - Why might the optimal design you arrived at not resemble modern full-scale wind turbines?
 
 ### Conclusions
