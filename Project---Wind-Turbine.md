@@ -7,20 +7,16 @@ Like last semester, the “best” designs will get a treat: treat and definitio
 # Rules & Guidelines  
 
 -	Wind tunnel cross section: 2ft by 3ft  
--	Wind tunnel velocity: 20 m/s  
 -	6 mm diameter on motor shaft (must use given start files for hub)  
 -	Maximum swept turbine diameter is 15 cm.    
--	Limit on print time: < 8 hr  
--	The 3D printers we are using can be found in the fluids lab  
--	Must choose one of the 4 Cura print defaults  
 -	The rotation vector must be aligned with the tunnel velocity. (i.e. turning clockwise when looking down the tunnel)  
--	*Note:* The RPM output that you will measure is the RPM of the motor. 1 RPM of the motor is equal to 3/4 RPM of the turbine. Do not forget to convert from the RPM of the motor to the RPM of the turbine when performing your calculations!
+-	*Note:* The RPM output that you will measure is the RPM of the motor. **1 RPM of the motor is equal to 3/4 RPM of the turbine.** Do not forget to convert from the RPM of the motor to the RPM of the turbine when performing your calculations!
 
 # Tools:
 -	Each turbine must attach to the shaft in the wind tunnel   
 -	Model your turbine in QBlade  
--	Design your turbine in CAD (CREO or Solidworks)  
--	To 3D print a part, you must generate the STL file and we (the TA's) will print the piece for you using the printers in the lab   
+-	Design your turbine in CAD (CREO)  
+-	To 3D print a part, you must generate the STL file and we (the TA's) will print the piece for you 
 
 ## Week 1: April 5 - 9  
 Your objective this week is to experiment with the preprinted turbines and get an idea of what features you would like to see on your turbine. You will need to learn how to use the setup to construct your power curves. You have also been provided with CREO & QBlade tutorials, as well as some starter files for you to use. Ideally, you will have a first attempt at a turbine ready to print. **By the end of your lab period, you will need to submit your STL file to your TA for printing so you can have them next week at the latest**.
@@ -62,34 +58,37 @@ Final Report **due by 5pm on Dean's Date (May 5th, 2021)**. There are two compon
 ## 8 Page Group Report
 You and your lab partners will collaborate on the 8 page group report and hand in one single .pdf document (via email to the lab email address). Maximum length is 8 pages for the group section. It should include the following:
 
+### Abstract
+- In a paragraph, summarize the purpose of the project, the methods you employed (simulations and the testing of scale models), the course of your design, and the final results you obtained.
+
 ### Introduction
-- Discuss scientific concept of the final project.
-- Effectivelly present the objectives and purpose of the final project.
+- Cite at least three references in your Introduction. To motivate the work, discuss the **current state** of wind power and projections of its **future use**. Discuss some of the considerations that engineers designing wind turbines must consider. Additionally, discuss how dimensional analysis can be used to **scale** fluids problems to laboratory-scale experiments that yield useful information.
+- Discuss the **purpose** of the project: what is the objective in mind when designing your wind turbines?
 
-### Methods
-- Describe how the experiments are run. Explain what kind of data is retrieved and how this is used to calculate TSR and C_P (show a figure of the raw voltage versus resistance here).
+### Experimental Methods
+- Describe how the experiments are run. Explain what the "raw" data obtained in the wind tunnel consists of, how it is retrieved, and how it is used to calculate TSR and C_P. To do this, show a plot of the voltage vs. resistance for one of your turbine designs at one wind speed.
 
-### Design Process
-- Images and specifications (don't go overboard with the dimensions you give us).
-- Calculation of the swept area--measured using CAD, a camera, or otherwise
-- Why you chose this particular design.
-- Explain the fluid mechanics of your design.
-- What changed and why between your two rotor designs?
+### Design Process and Results
 
-### Results
-- Cp vs. TSR plots for all turbines.
-- Qblade prediction of performance.
+This section should synthesize the results you obtained for each design with explanations of the thought process that led to the changes you implemented in each design. For each turbine blade design you have which spins, show and describe the following information:
+- Images and specifications of the turbine design.
+- One plot of **C_p and TSR**, including data for each Re_D at which you have data. If you have data for two values of V_0, this plot should have four curves on it: the experimental results and the QBlade results for each Re_D (ie for each V_0). To make results generalizable, **everything in this plot** (the data on the axes and the legend) should be **dimensionless**.
+- Discuss the conditions at which the turbine performs best, as well as differences between the experimental and simulation results. If you have data for multiple Re_D, discuss if your data suggests a dependence on Re_D (ie, the two datasets do not overlap), or if results are converged with respect to Re_D.
+- Show and discuss the plots of the **thrust coefficient** vs TSR.
+- Discuss the **fluid mechanics** of your design. Why did you choose the blade design you did and the number of blades? In doing so, show a single plot of the **angle of attack vs. the radial position** along the blade for a couple different values of TSR (as discussed in the lecture, the AoA is dependent on TSR, as it sets the flow around the blade). Discuss where the AoA at various positions along the blade is in relation to the stall point.
+
+Between the discussion of each turbine design, discuss what you changed in the design and why.
+
+After having discussed all of your designs, produce plots that compile data from your various designs to **compare the experimental results** of your designs. For instance, if you changed the number of blades between each design, you may choose to plot and discuss the maximum C_p value vs. the number of blades. The specifics of what you include in this section will vary based on your results and the design choices you made, but it should succinctly and effectively summarize the evolution of your turbine design.
 
 ## 3 Page Individual Report
 Each lab member is required to write a 3 page maximum report, also turned in to the lab email address as a .pdf document. The report should contain the following:
 
-### Abstract
-- Summarize your take on the turbine design process, this should cover the entire lab (group report sections and individual sections).
-
 ### Discussion
-- Analyze the testing results.
-- Compare with your predictions. Did they match? If they were different, why?
+- Discuss how the experimental results you obtained compared with the simulation results. Did they match? If not, what might be some reasons why? (Specifically, what is happening in the experiment that is not accounted for in QBlade?)
 - How can the turbine design be improved?
 
 ### Conclusions
 - Summarize the findings of the final project (don't just state what you did).
+- How do the conditions you ran tests at compare to conditions at which modern full-scale wind turbines operate? Discuss this in terms of the **dimensionless numbers** we have used.
+- Why might the optimal design you arrived at not resemble modern full-scale wind turbines?
