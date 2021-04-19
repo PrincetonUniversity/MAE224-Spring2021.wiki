@@ -8,7 +8,8 @@ Like last semester, the “best” designs will get a treat: treat and definitio
 
 -	Wind tunnel cross section: 2ft by 3ft  
 -	6 mm diameter on motor shaft (must use given start files for hub)  
--	Maximum swept turbine diameter is 15 cm.    
+-	Maximum swept turbine diameter is 15 cm.   
+-	The maximum print time (estimated by the lab printer) is **12 hours**; your TA may ask you to reduce the number of blades or their thickness
 -	The rotation vector must be aligned with the tunnel velocity. (i.e. turning clockwise when looking down the tunnel)  
 -	*Note:* The rotation rate output that you will measure is the rotation rate of the motor (in revolutions per second). **1 revolution of the motor is equal to 3/4 revolutions of the turbine.** Do not forget to convert from the rotation rate of the motor to the rotation of the turbine when performing your calculations! Also, remember that omega is in radians/second, so you need to convert this value further.
 
