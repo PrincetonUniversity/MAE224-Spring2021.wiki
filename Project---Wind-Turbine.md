@@ -10,7 +10,7 @@ Like last semester, the “best” designs will get a treat: treat and definitio
 -	6 mm diameter on motor shaft (must use given start files for hub)  
 -	Maximum swept turbine diameter is 15 cm.    
 -	The rotation vector must be aligned with the tunnel velocity. (i.e. turning clockwise when looking down the tunnel)  
--	*Note:* The RPM output that you will measure is the RPM of the motor. **1 RPM of the motor is equal to 3/4 RPM of the turbine.** Do not forget to convert from the RPM of the motor to the RPM of the turbine when performing your calculations!
+-	*Note:* The rotation rate output that you will measure is the rotation rate of the motor (in revolutions per second). **1 revolution of the motor is equal to 3/4 revolutions of the turbine.** Do not forget to convert from the rotation rate of the motor to the rotation of the turbine when performing your calculations! Also, remember that omega is in radians/second, so you need to convert this value further.
 
 # Tools:
 -	Each turbine must attach to the shaft in the wind tunnel   
