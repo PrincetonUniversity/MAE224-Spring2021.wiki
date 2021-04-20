@@ -199,7 +199,7 @@ Sn = airfoil_surface(c)
 
 For each speed (Speed 1-3), calculate the section lift and drag coefficients from the pressure taps and plot them against aoa. Plot these 6 curves in two figures (lift and drag) with measured scattered points. Include the error bars for aoa and these coefficients from averaging 5 measurements at each angle. Explain how you calculate C_l and C_d from the pressure taps. From your plot, determine the critical aoa. Briefly explain the trends you see in terms of the relative magnitude and effect of Reynolds number.
 
-2.4 For speed2, find the critical aoa by C_l and C_d calculated from 2.3. Plot the pressure distribution on the top of the airfoil at an angle right before stall and another angle right after stall. Compare them and explain the differences. 
+2.4 For speed2, find the critical aoa by C_l calculated from 2.3. Plot the pressure distribution on the top of the airfoil at an angle right before stall and another angle right after stall. Compare them and explain the differences. 
 
 2.5 For each speed, using the data from the force sensor, plot the section lift and drag coefficients against aoa. Choose one speed to compare the computed coefficients from the force sensor and pressure taps. Are they exactly measuring the same thing? What accounts for the differences?
 
