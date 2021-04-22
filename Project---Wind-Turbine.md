@@ -97,3 +97,21 @@ Each lab member is required to write a 3 page maximum report. The report should 
 ### Conclusions
 - Summarize the **findings** of the final project (don't just state what you did).
 - How can your turbine design be **improved**? Discuss the changes you would make had you been able to make an additional design iteration.
+
+## If some of your designs didn't spin
+
+If some of your designs didn't spin, follow these guidelines (with the results in the Group section and discussion in the Individual section):
+
+**3 spinning designs:**
+- Discuss each design as explained on the Github page
+- Compare them as explained
+
+**2 spinning designs:**
+- Discuss the first design (specs and QBlade results) and why it didn't work
+- Discuss each working design as explained on the Github page
+- Do a comparison as explained (relying on the Qblade results for the first one, but still including experimental data for the second two)
+
+**1 spinning design:**
+- Discuss the two designs that didn't work (specs and QBlade results) and why they didn't work
+- Treat the demo data as your "first design" so you have two working ones, and discuss each working design as explained on the Github page
+- Do a comparison between some design parameters and the output to see how it changes with the iterations (either between the demo and the working one, or the two failed ones and the final one, relying on the Qblade results for the first two)
